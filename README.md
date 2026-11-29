@@ -132,8 +132,8 @@ The same dashboard in its own window on your PC, working from local files (no cl
   picks up the saved referees at its next update.
 - **Where things are:** the tables in `data/dashboard/`, the update log and last result in
   `.desktop/` (both git-ignored). The app never changes files the GitHub job commits.
-- The charts use the d3 library from the internet (cdnjs) unless a copy is saved in
-  `src/referees/desktop/vendor/d3.v7.9.0.min.js`.
+- The charts use a saved copy of the d3 chart library (`src/referees/desktop/vendor/`, v7.9.0 from
+  cdnjs, checked against its published SHA-512), so the app works offline.
 
 ## Testing
 ```bash

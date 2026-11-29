@@ -271,7 +271,8 @@ after every commit, `git pull --rebase`, then `git push`, and report the pushed 
   That pythonw is a launcher: the window belongs to its child process. The page writes "PAGE: page loaded:
   N tables, errors: [...]" to `.desktop/update.log`: read it to check the window without seeing it.
 - Page changes still need the claude.ai rules (stray_write etc.), since both use the same file.
-- d3 comes from cdnjs unless `src/referees/desktop/vendor/d3.v7.9.0.min.js` exists (offline use).
+- d3 is the committed `src/referees/desktop/vendor/d3.v7.9.0.min.js` (downloaded 2026-11-30 with the user's OK,
+  SHA-512 matched cdnjs's SRI); without it the page falls back to cdnjs.
 - Tests: `tests/test_desktop.py` (fake steps, no network). Not automated: the window itself (checked by hand).
 
 ## Sofascore / datafc: tried and rejected (2026-11-06)

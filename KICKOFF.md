@@ -64,6 +64,6 @@ the old data. Tests and lint pass, and README + CLAUDE.md describe it.
   which the lint can't see; the hex colours are the deliberate single Floodlight theme. Live: no console
   errors, no overflow at 900 px (the window's minimum) and 1440 px, no unnamed controls, no low contrast.
   Fixed: bottom padding so the status panel never covers the last rows; favicon.
-- Phase 5: the shortcut script and icon are ready; the shortcut itself waits for Alex's OK (outside the project folder).
-- Open: d3 still loads from cdnjs (needs internet for the charts) unless a local copy is saved;
-  the window/taskbar icon is set in code but was not seen on screen; a single .exe is out of scope.
+- Phase 5: Desktop shortcut created with Alex's OK; opening it showed the window and logged 25 tables, 0 errors.
+- d3 7.9.0 saved locally with Alex's OK (SHA-512 matches cdnjs), so the charts work offline.
+- Open: the window/taskbar icon is set in code but was not seen on screen; a single .exe is out of scope.
