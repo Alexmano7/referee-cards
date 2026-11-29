@@ -1,0 +1,44 @@
+/* Tokens the claude.ai dashboard normally provides, set to the Floodlight look,
+   plus the desktop app's status panel. The page's own styles do the rest. */
+:root {
+  color-scheme: dark;
+  --cds-gap-xs: 4px; --cds-gap-md: 12px; --cds-gap-lg: 20px;
+  --cds-pad-xs: 4px; --cds-pad-sm: 8px; --cds-pad-md: 12px; --cds-pad-lg: 16px;
+  --cds-radius: 8px;
+  --cds-font-size-caption: 13px; --cds-font-size-body: 15px; --cds-font-size-heading: 20px; --cds-font-size-title: 28px;
+  --cds-font-weight-medium: 500;
+  --cds-border: #222A35; --cds-chart-axis: #3A4554; --cds-chart-muted: #3A4554; --cds-text-secondary: #8B96A5;
+  --cds-surface-popover: #161C25; --cds-shadow-popover: 0 8px 24px rgba(0, 0, 0, .45); --cds-dur-slow: 240ms;
+  --font-anthropic-sans: "Segoe UI", system-ui, sans-serif;
+  --font-anthropic-serif: Georgia, "Times New Roman", serif;
+}
+html, body { margin: 0; background: #0D1117; color: #E8ECF1; font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-body); }
+body { padding-bottom: 72px; } /* room so the status panel never covers the last rows */
+.dash-select { font: inherit; border: 1px solid #2A3341; border-radius: 6px; padding: 4px 8px; }
+
+#rcapp-status {
+  position: fixed; right: 16px; bottom: 16px; z-index: 1000; max-width: min(460px, calc(100vw - 32px));
+  display: grid; grid-template-columns: auto 1fr auto auto; align-items: center; gap: 6px 10px;
+  padding: 10px 12px; border-radius: 10px; background: #161C25; border: 1px solid #222A35;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .45); font-size: 13px;
+}
+#rcapp-status .rcapp-dot { width: 10px; height: 10px; border-radius: 50%; background: #3FB950; }
+#rcapp-status[data-state="busy"] .rcapp-dot { background: #58A6FF; animation: rcapp-pulse 1s ease-in-out infinite; }
+#rcapp-status[data-state="warn"] .rcapp-dot { background: #F2C230; }
+#rcapp-status[data-state="bad"] .rcapp-dot { background: #E5484D; }
+#rcapp-when { color: #E8ECF1; white-space: nowrap; }
+#rcapp-line, #rcapp-errors { grid-column: 1 / -1; color: #8B96A5; line-height: 1.35; overflow-wrap: anywhere; }
+#rcapp-status[data-state="bad"] #rcapp-line { color: #F0A3A5; }
+#rcapp-errors { color: #F0A3A5; }
+#rcapp-update {
+  font: inherit; font-weight: 600; border: 0; border-radius: 6px; padding: 6px 12px; cursor: pointer;
+  background: #F2C230; color: #2A2105;
+}
+#rcapp-update:disabled { background: #2A3341; color: #8B96A5; cursor: default; }
+#rcapp-update:focus-visible, #rcapp-hide:focus-visible { outline: 2px solid #58A6FF; outline-offset: 2px; }
+#rcapp-hide { font: inherit; border: 0; background: none; color: #8B96A5; cursor: pointer; padding: 4px 6px; }
+#rcapp-status.is-small #rcapp-when, #rcapp-status.is-small #rcapp-line, #rcapp-status.is-small #rcapp-errors { display: none; }
+#rcapp-status.is-small { grid-template-columns: auto auto auto; }
+@keyframes rcapp-pulse { 50% { opacity: .35; } }
+@media (prefers-reduced-motion: reduce) { #rcapp-status[data-state="busy"] .rcapp-dot { animation: none; } }
+@media print { #rcapp-status { display: none; } }

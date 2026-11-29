@@ -21,6 +21,7 @@ EuroLeague (basketball):
   el-upcoming      next 7 days of games with each announced crew's figures
   el-backtest      walk-forward check of the player picks (docs/el_backtest.md, ~30 s)
   el-export        EuroLeague dashboard tables into data/dashboard/el_*.json
+  app              open the desktop app (the dashboard in its own window)
 """
 
 from __future__ import annotations
@@ -28,6 +29,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+from pathlib import Path
 
 import pandas as pd
 
@@ -179,11 +181,12 @@ def cmd_build() -> None:
     )
 
 
-def cmd_export_dashboard() -> None:
+def cmd_export_dashboard(out_dir: Path | None = None) -> None:
     """Build the dashboard tables from the downloaded data (run `fetch` first).
 
     Works in memory: data/matches.csv and data/referees.json (updated daily by the
-    GitHub job) are left untouched, so `git pull` never conflicts.
+    GitHub job) are left untouched, so `git pull` never conflicts. `out_dir` (the
+    desktop app's update) writes the tables somewhere other than data/dashboard/.
     """
     from referees.dashboard_export import build_tables, write_tables
 
@@ -203,7 +206,7 @@ def cmd_export_dashboard() -> None:
     tables = build_tables(
         joined, report, bets=settle(load_bets(), joined), backtest=backtest
     )
-    for path in write_tables(tables, DATA_DIR / "dashboard"):
+    for path in write_tables(tables, out_dir or DATA_DIR / "dashboard"):
         rows = len(json.loads(path.read_text(encoding="utf-8")))
         print(f"  {path.name}: {rows} rows, {path.stat().st_size / 1024:.0f} KB")
     dq = report["data_quality"]
@@ -320,7 +323,9 @@ def cmd_el_fetch() -> None:
     )
 
 
-def cmd_el_build() -> dict:
+def cmd_el_build(write: bool = True) -> dict:
+    """EuroLeague figures. `write=False` keeps them in memory (the desktop app must not
+    change data/euroleague_referees.json, which the GitHub job commits)."""
     import json
 
     from referees import euroleague as el
@@ -332,12 +337,14 @@ def cmd_el_build() -> dict:
             "No EuroLeague games saved yet: run `uv run referees el-fetch` first."
         )
     report = build(games, players, problems)
-    el.EL_JSON.write_text(
-        json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8"
-    )
+    if write:
+        el.EL_JSON.write_text(
+            json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8"
+        )
+    where = el.EL_JSON.relative_to(el.DATA_DIR.parent) if write else "memory only"
     print(
         f"{report['games']} games, {len(report['referees'])} referees, "
-        f"{len(report['players'])} player-seasons -> {el.EL_JSON.relative_to(el.DATA_DIR.parent)}"
+        f"{len(report['players'])} player-seasons -> {where}"
     )
     avg = report["league_average"]
     print(
@@ -446,13 +453,13 @@ def cmd_el_backtest() -> None:
     )
 
 
-def cmd_el_export() -> None:
+def cmd_el_export(out_dir: Path | None = None) -> None:
     from referees import euroleague as el
     from referees.config import PROJECT_ROOT
     from referees.dashboard_export import write_tables
     from referees.euroleague_export import build_tables, load_backtest
 
-    report = cmd_el_build()
+    report = cmd_el_build(write=out_dir is None)
     games, players, _ = el.load()
     print("Looking up the next 7 days of games and their crews...")
     try:
@@ -465,7 +472,7 @@ def cmd_el_export() -> None:
             "  PROBLEM: no docs/el_backtest.json yet: run `uv run referees el-backtest`"
         )
     tables = build_tables(games, players, report, upcoming, backtest)
-    out = DATA_DIR / "dashboard"
+    out = out_dir or DATA_DIR / "dashboard"
     for path in write_tables(tables, out):
         print(
             f"  {path.name}: {len(tables[path.stem])} rows, {path.stat().st_size // 1024} KB"
@@ -509,10 +516,17 @@ def main() -> None:
             "el-upcoming",
             "el-backtest",
             "el-export",
+            "app",
         ],
     )
     parser.add_argument(
         "--full", action="store_true", help="for fetch-ro: read every history page"
+    )
+    parser.add_argument(
+        "--out",
+        type=Path,
+        help="for export-dashboard / el-export: write the tables to this folder "
+        "(el-export then leaves data/euroleague_referees.json alone)",
     )
     parser.add_argument(
         "args",
@@ -531,7 +545,7 @@ def main() -> None:
     elif args.command == "build":
         cmd_build()
     elif args.command == "export-dashboard":
-        cmd_export_dashboard()
+        cmd_export_dashboard(args.out)
     elif args.command == "upcoming":
         cmd_upcoming()
     elif args.command == "backtest":
@@ -559,7 +573,11 @@ def main() -> None:
     elif args.command == "el-backtest":
         cmd_el_backtest()
     elif args.command == "el-export":
-        cmd_el_export()
+        cmd_el_export(args.out)
+    elif args.command == "app":
+        from referees.desktop.app import run
+
+        run()
     else:
         cmd_fetch()
         cmd_build()

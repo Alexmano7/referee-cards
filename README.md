@@ -119,6 +119,22 @@ A private dashboard on claude.ai: <https://claude.ai/artifact/AAbaGSrga4xFAG6SG4
   uv run referees export-dashboard
   ```
 
+## Desktop app
+The same dashboard in its own window on your PC, working from local files (no claude.ai needed).
+- **Open it:** double-click the **Referee cards** shortcut on the Desktop, or run `uv run referees app`.
+  To (re)create the shortcut: `powershell -ExecutionPolicy Bypass -File desktop\make_shortcut.ps1`.
+- **Updates:** when it opens and the data is more than 6 hours old, and whenever you click
+  **Update now** (bottom right). An update takes 1-5 minutes: it pulls the referee names Claude saved
+  (`git pull`), downloads new matches and EuroLeague games, and rebuilds every table. You keep
+  seeing the old data meanwhile, and **if a step fails the previous data stays** (the panel says why).
+- **What still needs Claude:** looking up announced referees, the Greek/Belgian/Portuguese referee
+  history, logging bets and the claude.ai dashboard. Type `refresh` in Claude Code for those; the app
+  picks up the saved referees at its next update.
+- **Where things are:** the tables in `data/dashboard/`, the update log and last result in
+  `.desktop/` (both git-ignored). The app never changes files the GitHub job commits.
+- The charts use the d3 library from the internet (cdnjs) unless a copy is saved in
+  `src/referees/desktop/vendor/d3.v7.9.0.min.js`.
+
 ## Testing
 ```bash
 uv run pytest

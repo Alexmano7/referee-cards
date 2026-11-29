@@ -255,6 +255,25 @@ after every commit, `git pull --rebase`, then `git push`, and report the pushed 
 - `el-export` writes the 11 `data/dashboard/el_*.json` tables (needs the network for crews).
 - Daily GitHub job: `el-fetch` + `el-build` (raw games kept with `actions/cache`, `continue-on-error`).
 
+## Desktop app (built 2026-11-30, user's choice: "Desktop app on my PC")
+- **pywebview** window (dependency added with the user's OK) showing the **same** `dashboard/index.html`;
+  no copy of the page exists. `src/referees/desktop/`: `runtime.js` is a local stand-in for the claude.ai
+  dashboard machinery (`dash.data/params/setParams/draw/calc/colors/onData`; setParams redraws at once
+  because the page scrolls on the next frame; params remembered in localStorage), `server.py` (127.0.0.1,
+  random port; `/data/all.json`, `/api/status|update|note` need the per-start `X-RC-Token` header),
+  `update.py`, `app.py`, `shell.js/.css` (status panel + Update now), `icon.py` (draws `desktop/referees.ico`).
+- Updates: on opening if `data/dashboard/fixtures.json` is > 6 h old, and the button. Steps: `git pull
+  --ff-only` (optional), `fetch`, `el-fetch` (optional), `export-dashboard --out <tmp>`, `el-export --out <tmp>`
+  (optional). Tables are swapped in only if all 10 football tables exist and parse; a failed step keeps the
+  old ones. `el-export --out` does **not** write `data/euroleague_referees.json` (bot-owned). Lock file,
+  log (secrets from `.env` blanked) and last result in `.desktop/` (git-ignored). Warning when > 24 h old.
+- Launch: shortcut to `.venv\Scripts\pythonw.exe -m referees.desktop` (made by `desktop/make_shortcut.ps1`).
+  That pythonw is a launcher: the window belongs to its child process. The page writes "PAGE: page loaded:
+  N tables, errors: [...]" to `.desktop/update.log`: read it to check the window without seeing it.
+- Page changes still need the claude.ai rules (stray_write etc.), since both use the same file.
+- d3 comes from cdnjs unless `src/referees/desktop/vendor/d3.v7.9.0.min.js` exists (offline use).
+- Tests: `tests/test_desktop.py` (fake steps, no network). Not automated: the window itself (checked by hand).
+
 ## Sofascore / datafc: tried and rejected (2026-11-06)
 - The user asked for Sofascore via the `datafc` package as a referee source. A throwaway trial
   (`uv run --no-project --with datafc`, not added to the project) got **HTTP 403 for every
@@ -284,7 +303,8 @@ Referees/
 ├─ config/model_params.json     # tuned model settings (written by `referees backtest`)
 ├─ config/bets.csv              # bet log (written by Claude on the user's request)
 ├─ docs/backtest.md / .json     # backtest report
-├─ dashboard/index.html         # the claude.ai dashboard page (stored there as files/index.html)
+├─ dashboard/index.html         # the dashboard page (claude.ai files/index.html, and the desktop app)
+├─ desktop/                     # desktop shortcut script + app icon
 ├─ src/referees/
 │  ├─ config.py      # leagues, seasons, paths, token
 │  ├─ fetch_csv.py   # football-data.co.uk download + read
@@ -308,6 +328,7 @@ Referees/
 │  ├─ euroleague_model.py # EuroLeague player projections and Hot Prediction picks
 │  ├─ euroleague_backtest.py # walk-forward check of the EuroLeague picks
 │  ├─ euroleague_export.py   # EuroLeague dashboard tables (el_*.json)
+│  ├─ desktop/          # desktop app (window, local server, runtime, update job)
 │  └─ cli.py         # `referees` command
 ├─ data/raw/{api,csv}/          # downloads (git-ignored)
 ├─ data/matches.csv             # joined match history (committed)
@@ -330,6 +351,7 @@ Referees/
 - Dashboard tables: `uv run referees export-dashboard` (after `fetch`)
 - EuroLeague: `uv run referees el-fetch` / `el-build` / `el-crew "A" "B" "C"` / `el-upcoming` /
   `el-backtest` / `el-export`
+- Desktop app: `uv run referees app` (or the Desktop shortcut); shortcut: `desktop\make_shortcut.ps1`
 - Tests: `uv run pytest`. Lint and format: `uv run ruff check .` / `uv run ruff format .`
 
 ## Conventions

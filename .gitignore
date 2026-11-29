@@ -29,3 +29,6 @@ Thumbs.db
 
 # Dashboard tables (rebuilt by `referees export-dashboard`, uploaded to claude.ai)
 data/dashboard/
+
+# Desktop app state (log, last update, window storage)
+.desktop/
