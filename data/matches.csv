@@ -730,6 +730,15 @@ BEL,2026,1414590536,2026-11-22T17:30:00+00:00,2026-11-22,FINISHED,,Anderlecht,Ou
 BEL,2026,1272200424,2026-11-22T12:30:00+00:00,2026-11-22,FINISHED,,Beveren,Gent,2026127098,Lawrence Visser,,Beveren,Gent,12:30,3,2,1,0,10,9,,0,
 BEL,2026,1374741855,2026-11-22T15:00:00+00:00,2026-11-22,FINISHED,,Kortrijk,St. Gilloise,2084615617,Kevin Van Damme,,Kortrijk,St. Gilloise,15:00,3,2,1,0,14,11,,0,
 BEL,2026,1452786115,2026-11-22T18:15:00+00:00,2026-11-22,FINISHED,,Lommel SK,Standard,,,,Lommel SK,Standard,18:15,1,0,0,1,12,9,,0,
+BEL,2026,1617790127,2026-11-27T19:45:00+00:00,2026-11-27,FINISHED,,Oud-Heverlee Leuven,Kortrijk,2016130755,Anthony Letellier,,Oud-Heverlee Leuven,Kortrijk,19:45,1,2,0,0,11,14,,0,
+BEL,2026,1058985004,2026-11-28T17:15:00+00:00,2026-11-28,FINISHED,,Cercle Brugge,Mechelen,,,,Cercle Brugge,Mechelen,17:15,2,5,0,1,12,12,,0,
+BEL,2026,1799841709,2026-11-28T19:45:00+00:00,2026-11-28,FINISHED,,Charleroi,Beveren,,,,Charleroi,Beveren,19:45,3,3,0,0,12,14,,0,
+BEL,2026,1299358946,2026-11-28T19:45:00+00:00,2026-11-28,FINISHED,,Lommel SK,Waregem,,,,Lommel SK,Waregem,19:45,3,2,0,0,9,9,,0,
+BEL,2026,1203093482,2026-11-28T15:00:00+00:00,2026-11-28,FINISHED,,Westerlo,RAAL La Louviere,,,,Westerlo,RAAL La Louviere,15:00,1,2,0,0,9,15,,0,
+BEL,2026,1299465916,2026-11-29T15:00:00+00:00,2026-11-29,FINISHED,,Antwerp,Anderlecht,,,,Antwerp,Anderlecht,15:00,3,2,0,0,14,12,,0,
+BEL,2026,1787250396,2026-11-29T12:30:00+00:00,2026-11-29,FINISHED,,St Truiden,Genk,,,,St Truiden,Genk,12:30,3,0,0,0,16,13,,0,
+BEL,2026,1192791396,2026-11-29T18:15:00+00:00,2026-11-29,FINISHED,,St. Gilloise,Gent,,,,St. Gilloise,Gent,18:15,2,1,0,0,7,9,,0,
+BEL,2026,1025990729,2026-11-29T17:30:00+00:00,2026-11-29,FINISHED,,Standard,Club Brugge,,,,Standard,Club Brugge,17:30,1,1,0,0,10,11,,0,
 BL1,2024,502371,2024-08-23T18:30:00+00:00,2024-08-23,FINISHED,1,Borussia Mönchengladbach,Bayer 04 Leverkusen,57519,Robert Schröder,Germany,M'gladbach,Leverkusen,19:30,1,0,0,0,11,7,,0,
 BL1,2024,502378,2024-08-24T13:30:00+00:00,2024-08-24,FINISHED,1,1. FSV Mainz 05,1. FC Union Berlin,253,Harm Osmers,Germany,Mainz,Union Berlin,14:30,1,3,0,0,9,15,,0,
 BL1,2024,502373,2024-08-24T16:30:00+00:00,2024-08-24,FINISHED,1,Borussia Dortmund,Eintracht Frankfurt,43878,Felix Zwayer,Germany,Dortmund,Ein Frankfurt,17:30,0,1,0,0,6,3,,0,
@@ -1432,6 +1441,15 @@ BL1,2026,565861,2026-11-21T17:30:00+00:00,2026-11-21,FINISHED,10,FC Schalke 04,V
 BL1,2026,565860,2026-11-21T14:30:00+00:00,2026-11-21,FINISHED,10,SV 07 Elversberg,SC Freiburg,65990,Richard Hempel,Germany,Elversberg,Freiburg,14:30,0,3,0,0,12,11,,0,
 BL1,2026,565864,2026-11-22T14:30:00+00:00,2026-11-22,FINISHED,10,FC Augsburg,1. FSV Mainz 05,15825,Martin Petersen,Germany,Augsburg,Mainz,14:30,1,3,0,0,10,12,,0,
 BL1,2026,565863,2026-11-22T16:30:00+00:00,2026-11-22,FINISHED,10,SV Werder Bremen,Hamburger SV,57518,Florian Badstübner,Germany,Werder Bremen,Hamburg,16:30,3,3,0,0,12,11,,0,
+BL1,2026,565869,2026-11-27T19:30:00+00:00,2026-11-27,FINISHED,11,SV Werder Bremen,Borussia Mönchengladbach,43878,Felix Zwayer,Germany,Werder Bremen,M'gladbach,19:30,2,3,0,0,10,11,,0,
+BL1,2026,565866,2026-11-28T14:30:00+00:00,2026-11-28,FINISHED,11,1. FC Köln,SV 07 Elversberg,57515,Sören Storks,Germany,FC Koln,Elversberg,14:30,1,1,0,0,5,10,,0,
+BL1,2026,565867,2026-11-28T14:30:00+00:00,2026-11-28,FINISHED,11,1. FSV Mainz 05,1. FC Union Berlin,57527,Timo Gerach,Germany,Mainz,Union Berlin,14:30,2,1,0,0,10,12,,0,
+BL1,2026,565874,2026-11-28T14:30:00+00:00,2026-11-28,FINISHED,11,Hamburger SV,FC Bayern München,15746,Bastian Dankert,Germany,Hamburg,Bayern Munich,14:30,3,0,0,1,15,8,,0,
+BL1,2026,565868,2026-11-28T14:30:00+00:00,2026-11-28,FINISHED,11,SC Paderborn 07,FC Schalke 04,58466,Florian Exner,Germany,Paderborn,Schalke 04,14:30,0,2,0,0,7,8,,0,
+BL1,2026,565870,2026-11-28T17:30:00+00:00,2026-11-28,FINISHED,11,VfB Stuttgart,Eintracht Frankfurt,9567,Sascha Stegemann,Germany,Stuttgart,Ein Frankfurt,17:30,4,1,0,0,13,9,,0,
+BL1,2026,565872,2026-11-29T18:30:00+00:00,2026-11-29,FINISHED,11,Borussia Dortmund,Bayer 04 Leverkusen,57517,Daniel Schlager,Germany,Dortmund,Leverkusen,18:30,2,1,0,0,11,7,,0,
+BL1,2026,565873,2026-11-29T14:30:00+00:00,2026-11-29,FINISHED,11,SC Freiburg,RB Leipzig,43922,Benjamin Brand,Germany,Freiburg,RB Leipzig,14:30,0,3,0,0,10,15,,0,
+BL1,2026,565871,2026-11-29T16:30:00+00:00,2026-11-29,FINISHED,11,TSG 1899 Hoffenheim,FC Augsburg,56230,Matthias Jöllenbeck,Germany,Hoffenheim,Augsburg,16:30,0,2,1,0,10,12,,0,
 FL1,2024,497958,2024-08-16T18:45:00+00:00,2024-08-16,FINISHED,1,Le Havre AC,Paris Saint-Germain FC,57042,Willy Delajod,France,Le Havre,Paris SG,19:45,3,0,0,0,9,9,,0,
 FL1,2024,497955,2024-08-17T19:00:00+00:00,2024-08-17,FINISHED,1,AS Monaco FC,AS Saint-Étienne,9374,Clément Turpin,France,Monaco,St Etienne,20:00,1,1,0,0,13,14,,0,
 FL1,2024,497951,2024-08-17T15:00:00+00:00,2024-08-17,FINISHED,1,Stade Brestois 29,Olympique de Marseille,43926,Benoît Bastien,France,Brest,Marseille,16:00,4,1,0,0,10,8,,0,
@@ -2143,6 +2161,15 @@ FL1,2026,559623,2026-11-21T19:45:00+00:00,2026-11-21,FINISHED,11,Racing Club de 
 FL1,2026,559626,2026-11-22T16:15:00+00:00,2026-11-22,FINISHED,11,FC Lorient,Stade Rennais FC 1901,64781,Marc Bollengier,France,Lorient,Rennes,16:15,2,2,0,1,11,19,,0,
 FL1,2026,559629,2026-11-22T19:45:00+00:00,2026-11-22,FINISHED,11,Olympique de Marseille,Le Mans FC,57092,Eric Wattellier,France,Marseille,Le Mans,19:45,3,4,0,0,14,11,,0,
 FL1,2026,559625,2026-11-22T14:00:00+00:00,2026-11-22,FINISHED,11,Paris FC,Angers SCO,57062,Aurélien Petit,France,Paris FC,Angers,14:00,1,1,0,0,17,12,,0,
+FL1,2026,559616,2026-11-27T19:45:00+00:00,2026-11-27,FINISHED,12,Stade Brestois 29,Paris FC,43886,Ruddy Buquet,France,Brest,Paris FC,19:45,2,3,0,0,9,14,,0,
+FL1,2026,559612,2026-11-28T16:15:00+00:00,2026-11-28,FINISHED,12,Angers SCO,Racing Club de Lens,57087,Romain Lissorgue,France,Angers,Lens,16:15,1,1,0,0,10,14,,0,
+FL1,2026,559613,2026-11-28T19:45:00+00:00,2026-11-28,FINISHED,12,Le Havre AC,RC Strasbourg Alsace,76682,Geoffrey Kubler,France,Le Havre,Strasbourg,19:45,0,2,1,0,12,10,,0,
+FL1,2026,559617,2026-11-28T19:45:00+00:00,2026-11-28,FINISHED,12,Le Mans FC,Lille OSC,57054,Mathieu Vernice,France,Le Mans,Lille,19:45,3,6,0,0,15,11,,0,
+FL1,2026,559620,2026-11-28T19:45:00+00:00,2026-11-28,FINISHED,12,OGC Nice,ES Troyes AC,57062,Aurélien Petit,France,Nice,Troyes,19:45,1,0,0,0,13,9,,0,
+FL1,2026,559614,2026-11-28T19:45:00+00:00,2026-11-28,FINISHED,12,Paris Saint-Germain FC,FC Lorient,57088,Bastien Dechepy,France,Paris SG,Lorient,19:45,1,0,0,0,10,5,,0,
+FL1,2026,559619,2026-11-29T14:00:00+00:00,2026-11-29,FINISHED,12,AJ Auxerre,Olympique de Marseille,43918,François Letexier,France,Auxerre,Marseille,14:00,3,0,1,0,13,10,,0,
+FL1,2026,559615,2026-11-29T19:45:00+00:00,2026-11-29,FINISHED,12,Olympique Lyonnais,AS Monaco FC,15548,Jérôme Brisard,France,Lyon,Monaco,19:45,2,2,0,0,19,9,,0,
+FL1,2026,559618,2026-11-29T16:15:00+00:00,2026-11-29,FINISHED,12,Toulouse FC,Stade Rennais FC 1901,57084,Guillaume Paradis,France,Toulouse,Rennes,16:15,1,3,0,0,12,11,,0,
 GR,2024,1559651514,2024-08-17T17:00:00+00:00,2024-08-17,FINISHED,,PAOK,Panserraikos,,,,PAOK,Panserraikos,18:00,1,3,0,0,13,6,,0,
 GR,2024,1456955382,2024-08-17T17:00:00+00:00,2024-08-17,FINISHED,,Volos NFC,Olympiakos,,,,Volos NFC,Olympiakos,18:00,3,2,1,0,18,22,,0,
 GR,2024,1664833289,2024-08-18T19:00:00+00:00,2024-08-18,FINISHED,,AEK,OFI Crete,,,,AEK,OFI Crete,20:00,3,2,0,0,13,12,,0,
@@ -2688,6 +2715,13 @@ GR,2026,1147681680,2026-11-22T17:30:00+00:00,2026-11-22,FINISHED,,PAOK,Kifisia,2
 GR,2026,1354834528,2026-11-22T15:30:00+00:00,2026-11-22,FINISHED,,Panathinaikos,OFI Crete,2048684746,Anastasios Papapetrou,,Panathinaikos,OFI Crete,15:30,1,2,0,0,23,13,,0,
 GR,2026,1830144376,2026-11-22T15:00:00+00:00,2026-11-22,FINISHED,,Panetolikos,Volos NFC,2044774879,Aléxandros Tsakalídis,,Panetolikos,Volos NFC,15:00,3,4,0,0,8,20,,0,
 GR,2026,1688224687,2026-11-23T15:00:00+00:00,2026-11-23,FINISHED,,Asteras Tripolis,Aris,2009755383,Konstantinos Tsetsilas,,Asteras Tripolis,Aris,15:00,3,1,0,0,13,9,,0,
+GR,2026,1617820711,2026-11-28T15:00:00+00:00,2026-11-28,FINISHED,,Iraklis,Panetolikos,,,,Iraklis,Panetolikos,15:00,3,3,0,0,17,16,,0,
+GR,2026,1501320439,2026-11-28T18:00:00+00:00,2026-11-28,FINISHED,,Kifisia,Kalamata,,,,Kifisia,Kalamata,18:00,2,3,0,0,16,14,,0,
+GR,2026,1585509005,2026-11-28T15:00:00+00:00,2026-11-28,FINISHED,,Volos NFC,Asteras Tripolis,,,,Volos NFC,Asteras Tripolis,15:00,3,4,0,0,18,19,,0,
+GR,2026,1564601629,2026-11-29T19:00:00+00:00,2026-11-29,FINISHED,,AEK,PAOK,,,,AEK,PAOK,19:00,4,2,0,0,14,18,,0,
+GR,2026,1158602679,2026-11-29T17:00:00+00:00,2026-11-29,FINISHED,,Aris,Olympiakos,,,,Aris,Olympiakos,17:00,2,2,0,0,8,17,,0,
+GR,2026,1020249114,2026-11-29T15:00:00+00:00,2026-11-29,FINISHED,,Atromitos,Panathinaikos,,,,Atromitos,Panathinaikos,15:00,2,0,0,0,13,23,,0,
+GR,2026,1864930129,2026-11-29T15:30:00+00:00,2026-11-29,FINISHED,,OFI Crete,Levadeiakos,,,,OFI Crete,Levadeiakos,15:30,3,3,0,0,17,22,,0,
 PD,2024,498613,2024-08-15T17:00:00+00:00,2024-08-15,FINISHED,1,Athletic Club,Getafe CF,215569,Alejandro Muñiz Ruiz,Spain,Ath Bilbao,Getafe,18:00,4,1,0,0,15,12,,0,
 PD,2024,498614,2024-08-15T19:30:00+00:00,2024-08-15,FINISHED,1,Real Betis Balompié,Girona FC,207048,Miguel Ortiz Arias,Spain,Betis,Girona,20:30,2,0,0,0,11,7,,0,
 PD,2024,498616,2024-08-16T17:00:00+00:00,2024-08-16,FINISHED,1,RC Celta de Vigo,Deportivo Alavés,214410,Alejandro Quintero González,Spain,Celta,Alaves,18:00,3,2,0,0,8,23,,0,
@@ -3577,6 +3611,15 @@ PD,2026,564749,2026-11-22T13:00:00+00:00,2026-11-22,FINISHED,13,FC Barcelona,Vil
 PD,2026,564753,2026-11-22T20:00:00+00:00,2026-11-22,FINISHED,13,Getafe CF,Club Atlético de Madrid,206211,Jesús Gil Manzano,Spain,Getafe,Ath Madrid,20:00,2,2,1,0,11,11,,0,
 PD,2026,564750,2026-11-22T15:15:00+00:00,2026-11-22,FINISHED,13,Real Racing Club de Santander,Real Sociedad de Fútbol,215612,Manuel Orellana Cid,Spain,Santander,Sociedad,15:15,2,2,0,0,10,10,,0,
 PD,2026,564757,2026-11-23T20:00:00+00:00,2026-11-23,FINISHED,13,Levante UD,Elche CF,214213,Francisco Hernández Maeso,Spain,Levante,Elche,20:00,4,1,0,0,14,12,,0,
+PD,2026,564765,2026-11-27T20:00:00+00:00,2026-11-27,FINISHED,14,Levante UD,Real Racing Club de Santander,214573,Miguel Sesma Espinosa,Spain,Levante,Santander,20:00,2,2,0,0,16,11,,0,
+PD,2026,564759,2026-11-28T17:30:00+00:00,2026-11-28,FINISHED,14,Elche CF,Club Atlético de Madrid,214410,Alejandro Quintero González,Spain,Elche,Ath Madrid,17:30,3,3,0,0,16,13,,0,
+PD,2026,564767,2026-11-28T15:15:00+00:00,2026-11-28,FINISHED,14,Málaga CF,Athletic Club,207048,Miguel Ortiz Arias,Spain,Malaga,Ath Bilbao,15:15,1,3,0,0,13,6,,0,
+PD,2026,564760,2026-11-28T13:00:00+00:00,2026-11-28,FINISHED,14,Real Betis Balompié,Rayo Vallecano de Madrid,129443,Luis Bestard Servera,Spain,Betis,Vallecano,13:00,4,2,0,0,10,14,,0,
+PD,2026,564762,2026-11-28T20:00:00+00:00,2026-11-28,FINISHED,14,Real Madrid CF,Deportivo Alavés,207113,César Soto Grado,Spain,Real Madrid,Alaves,20:00,4,3,1,0,9,11,,0,
+PD,2026,564758,2026-11-29T17:30:00+00:00,2026-11-29,FINISHED,14,RC Celta de Vigo,Villarreal CF,214122,Jon González Esteban,Spain,Celta,Villarreal,17:30,1,6,0,0,14,15,,0,
+PD,2026,564766,2026-11-29T15:15:00+00:00,2026-11-29,FINISHED,14,RC Deportivo La Coruña,FC Barcelona,57930,Isidro Díaz de Mera,Spain,La Coruna,Barcelona,15:15,1,2,0,0,15,8,,0,
+PD,2026,564764,2026-11-29T20:00:00+00:00,2026-11-29,FINISHED,14,Real Sociedad de Fútbol,Sevilla FC,265471,Carlos Muñiz Muñoz,Spain,Sociedad,Sevilla,20:00,1,4,0,0,7,14,,0,
+PD,2026,564761,2026-11-29T13:00:00+00:00,2026-11-29,FINISHED,14,Valencia CF,CA Osasuna,80747,Javier Alberola Rojas,,Valencia,Osasuna,13:00,3,2,0,0,11,16,,0,
 PL,2024,497410,2024-08-16T19:00:00+00:00,2024-08-16,FINISHED,1,Manchester United FC,Fulham FC,11446,Robert Jones,England,Man United,Fulham,20:00,2,3,0,0,12,10,R Jones,0,True
 PL,2024,497412,2024-08-17T14:00:00+00:00,2024-08-17,FINISHED,1,Arsenal FC,Wolverhampton Wanderers FC,23568,Jarred Gillett,Australia,Arsenal,Wolves,15:00,2,2,0,0,17,14,J Gillett,0,True
 PL,2024,497413,2024-08-17T14:00:00+00:00,2024-08-17,FINISHED,1,Everton FC,Brighton & Hove Albion FC,11430,Simon Hooper,England,Everton,Brighton,15:00,1,1,1,0,8,8,S Hooper,0,True
@@ -4447,6 +4490,16 @@ PL,2026,560648,2026-11-21T15:00:00+00:00,2026-11-21,FINISHED,11,Tottenham Hotspu
 PL,2026,560646,2026-11-22T14:00:00+00:00,2026-11-22,FINISHED,11,Hull City AFC,Brighton & Hove Albion FC,11309,Peter Bankes,England,Hull,Brighton,14:00,2,4,0,1,7,17,P Bankes,0,True
 PL,2026,560645,2026-11-22T16:30:00+00:00,2026-11-22,FINISHED,11,Liverpool FC,Manchester United FC,213813,Sam Barrott,England,Liverpool,Man United,16:30,1,0,0,1,15,7,S Barrott,0,True
 PL,2026,560649,2026-11-23T20:00:00+00:00,2026-11-23,FINISHED,11,Brentford FC,Everton FC,11585,Craig Pawson,England,Brentford,Everton,20:00,0,1,0,1,8,9,C Pawson,0,True
+PL,2026,560658,2026-11-27T20:00:00+00:00,2026-11-27,FINISHED,12,Nottingham Forest FC,Chelsea FC,11423,Andy Madley,England,Nott'm Forest,Chelsea,20:00,2,3,0,0,15,11,A Madley,0,True
+PL,2026,560653,2026-11-28T17:30:00+00:00,2026-11-28,FINISHED,12,Ipswich Town FC,Aston Villa FC,11405,Michael Salisbury,England,Ipswich,Aston Villa,17:30,2,5,0,0,16,11,M Salisbury,0,True
+PL,2026,560652,2026-11-28T15:00:00+00:00,2026-11-28,FINISHED,12,Leeds United FC,Coventry City FC,11520,Paul Tierney,England,Leeds,Coventry,15:00,1,1,0,0,12,11,P Tierney,0,True
+PL,2026,560655,2026-11-28T15:00:00+00:00,2026-11-28,FINISHED,12,Manchester United FC,Brentford FC,11446,Robert Jones,England,Man United,Brentford,15:00,3,1,0,0,9,17,R Jones,0,True
+PL,2026,560654,2026-11-29T16:30:00+00:00,2026-11-29,FINISHED,12,Arsenal FC,Manchester City FC,11327,John Brooks,England,Arsenal,Man City,16:30,4,4,0,0,18,14,J Brooks,0,True
+PL,2026,560659,2026-11-29T14:05:00+00:00,2026-11-29,FINISHED,12,Brighton & Hove Albion FC,Newcastle United FC,11430,Simon Hooper,England,Brighton,Newcastle,14:05,3,4,0,0,16,12,S Hooper,0,True
+PL,2026,560661,2026-11-29T14:05:00+00:00,2026-11-29,FINISHED,12,Crystal Palace FC,Hull City AFC,23568,Jarred Gillett,Australia,Crystal Palace,Hull,14:05,1,4,0,0,9,11,J Gillett,0,True
+PL,2026,560656,2026-11-29T12:00:00+00:00,2026-11-29,FINISHED,12,Everton FC,Liverpool FC,11605,Michael Oliver,England,Everton,Liverpool,12:00,2,1,0,0,13,8,M Oliver,0,True
+PL,2026,560657,2026-11-29T14:05:00+00:00,2026-11-29,FINISHED,12,Fulham FC,AFC Bournemouth,11494,Stuart Attwell,England,Fulham,Bournemouth,14:05,2,5,0,1,15,13,S Attwell,0,True
+PL,2026,560660,2026-11-29T14:05:00+00:00,2026-11-29,FINISHED,12,Sunderland AFC,Tottenham Hotspur FC,11309,Peter Bankes,England,Sunderland,Tottenham,14:05,2,2,1,0,10,13,P Bankes,0,True
 PPL,2024,504020,2024-08-09T19:15:00+00:00,2024-08-09,FINISHED,1,Sporting Clube de Portugal,Rio Ave FC,,,,Sp Lisbon,Rio Ave,20:15,2,2,0,0,9,14,,0,
 PPL,2024,504016,2024-08-10T14:30:00+00:00,2024-08-10,FINISHED,1,AVS,CD Nacional,,,,AVS,Nacional,15:30,1,1,0,0,8,13,,0,
 PPL,2024,504021,2024-08-10T17:00:00+00:00,2024-08-10,FINISHED,1,Casa Pia AC,Boavista FC,,,,Casa Pia,Boavista,18:00,2,1,0,0,12,6,,0,
@@ -5157,6 +5210,13 @@ PPL,2026,567351,2026-11-08T15:30:00+00:00,2026-11-08,FINISHED,11,CD Santa Clara,
 PPL,2026,567355,2026-11-08T20:30:00+00:00,2026-11-08,FINISHED,11,CF Estrela da Amadora,Sport Lisboa e Benfica,37386,António Nobre,Portugal,Estrela,Benfica,20:30,2,0,0,0,15,12,,0,
 PPL,2026,567354,2026-11-08T20:30:00+00:00,2026-11-08,FINISHED,11,Rio Ave FC,Sporting Clube de Braga,176741,Claudio Pereira,,Rio Ave,Sp Braga,20:30,2,1,0,0,12,22,,0,
 PPL,2026,567349,2026-11-08T18:00:00+00:00,2026-11-08,FINISHED,11,Vitória SC,FC Porto,98928,David Silva,Portugal,Guimaraes,Porto,18:00,2,4,0,0,13,11,,0,
+PPL,2026,567361,2026-11-27T20:15:00+00:00,2026-11-27,FINISHED,12,CS Marítimo,CD Nacional,242513,Miguel Fonseca,Portugal,Maritimo,Nacional,20:15,5,5,1,0,18,11,,0,
+PPL,2026,567364,2026-11-28T18:00:00+00:00,2026-11-28,FINISHED,12,Académico de Viseu FC,FC Alverca,176759,Vitor Ferreira,Portugal,Academico Viseu,Alverca,18:00,2,2,0,0,11,14,,0,
+PPL,2026,567362,2026-11-28T15:30:00+00:00,2026-11-28,FINISHED,12,FC Arouca,Rio Ave FC,231221,Diogo Rosa,Portugal,Arouca,Rio Ave,15:30,3,4,0,0,11,13,,0,
+PPL,2026,567357,2026-11-28T15:30:00+00:00,2026-11-28,FINISHED,12,Moreirense FC,CD Santa Clara,291275,Luí­s Carlos Mateus Filipe,Portugal,Moreirense,Santa Clara,15:30,3,3,0,0,9,26,,0,
+PPL,2026,567356,2026-11-28T20:30:00+00:00,2026-11-28,FINISHED,12,Vitória SC,CF Estrela da Amadora,38738,Inácio Pereira,Portugal,Guimaraes,Estrela,20:30,6,5,0,1,16,15,,0,
+PPL,2026,567358,2026-11-29T20:30:00+00:00,2026-11-29,FINISHED,12,FC Porto,Sporting Clube de Portugal,38806,João Pinheiro,Portugal,Porto,Sp Lisbon,20:30,2,1,0,0,16,12,,0,
+PPL,2026,567363,2026-11-29T18:00:00+00:00,2026-11-29,FINISHED,12,Gil Vicente FC,GD Estoril Praia,37655,Anzhony Rodrigues,Portugal,Gil Vicente,Estoril,18:00,3,1,0,0,15,13,,0,
 SA,2024,503051,2024-08-17T18:45:00+00:00,2024-08-17,FINISHED,1,AC Milan,Torino FC,10977,Fabio Maresca,Italy,Milan,Torino,19:45,2,4,0,0,10,7,,0,
 SA,2024,503045,2024-08-17T18:45:00+00:00,2024-08-17,FINISHED,1,Empoli FC,AC Monza,10985,Michael Fabbri,Italy,Empoli,Monza,19:45,0,2,0,0,16,19,,0,
 SA,2024,503046,2024-08-17T16:30:00+00:00,2024-08-17,FINISHED,1,Genoa CFC,FC Internazionale Milano,57882,Ermanno Feliciani,Italy,Genoa,Inter,17:30,1,2,0,0,15,14,,0,
@@ -6037,6 +6097,14 @@ SA,2026,558522,2026-11-22T14:00:00+00:00,2026-11-22,FINISHED,12,Bologna FC 1909,
 SA,2026,558521,2026-11-22T11:30:00+00:00,2026-11-22,FINISHED,12,Juventus FC,Venezia FC,135544,Alberto Arena,Italy,Juventus,Venezia,11:30,0,0,0,0,11,11,,0,
 SA,2026,558524,2026-11-22T14:00:00+00:00,2026-11-22,FINISHED,12,US Sassuolo Calcio,Genoa CFC,212567,Maria Caputi,Italy,Sassuolo,Genoa,14:00,1,0,0,0,11,9,,0,
 SA,2026,558519,2026-11-23T19:45:00+00:00,2026-11-23,FINISHED,12,AC Monza,ACF Fiorentina,11065,Daniele Doveri,Italy,Monza,Fiorentina,19:45,0,1,0,0,8,13,,0,
+SA,2026,558515,2026-11-27T19:45:00+00:00,2026-11-27,FINISHED,13,Venezia FC,Bologna FC 1909,57878,Andrea Colombo,Italy,Venezia,Bologna,19:45,3,3,0,0,11,11,,0,
+SA,2026,558518,2026-11-28T19:45:00+00:00,2026-11-28,FINISHED,13,FC Internazionale Milano,Genoa CFC,57842,Giovanni Ayroldi,Italy,Inter,Genoa,19:45,2,1,0,0,6,4,,0,
+SA,2026,558513,2026-11-28T14:00:00+00:00,2026-11-28,FINISHED,13,Frosinone Calcio,Parma Calcio 1913,188502,Kevin Bonacina,Italy,Frosinone,Parma,14:00,1,3,0,0,19,7,,0,
+SA,2026,558514,2026-11-28T17:00:00+00:00,2026-11-28,FINISHED,13,Torino FC,SS Lazio,11053,Daniele Chiffi,Italy,Torino,Lazio,17:00,1,0,0,0,13,11,,0,
+SA,2026,558512,2026-11-29T17:00:00+00:00,2026-11-29,FINISHED,13,AS Roma,AC Monza,97848,Giuseppe Collu,Italy,Roma,Monza,17:00,2,1,0,0,9,8,,0,
+SA,2026,558511,2026-11-29T19:45:00+00:00,2026-11-29,FINISHED,13,Como 1907,Juventus FC,11043,Maurizio Mariani,Italy,Como,Juventus,19:45,2,0,0,1,8,6,,0,
+SA,2026,558509,2026-11-29T14:00:00+00:00,2026-11-29,FINISHED,13,US Sassuolo Calcio,SSC Napoli,11079,Marco Guida,Italy,Sassuolo,Napoli,14:00,2,1,0,0,9,8,,0,
+SA,2026,558517,2026-11-29T11:30:00+00:00,2026-11-29,FINISHED,13,Udinese Calcio,ACF Fiorentina,10980,Federico La Penna,Italy,Udinese,Fiorentina,11:30,1,2,0,0,12,11,,0,
 SCO,2024,1549580158,2024-08-03T11:30:00+00:00,2024-08-03,FINISHED,,Hearts,Rangers,2009082962,N Walsh,,Hearts,Rangers,12:30,3,1,0,0,14,11,N Walsh,0,True
 SCO,2024,1766748577,2024-08-03T14:00:00+00:00,2024-08-03,FINISHED,,Motherwell,Ross County,2033781303,J Beaton,,Motherwell,Ross County,15:00,0,2,0,0,5,13,J Beaton,0,True
 SCO,2024,1491416493,2024-08-04T15:30:00+00:00,2024-08-04,FINISHED,,Celtic,Kilmarnock,2085294525,D Robertson,,Celtic,Kilmarnock,16:30,0,2,0,0,7,12,D Robertson,0,True
@@ -6576,3 +6644,9 @@ SCO,2026,1670524098,2026-11-21T15:00:00+00:00,2026-11-21,FINISHED,,Kilmarnock,Ab
 SCO,2026,1077929193,2026-11-21T20:00:00+00:00,2026-11-21,FINISHED,,Motherwell,Rangers,2073421733,C Spence,,Motherwell,Rangers,20:00,1,1,0,0,13,6,C Spence,0,True
 SCO,2026,1119074350,2026-11-24T19:45:00+00:00,2026-11-24,FINISHED,,Hibernian,Dundee,2051369101,D Nicolson,,Hibernian,Dundee,19:45,2,2,0,0,16,12,D Nicolson,0,True
 SCO,2026,1526565684,2026-11-24T20:00:00+00:00,2026-11-24,FINISHED,,Rangers,Aberdeen,2033781303,J Beaton,,Rangers,Aberdeen,20:00,2,4,0,0,12,14,J Beaton,0,True
+SCO,2026,1598232640,2026-11-28T15:00:00+00:00,2026-11-28,FINISHED,,Aberdeen,Dundee,2051440896,R Hardie,,Aberdeen,Dundee,15:00,2,2,0,0,14,14,R Hardie,0,True
+SCO,2026,1506050185,2026-11-28T15:00:00+00:00,2026-11-28,FINISHED,,Dundee United,St Johnstone,2064038935,M MacDermid,,Dundee United,St Johnstone,15:00,0,1,0,0,10,7,M MacDermid,0,True
+SCO,2026,1720185061,2026-11-28T17:45:00+00:00,2026-11-28,FINISHED,,Motherwell,Hibernian,2007444333,D Dickinson,,Motherwell,Hibernian,17:45,0,1,0,0,11,7,D Dickinson,0,True
+SCO,2026,1073803908,2026-11-28T15:00:00+00:00,2026-11-28,FINISHED,,Rangers,Falkirk,2074604285,R Lee,,Rangers,Falkirk,15:00,2,6,0,0,13,17,R Lee,0,True
+SCO,2026,1586011133,2026-11-28T15:00:00+00:00,2026-11-28,FINISHED,,St Mirren,Kilmarnock,2085294525,D Robertson,,St Mirren,Kilmarnock,15:00,2,2,0,0,10,19,D Robertson,0,True
+SCO,2026,1497378943,2026-11-29T15:00:00+00:00,2026-11-29,FINISHED,,Hearts,Celtic,2009082962,N Walsh,,Hearts,Celtic,15:00,3,5,0,0,13,21,N Walsh,0,True
