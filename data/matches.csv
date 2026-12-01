@@ -3620,6 +3620,7 @@ PD,2026,564758,2026-11-29T17:30:00+00:00,2026-11-29,FINISHED,14,RC Celta de Vigo
 PD,2026,564766,2026-11-29T15:15:00+00:00,2026-11-29,FINISHED,14,RC Deportivo La Coruña,FC Barcelona,57930,Isidro Díaz de Mera,Spain,La Coruna,Barcelona,15:15,1,2,0,0,15,8,,0,
 PD,2026,564764,2026-11-29T20:00:00+00:00,2026-11-29,FINISHED,14,Real Sociedad de Fútbol,Sevilla FC,265471,Carlos Muñiz Muñoz,Spain,Sociedad,Sevilla,20:00,1,4,0,0,7,14,,0,
 PD,2026,564761,2026-11-29T13:00:00+00:00,2026-11-29,FINISHED,14,Valencia CF,CA Osasuna,80747,Javier Alberola Rojas,,Valencia,Osasuna,13:00,3,2,0,0,11,16,,0,
+PD,2026,564763,2026-11-30T20:00:00+00:00,2026-11-30,FINISHED,14,RCD Espanyol de Barcelona,Getafe CF,206203,Juan Martínez Munuera,Spain,Espanol,Getafe,20:00,2,3,0,0,12,20,,0,
 PL,2024,497410,2024-08-16T19:00:00+00:00,2024-08-16,FINISHED,1,Manchester United FC,Fulham FC,11446,Robert Jones,England,Man United,Fulham,20:00,2,3,0,0,12,10,R Jones,0,True
 PL,2024,497412,2024-08-17T14:00:00+00:00,2024-08-17,FINISHED,1,Arsenal FC,Wolverhampton Wanderers FC,23568,Jarred Gillett,Australia,Arsenal,Wolves,15:00,2,2,0,0,17,14,J Gillett,0,True
 PL,2024,497413,2024-08-17T14:00:00+00:00,2024-08-17,FINISHED,1,Everton FC,Brighton & Hove Albion FC,11430,Simon Hooper,England,Everton,Brighton,15:00,1,1,1,0,8,8,S Hooper,0,True
@@ -5217,6 +5218,8 @@ PPL,2026,567357,2026-11-28T15:30:00+00:00,2026-11-28,FINISHED,12,Moreirense FC,C
 PPL,2026,567356,2026-11-28T20:30:00+00:00,2026-11-28,FINISHED,12,Vitória SC,CF Estrela da Amadora,38738,Inácio Pereira,Portugal,Guimaraes,Estrela,20:30,6,5,0,1,16,15,,0,
 PPL,2026,567358,2026-11-29T20:30:00+00:00,2026-11-29,FINISHED,12,FC Porto,Sporting Clube de Portugal,38806,João Pinheiro,Portugal,Porto,Sp Lisbon,20:30,2,1,0,0,16,12,,0,
 PPL,2026,567363,2026-11-29T18:00:00+00:00,2026-11-29,FINISHED,12,Gil Vicente FC,GD Estoril Praia,37655,Anzhony Rodrigues,Portugal,Gil Vicente,Estoril,18:00,3,1,0,0,15,13,,0,
+PPL,2026,567359,2026-11-30T20:15:00+00:00,2026-11-30,FINISHED,12,Casa Pia AC,Sporting Clube de Braga,37386,António Nobre,Portugal,Casa Pia,Sp Braga,20:15,3,2,1,1,9,14,,0,
+PPL,2026,567360,2026-11-30T20:15:00+00:00,2026-11-30,FINISHED,12,Sport Lisboa e Benfica,FC Famalicão,40158,Miguel Nogueira,Portugal,Benfica,Famalicao,20:15,0,2,0,0,9,12,,0,
 SA,2024,503051,2024-08-17T18:45:00+00:00,2024-08-17,FINISHED,1,AC Milan,Torino FC,10977,Fabio Maresca,Italy,Milan,Torino,19:45,2,4,0,0,10,7,,0,
 SA,2024,503045,2024-08-17T18:45:00+00:00,2024-08-17,FINISHED,1,Empoli FC,AC Monza,10985,Michael Fabbri,Italy,Empoli,Monza,19:45,0,2,0,0,16,19,,0,
 SA,2024,503046,2024-08-17T16:30:00+00:00,2024-08-17,FINISHED,1,Genoa CFC,FC Internazionale Milano,57882,Ermanno Feliciani,Italy,Genoa,Inter,17:30,1,2,0,0,15,14,,0,
@@ -6105,6 +6108,8 @@ SA,2026,558512,2026-11-29T17:00:00+00:00,2026-11-29,FINISHED,13,AS Roma,AC Monza
 SA,2026,558511,2026-11-29T19:45:00+00:00,2026-11-29,FINISHED,13,Como 1907,Juventus FC,11043,Maurizio Mariani,Italy,Como,Juventus,19:45,2,0,0,1,8,6,,0,
 SA,2026,558509,2026-11-29T14:00:00+00:00,2026-11-29,FINISHED,13,US Sassuolo Calcio,SSC Napoli,11079,Marco Guida,Italy,Sassuolo,Napoli,14:00,2,1,0,0,9,8,,0,
 SA,2026,558517,2026-11-29T11:30:00+00:00,2026-11-29,FINISHED,13,Udinese Calcio,ACF Fiorentina,10980,Federico La Penna,Italy,Udinese,Fiorentina,11:30,1,2,0,0,12,11,,0,
+SA,2026,558510,2026-11-30T19:45:00+00:00,2026-11-30,FINISHED,13,Cagliari Calcio,AC Milan,11060,Marco Di Bello,Italy,Cagliari,Milan,19:45,2,1,0,0,9,11,,0,
+SA,2026,558516,2026-11-30T17:30:00+00:00,2026-11-30,FINISHED,13,US Lecce,Atalanta BC,247212,Mattia Drigo,Italy,Lecce,Atalanta,17:30,3,1,0,0,13,10,,0,
 SCO,2024,1549580158,2024-08-03T11:30:00+00:00,2024-08-03,FINISHED,,Hearts,Rangers,2009082962,N Walsh,,Hearts,Rangers,12:30,3,1,0,0,14,11,N Walsh,0,True
 SCO,2024,1766748577,2024-08-03T14:00:00+00:00,2024-08-03,FINISHED,,Motherwell,Ross County,2033781303,J Beaton,,Motherwell,Ross County,15:00,0,2,0,0,5,13,J Beaton,0,True
 SCO,2024,1491416493,2024-08-04T15:30:00+00:00,2024-08-04,FINISHED,,Celtic,Kilmarnock,2085294525,D Robertson,,Celtic,Kilmarnock,16:30,0,2,0,0,7,12,D Robertson,0,True
