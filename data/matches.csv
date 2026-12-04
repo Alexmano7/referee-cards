@@ -3621,6 +3621,8 @@ PD,2026,564766,2026-11-29T15:15:00+00:00,2026-11-29,FINISHED,14,RC Deportivo La 
 PD,2026,564764,2026-11-29T20:00:00+00:00,2026-11-29,FINISHED,14,Real Sociedad de Fútbol,Sevilla FC,265471,Carlos Muñiz Muñoz,Spain,Sociedad,Sevilla,20:00,1,4,0,0,7,14,,0,
 PD,2026,564761,2026-11-29T13:00:00+00:00,2026-11-29,FINISHED,14,Valencia CF,CA Osasuna,80747,Javier Alberola Rojas,,Valencia,Osasuna,13:00,3,2,0,0,11,16,,0,
 PD,2026,564763,2026-11-30T20:00:00+00:00,2026-11-30,FINISHED,14,RCD Espanyol de Barcelona,Getafe CF,206203,Juan Martínez Munuera,Spain,Espanol,Getafe,20:00,2,3,0,0,12,20,,0,
+PD,2026,564857,2026-12-02T20:30:00+00:00,2026-12-02,FINISHED,23,FC Barcelona,Club Atlético de Madrid,206223,José Munuera Montero,Spain,Barcelona,Ath Madrid,20:30,3,1,0,0,10,11,,0,
+PD,2026,564855,2026-12-02T18:00:00+00:00,2026-12-02,FINISHED,23,Real Sociedad de Fútbol,Real Madrid CF,207080,José Sánchez Martínez,Spain,Sociedad,Real Madrid,18:00,3,1,0,0,10,9,,0,
 PL,2024,497410,2024-08-16T19:00:00+00:00,2024-08-16,FINISHED,1,Manchester United FC,Fulham FC,11446,Robert Jones,England,Man United,Fulham,20:00,2,3,0,0,12,10,R Jones,0,True
 PL,2024,497412,2024-08-17T14:00:00+00:00,2024-08-17,FINISHED,1,Arsenal FC,Wolverhampton Wanderers FC,23568,Jarred Gillett,Australia,Arsenal,Wolves,15:00,2,2,0,0,17,14,J Gillett,0,True
 PL,2024,497413,2024-08-17T14:00:00+00:00,2024-08-17,FINISHED,1,Everton FC,Brighton & Hove Albion FC,11430,Simon Hooper,England,Everton,Brighton,15:00,1,1,1,0,8,8,S Hooper,0,True
@@ -4501,6 +4503,15 @@ PL,2026,560661,2026-11-29T14:05:00+00:00,2026-11-29,FINISHED,12,Crystal Palace F
 PL,2026,560656,2026-11-29T12:00:00+00:00,2026-11-29,FINISHED,12,Everton FC,Liverpool FC,11605,Michael Oliver,England,Everton,Liverpool,12:00,2,1,0,0,13,8,M Oliver,0,True
 PL,2026,560657,2026-11-29T14:05:00+00:00,2026-11-29,FINISHED,12,Fulham FC,AFC Bournemouth,11494,Stuart Attwell,England,Fulham,Bournemouth,14:05,2,5,0,1,15,13,S Attwell,0,True
 PL,2026,560660,2026-11-29T14:05:00+00:00,2026-11-29,FINISHED,12,Sunderland AFC,Tottenham Hotspur FC,11309,Peter Bankes,England,Sunderland,Tottenham,14:05,2,2,1,0,10,13,P Bankes,0,True
+PL,2026,560668,2026-12-01T20:00:00+00:00,2026-12-01,FINISHED,13,Coventry City FC,Ipswich Town FC,113767,Andrew Kitchen,England,Coventry,Ipswich,20:00,0,2,0,0,8,13,A Kitchen,0,True
+PL,2026,560671,2026-12-02T20:15:00+00:00,2026-12-02,FINISHED,13,AFC Bournemouth,Brighton & Hove Albion FC,11378,Tony Harrington,England,Bournemouth,Brighton,20:15,1,2,0,0,13,19,T Harrington,0,True
+PL,2026,560666,2026-12-02T20:15:00+00:00,2026-12-02,FINISHED,13,Aston Villa FC,Everton FC,11620,Thomas Bramall,England,Aston Villa,Everton,20:15,3,4,0,0,9,9,T Bramall,0,True
+PL,2026,560667,2026-12-02T20:15:00+00:00,2026-12-02,FINISHED,13,Brentford FC,Arsenal FC,213813,Sam Barrott,England,Brentford,Arsenal,20:15,1,2,0,0,8,11,S Barrott,0,True
+PL,2026,560665,2026-12-02T19:30:00+00:00,2026-12-02,FINISHED,13,Chelsea FC,Crystal Palace FC,214210,Thomas Kirk,England,Chelsea,Crystal Palace,19:30,1,4,0,0,4,12,T Kirk,0,True
+PL,2026,560664,2026-12-02T19:30:00+00:00,2026-12-02,FINISHED,13,Hull City AFC,Nottingham Forest FC,11585,Craig Pawson,England,Hull,Nott'm Forest,19:30,3,1,0,0,11,13,C Pawson,0,True
+PL,2026,560663,2026-12-02T19:30:00+00:00,2026-12-02,FINISHED,13,Liverpool FC,Sunderland AFC,81840,Lewis Smith,England,Liverpool,Sunderland,19:30,1,1,0,0,6,8,L Smith,0,True
+PL,2026,560669,2026-12-02T19:30:00+00:00,2026-12-02,FINISHED,13,Manchester City FC,Leeds United FC,11443,Chris Kavanagh,England,Man City,Leeds,19:30,0,0,0,0,9,13,C Kavanagh,0,True
+PL,2026,560670,2026-12-02T20:15:00+00:00,2026-12-02,FINISHED,13,Newcastle United FC,Manchester United FC,11469,Darren England,England,Newcastle,Man United,20:15,3,3,0,0,15,11,D England,0,True
 PPL,2024,504020,2024-08-09T19:15:00+00:00,2024-08-09,FINISHED,1,Sporting Clube de Portugal,Rio Ave FC,,,,Sp Lisbon,Rio Ave,20:15,2,2,0,0,9,14,,0,
 PPL,2024,504016,2024-08-10T14:30:00+00:00,2024-08-10,FINISHED,1,AVS,CD Nacional,,,,AVS,Nacional,15:30,1,1,0,0,8,13,,0,
 PPL,2024,504021,2024-08-10T17:00:00+00:00,2024-08-10,FINISHED,1,Casa Pia AC,Boavista FC,,,,Casa Pia,Boavista,18:00,2,1,0,0,12,6,,0,
@@ -6655,3 +6666,9 @@ SCO,2026,1720185061,2026-11-28T17:45:00+00:00,2026-11-28,FINISHED,,Motherwell,Hi
 SCO,2026,1073803908,2026-11-28T15:00:00+00:00,2026-11-28,FINISHED,,Rangers,Falkirk,2074604285,R Lee,,Rangers,Falkirk,15:00,2,6,0,0,13,17,R Lee,0,True
 SCO,2026,1586011133,2026-11-28T15:00:00+00:00,2026-11-28,FINISHED,,St Mirren,Kilmarnock,2085294525,D Robertson,,St Mirren,Kilmarnock,15:00,2,2,0,0,10,19,D Robertson,0,True
 SCO,2026,1497378943,2026-11-29T15:00:00+00:00,2026-11-29,FINISHED,,Hearts,Celtic,2009082962,N Walsh,,Hearts,Celtic,15:00,3,5,0,0,13,21,N Walsh,0,True
+SCO,2026,1599998576,2026-12-02T19:45:00+00:00,2026-12-02,FINISHED,,Dundee,Celtic,2033781303,J Beaton,,Dundee,Celtic,19:45,0,1,0,0,10,11,J Beaton,0,True
+SCO,2026,1388127375,2026-12-02T19:45:00+00:00,2026-12-02,FINISHED,,Falkirk,Motherwell,2099208464,K Clancy,,Falkirk,Motherwell,19:45,1,4,0,1,10,15,K Clancy,0,True
+SCO,2026,1811288086,2026-12-02T19:45:00+00:00,2026-12-02,FINISHED,,Hearts,Aberdeen,2064038935,M MacDermid,,Hearts,Aberdeen,19:45,2,4,0,0,9,23,M MacDermid,0,True
+SCO,2026,1093243390,2026-12-02T19:45:00+00:00,2026-12-02,FINISHED,,Kilmarnock,Hibernian,2005932040,C Scott,,Kilmarnock,Hibernian,19:45,0,2,0,1,12,9,C Scott,0,True
+SCO,2026,1491454891,2026-12-02T19:45:00+00:00,2026-12-02,FINISHED,,Rangers,Dundee United,2096621910,S McLean,,Rangers,Dundee United,19:45,1,1,0,0,13,9,S McLean,0,True
+SCO,2026,1432064369,2026-12-02T19:45:00+00:00,2026-12-02,FINISHED,,St Johnstone,St Mirren,2051369101,D Nicolson,,St Johnstone,St Mirren,19:45,2,2,0,0,14,13,D Nicolson,0,True
