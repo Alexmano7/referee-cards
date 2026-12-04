@@ -334,6 +334,14 @@ BEL,2026-11-21,Zulte Waregem,Antwerp,Nicolas Laforge,/referee/bel/nicolas-laforg
 BEL,2026-11-22,Beveren,Gent,Lawrence Visser,/referee/bel/lawrence-visser
 BEL,2026-11-22,Kortrijk,Union Saint-Gilloise,Kevin Van Damme,/referee/bel/kevin-van-damme
 BEL,2026-11-27,OH Leuven,Kortrijk,Anthony Letellier,/referee/unk/anthony-letellier
+BEL,2026-11-28,Cercle Brugge,Mechelen,Massimiliano Ledda,/referee/unk/massimiliano-ledda
+BEL,2026-11-28,Charleroi,Beveren,Jasper Vergoote,/referee/bel/jasper-vergoote
+BEL,2026-11-28,Lommel,Zulte Waregem,Wim Smet,/referee/bel/wim-smet
+BEL,2026-11-28,Westerlo,La Louvière,Wesli De Cremer,/referee/bel/wesli-de-cremer
+BEL,2026-11-29,Antwerp,Anderlecht,Lawrence Visser,/referee/bel/lawrence-visser
+BEL,2026-11-29,Sint-Truiden,Genk,Jan Boterberg,/referee/bel/jan-boterberg
+BEL,2026-11-29,Standard Liège,Club Brugge,Bram Van Driessche,/referee/bel/bram-van-driessche
+BEL,2026-11-29,Union Saint-Gilloise,Gent,Nicolas Laforge,/referee/bel/nicolas-laforge
 GR,2025-08-23,Aris,Volos N.F.C.,Aléxandros Tsakalídis,/referee/gre/alexandros-tsakalidis
 GR,2025-08-23,Olympiacos,Asteras Tripoli,Tasos Sidiropoulos,/referee/gre/tasos-sidiropoulos
 GR,2025-08-23,Panetolikos,Atromitos,Melétios Gioumatzídis,/referee/gre/meletios-gioumatzidis
@@ -531,7 +539,7 @@ GR,2026-04-18,Aris,Volos N.F.C.,Fotis Polychronis,/referee/unk/fotis-polychronis
 GR,2026-04-18,Atromitos,Larissa,Konstantinos Katikos,/referee/unk/konstantinos-katikos
 GR,2026-04-18,OFI Crete,Levadiakos,Alexandros Katsikogiannis,/referee/gre/alexandros-katsikogiannis
 GR,2026-04-18,Panetolikos,Panserraikos,Tasos Sidiropoulos,/referee/gre/tasos-sidiropoulos
-GR,2026-04-19,AEK Athens,PAOK,Jesús Gil,/referee/gre/jesus-gil
+GR,2026-04-19,AEK Athens,PAOK,Jesús Gil Manzano,/referee/esp/jesus-gil-manzano
 GR,2026-04-19,Panathinaikos,Olympiacos,Halil Umut Meler,/referee/tur/halil-umut-meler
 GR,2026-04-22,Asteras Tripoli,Panetolikos,Ioánnis Papadópoulos,/referee/gre/ioannis-papadopoulos
 GR,2026-04-22,Larissa,AE Kifisia,Anastasios Papapetrou,/referee/gre/anastasios-papapetrou
@@ -551,9 +559,9 @@ GR,2026-05-09,Larissa,Asteras Tripoli,Ángelos Evangélou,/referee/gre/angelos-e
 GR,2026-05-09,Panserraikos,AE Kifisia,Ioánnis Papadópoulos,/referee/gre/ioannis-papadopoulos
 GR,2026-05-10,AEK Athens,Panathinaikos,Harm Osmers,/referee/ger/harm-osmers
 GR,2026-05-10,Aris,OFI Crete,Geórgios Kókkinos,/referee/gre/georgios-kokkinos
-GR,2026-05-10,Olympiacos,PAOK,José María Sánchez,/referee/esp/jose-maria-sanchez
+GR,2026-05-10,Olympiacos,PAOK,José María Sanchez Martínez,/referee/esp/jose-maria-sanchez-martinez
 GR,2026-05-10,Volos N.F.C.,Levadiakos,Melétios Gioumatzídis,/referee/gre/meletios-gioumatzidis
-GR,2026-05-12,AE Kifisia,Atromitos,Vassilis Fotias,/referee/gre/vassilis-fotias
+GR,2026-05-12,AE Kifisia,Atromitos,Vasílios Fotiás,/referee/gre/vasilios-fotias
 GR,2026-05-12,Asteras Tripoli,Panserraikos,Anastasios Papapetrou,/referee/gre/anastasios-papapetrou
 GR,2026-05-12,Panetolikos,Larissa,Aléxandros Tsakalídis,/referee/gre/alexandros-tsakalidis
 GR,2026-05-13,Levadiakos,OFI Crete,Panagiotis Koukoulas,/referee/unk/panagiotis-koukoulas
@@ -646,6 +654,13 @@ GR,2026-11-22,PAOK,AE Kifisia,Athanásios Tzílos,/referee/gre/athanasios-tzilos
 GR,2026-11-22,Panathinaikos,OFI Crete,Anastasios Papapetrou,/referee/gre/anastasios-papapetrou
 GR,2026-11-22,Panetolikos,Volos N.F.C.,Aléxandros Tsakalídis,/referee/gre/alexandros-tsakalidis
 GR,2026-11-23,Asteras Tripoli,Aris,Konstantinos Tsetsilas,/referee/gre/konstantinos-tsetsilas
+GR,2026-11-28,AE Kifisia,Kalamata,Melétios Gioumatzídis,/referee/gre/meletios-gioumatzidis
+GR,2026-11-28,Iraklis,Panetolikos,Konstantinos Katoikos,/referee/unk/konstantinos-katoikos
+GR,2026-11-28,Volos N.F.C.,Asteras Tripoli,Spyridon Zampalas,/referee/gre/spyridon-zampalas
+GR,2026-11-29,AEK Athens,PAOK,Irfan Peljto,/referee/bih/irfan-peljto
+GR,2026-11-29,Aris,Olympiacos,Aléxandros Tsakalídis,/referee/gre/alexandros-tsakalidis
+GR,2026-11-29,Atromitos,Panathinaikos,Konstantinos Tsetsilas,/referee/gre/konstantinos-tsetsilas
+GR,2026-11-29,OFI Crete,Levadiakos,Christos Vergetis,/referee/gre/christos-vergetis
 PPL,2025-08-08,Casa Pia AC,Sporting CP,Gustavo Fernandes Correia,/referee/por/gustavo-fernandes-correia
 PPL,2025-08-09,CD Nacional,Gil Vicente FC,David Silva,/referee/unk/david-silva
 PPL,2025-08-09,FC Arouca,AFS,Sérgio Guelho,/referee/unk/sergio-guelho
@@ -885,10 +900,10 @@ PPL,2026-03-21,FC Famalicão,CD Nacional,Pedro Ramalho,/referee/unk/pedro-ramalh
 PPL,2026-03-21,Moreirense FC,FC Arouca,João António Ferreira Gonçalves,/referee/por/joao-antonio-ferreira-goncalves
 PPL,2026-03-21,Santa Clara,Gil Vicente FC,Cláudio Pereira,/referee/por/claudio-pereira
 PPL,2026-03-22,Braga,FC Porto,António Emanuel de Carvalho Nobre,/referee/por/antonio-emanuel-de-carvalho-nobre
-PPL,2026-03-22,Estoril Praia,Rio Ave FC,André Narciso,/referee/por/andre-narciso
+PPL,2026-03-22,Estoril Praia,Rio Ave FC,André Filipe Domingues da Silva Narciso,/referee/por/andre-filipe-domingues-da-silva-narciso
 PPL,2026-03-22,FC Alverca,Sporting CP,João Pinheiro,/referee/por/joao-pinheiro
 PPL,2026-04-03,Gil Vicente FC,AFS,Luís Filipe,/referee/unk/luis-filipe
-PPL,2026-04-03,Sporting CP,Santa Clara,André Narciso,/referee/por/andre-narciso
+PPL,2026-04-03,Sporting CP,Santa Clara,André Filipe Domingues da Silva Narciso,/referee/por/andre-filipe-domingues-da-silva-narciso
 PPL,2026-04-03,Vitória SC,CD Tondela,Carlos Macedo,/referee/unk/carlos-macedo
 PPL,2026-04-04,FC Porto,FC Famalicão,Sérgio Guelho,/referee/unk/sergio-guelho
 PPL,2026-04-04,Moreirense FC,Braga,Bruno José Costa,/referee/unk/bruno-jose-costa
@@ -925,7 +940,7 @@ PPL,2026-05-02,FC Arouca,Santa Clara,Ricardo Baixinho,/referee/por/ricardo-baixi
 PPL,2026-05-02,FC Famalicão,Benfica,Gustavo Fernandes Correia,/referee/por/gustavo-fernandes-correia
 PPL,2026-05-02,Moreirense FC,Estrela Amadora,Helder Malheiro,/referee/por/helder-malheiro
 PPL,2026-05-03,Braga,Estoril Praia,Anzhony Rodrigues,/referee/unk/anzhony-rodrigues
-PPL,2026-05-03,Casa Pia AC,CD Tondela,André Narciso,/referee/por/andre-narciso
+PPL,2026-05-03,Casa Pia AC,CD Tondela,André Filipe Domingues da Silva Narciso,/referee/por/andre-filipe-domingues-da-silva-narciso
 PPL,2026-05-03,Rio Ave FC,Gil Vicente FC,Fabio Verissimo,/referee/por/fabio-verissimo
 PPL,2026-05-10,AFS,FC Porto,Carlos Macedo,/referee/unk/carlos-macedo
 PPL,2026-05-10,FC Alverca,Estoril Praia,Iancu Vasilica,/referee/unk/iancu-vasilica
@@ -957,7 +972,7 @@ PPL,2026-08-15,Académico de Viseu,Santa Clara,João António Ferreira Gonçalve
 PPL,2026-08-15,FC Alverca,Estrela Amadora,José Bessa,/referee/unk/jose-bessa
 PPL,2026-08-15,Rio Ave FC,FC Porto,Miguel Fonseca,/referee/unk/miguel-fonseca
 PPL,2026-08-16,CD Nacional,Estoril Praia,Bruno José Ribeiro Pires da Costa,/referee/por/bruno-jose-ribeiro-pires-da-costa
-PPL,2026-08-16,FC Arouca,Moreirense FC,André Narciso,/referee/por/andre-narciso
+PPL,2026-08-16,FC Arouca,Moreirense FC,André Filipe Domingues da Silva Narciso,/referee/por/andre-filipe-domingues-da-silva-narciso
 PPL,2026-08-16,FC Famalicão,Marítimo,Miguel Nogueira,/referee/por/miguel-nogueira
 PPL,2026-08-17,Casa Pia AC,Benfica,João Pinheiro,/referee/por/joao-pinheiro
 PPL,2026-08-22,Estoril Praia,Rio Ave FC,Carlos Macedo,/referee/unk/carlos-macedo
@@ -975,7 +990,7 @@ PPL,2026-08-30,CD Nacional,Estrela Amadora,Carlos Macedo,/referee/unk/carlos-mac
 PPL,2026-08-30,Casa Pia AC,Moreirense FC,Luis Godinho,/referee/por/luis-godinho
 PPL,2026-08-30,FC Famalicão,Gil Vicente FC,David Rafael Oliveira da Silva,/referee/por/david-rafael-oliveira-da-silva
 PPL,2026-08-31,Benfica,Estoril Praia,Hélder Carvalho,/referee/unk/helder-carvalho
-PPL,2026-08-31,Braga,Vitória SC,André Narciso,/referee/por/andre-narciso
+PPL,2026-08-31,Braga,Vitória SC,André Filipe Domingues da Silva Narciso,/referee/por/andre-filipe-domingues-da-silva-narciso
 PPL,2026-09-04,FC Porto,Moreirense FC,António Emanuel de Carvalho Nobre,/referee/por/antonio-emanuel-de-carvalho-nobre
 PPL,2026-09-05,Estrela Amadora,FC Famalicão,Vítor Jorge Fernandes Ferreira,/referee/por/vitor-jorge-fernandes-ferreira
 PPL,2026-09-05,FC Alverca,Braga,Luis Godinho,/referee/por/luis-godinho
@@ -1001,7 +1016,7 @@ PPL,2026-09-19,FC Alverca,Rio Ave FC,Luís Filipe,/referee/unk/luis-filipe
 PPL,2026-09-19,Gil Vicente FC,Marítimo,Bruno José Ribeiro Pires da Costa,/referee/por/bruno-jose-ribeiro-pires-da-costa
 PPL,2026-09-19,Sporting CP,FC Arouca,David Rafael Oliveira da Silva,/referee/por/david-rafael-oliveira-da-silva
 PPL,2026-09-20,Estoril Praia,Casa Pia AC,Pedro Ramalho,/referee/unk/pedro-ramalho
-PPL,2026-09-20,Estrela Amadora,Académico de Viseu,André Narciso,/referee/por/andre-narciso
+PPL,2026-09-20,Estrela Amadora,Académico de Viseu,André Filipe Domingues da Silva Narciso,/referee/por/andre-filipe-domingues-da-silva-narciso
 PPL,2026-09-20,FC Porto,Benfica,Miguel Nogueira,/referee/por/miguel-nogueira
 PPL,2026-09-20,Santa Clara,Braga,Fabio Verissimo,/referee/por/fabio-verissimo
 PPL,2026-09-20,Vitória SC,Moreirense FC,Sérgio Guelho,/referee/unk/sergio-guelho
@@ -1044,3 +1059,15 @@ PPL,2026-11-08,Rio Ave FC,Braga,Cláudio Pereira,/referee/por/claudio-pereira
 PPL,2026-11-08,Santa Clara,Gil Vicente FC,Diogo Rosa,/referee/unk/diogo-rosa
 PPL,2026-11-08,Vitória SC,FC Porto,David Rafael Oliveira da Silva,/referee/por/david-rafael-oliveira-da-silva
 PPL,2026-11-27,Marítimo,CD Nacional,Miguel Fonseca,/referee/unk/miguel-fonseca
+PPL,2026-11-28,Académico de Viseu,FC Alverca,Vitor Ferreira,/referee/por/vitor-ferreira
+PPL,2026-11-28,FC Arouca,Rio Ave FC,Diogo Rosa,/referee/unk/diogo-rosa
+PPL,2026-11-28,Moreirense FC,Santa Clara,Luís Filipe,/referee/unk/luis-filipe
+PPL,2026-11-28,Vitória SC,Estrela Amadora,Cláudio Pereira,/referee/por/claudio-pereira
+PPL,2026-11-29,FC Porto,Sporting CP,João Pinheiro,/referee/por/joao-pinheiro
+PPL,2026-11-29,Gil Vicente FC,Estoril Praia,Anzhony Rodrigues,/referee/unk/anzhony-rodrigues
+PPL,2026-11-30,Benfica,FC Famalicão,Miguel Nogueira,/referee/por/miguel-nogueira
+PPL,2026-11-30,Casa Pia AC,Braga,António Emanuel de Carvalho Nobre,/referee/por/antonio-emanuel-de-carvalho-nobre
+PPL,2026-12-04,Sporting CP,Marítimo,Luis Godinho,/referee/por/luis-godinho
+PPL,2026-12-05,Braga,FC Arouca,João Pinheiro,/referee/por/joao-pinheiro
+PPL,2026-12-05,CD Nacional,Benfica,Fabio Verissimo,/referee/por/fabio-verissimo
+PPL,2026-12-05,Santa Clara,FC Porto,António Emanuel de Carvalho Nobre,/referee/por/antonio-emanuel-de-carvalho-nobre
