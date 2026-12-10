@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T18:48:09+00:00",
+ "generated_at": "2026-12-10T20:44:44+00:00",
  "seasons": [
   "2024/25",
   "2025/26",
@@ -980,7 +980,7 @@
     "referee_away_cards_per_match": null,
     "prob_over_3_5": 77.5,
     "fair_over_3_5": 1.29,
-    "fair_under_3_5": 4.45,
+    "fair_under_3_5": 4.44,
     "prob_over_4_5": 62.4,
     "fair_over_4_5": 1.6,
     "fair_under_4_5": 2.66,
@@ -993,16 +993,16 @@
     "away_prob_over_2_5": 50.3,
     "distribution": [
      0.0064,
-     0.0296,
+     0.0297,
      0.0712,
-     0.1177,
-     0.1506,
+     0.1178,
+     0.1507,
      0.1589,
-     0.1439,
+     0.1438,
      0.1148,
-     0.0825,
+     0.0824,
      0.0541,
-     0.0328,
+     0.0327,
      0.0375
     ],
     "referee_factor": 1.138,
@@ -1611,7 +1611,7 @@
     "adjusted_pct_over_3_5": 82.3,
     "adjusted_pct_over_4_5": 69.5,
     "adjusted_pct_over_5_5": 52.9,
-    "model_factor": 1.045
+    "model_factor": 1.044
    },
    "next_fixture": null
   },
@@ -2055,7 +2055,7 @@
     "adjusted_pct_over_3_5": 78.6,
     "adjusted_pct_over_4_5": 63.1,
     "adjusted_pct_over_5_5": 50.0,
-    "model_factor": 1.021
+    "model_factor": 1.02
    },
    "next_fixture": null
   },
@@ -2115,7 +2115,7 @@
     "adjusted_pct_over_3_5": 78.6,
     "adjusted_pct_over_4_5": 63.1,
     "adjusted_pct_over_5_5": 50.0,
-    "model_factor": 1.024
+    "model_factor": 1.023
    },
    "next_fixture": null
   },
@@ -2658,7 +2658,7 @@
     "adjusted_pct_over_3_5": 78.0,
     "adjusted_pct_over_4_5": 61.8,
     "adjusted_pct_over_5_5": 45.9,
-    "model_factor": 1.116
+    "model_factor": 1.115
    },
    "next_fixture": null
   },
@@ -4413,7 +4413,7 @@
     "adjusted_pct_over_3_5": 80.0,
     "adjusted_pct_over_4_5": 49.6,
     "adjusted_pct_over_5_5": 35.9,
-    "model_factor": 1.013
+    "model_factor": 1.012
    },
    "next_fixture": null
   },
@@ -5319,7 +5319,7 @@
     "adjusted_pct_over_3_5": 73.9,
     "adjusted_pct_over_4_5": 54.8,
     "adjusted_pct_over_5_5": 37.1,
-    "model_factor": 1.082
+    "model_factor": 1.081
    },
    "next_fixture": null
   },
@@ -5988,7 +5988,7 @@
     "adjusted_pct_over_3_5": 75.8,
     "adjusted_pct_over_4_5": 55.1,
     "adjusted_pct_over_5_5": 38.7,
-    "model_factor": 0.933
+    "model_factor": 0.934
    },
    "next_fixture": null
   },
@@ -6795,7 +6795,7 @@
     "adjusted_pct_over_3_5": 66.4,
     "adjusted_pct_over_4_5": 54.9,
     "adjusted_pct_over_5_5": 29.3,
-    "model_factor": 0.966
+    "model_factor": 0.967
    },
    "next_fixture": null
   },
@@ -10716,7 +10716,7 @@
     "adjusted_pct_over_3_5": 60.0,
     "adjusted_pct_over_4_5": 42.5,
     "adjusted_pct_over_5_5": 27.0,
-    "model_factor": 1.018
+    "model_factor": 1.017
    },
    "next_fixture": null
   },
@@ -15427,7 +15427,7 @@
     "adjusted_pct_over_3_5": 53.5,
     "adjusted_pct_over_4_5": 40.5,
     "adjusted_pct_over_5_5": 26.5,
-    "model_factor": 1.029
+    "model_factor": 1.028
    },
    "next_fixture": null
   },
@@ -23398,7 +23398,7 @@
     "adjusted_pct_over_3_5": 43.4,
     "adjusted_pct_over_4_5": 22.8,
     "adjusted_pct_over_5_5": 13.2,
-    "model_factor": 0.953
+    "model_factor": 0.954
    },
    "next_fixture": null
   },
@@ -24656,7 +24656,7 @@
     "adjusted_home_cards_per_match": 2.12,
     "adjusted_away_cards_per_match": 2.44,
     "model_receives_factor": 1.095,
-    "model_draws_factor": 1.032
+    "model_draws_factor": 1.031
    }
   },
   {
@@ -25231,7 +25231,7 @@
     "adjusted_cards_per_match": 1.68,
     "adjusted_home_cards_per_match": 1.46,
     "adjusted_away_cards_per_match": 1.97,
-    "model_receives_factor": 0.883,
+    "model_receives_factor": 0.884,
     "model_draws_factor": 1.058
    }
   },
@@ -26276,7 +26276,7 @@
     "adjusted_home_cards_per_match": 1.41,
     "adjusted_away_cards_per_match": 2.04,
     "model_receives_factor": 0.914,
-    "model_draws_factor": 1.028
+    "model_draws_factor": 1.027
    }
   },
   {
@@ -28374,7 +28374,7 @@
     "adjusted_home_cards_per_match": 1.91,
     "adjusted_away_cards_per_match": 2.03,
     "model_receives_factor": 1.002,
-    "model_draws_factor": 0.96
+    "model_draws_factor": 0.961
    }
   },
   {
@@ -28471,7 +28471,7 @@
     "adjusted_cards_per_match": 1.62,
     "adjusted_home_cards_per_match": 1.7,
     "adjusted_away_cards_per_match": 1.62,
-    "model_receives_factor": 0.891,
+    "model_receives_factor": 0.892,
     "model_draws_factor": 0.917
    }
   },
@@ -28830,7 +28830,7 @@
     "adjusted_home_cards_per_match": 1.7,
     "adjusted_away_cards_per_match": 2.08,
     "model_receives_factor": 0.979,
-    "model_draws_factor": 1.024
+    "model_draws_factor": 1.023
    }
   },
   {
@@ -31276,7 +31276,7 @@
     "adjusted_home_cards_per_match": 2.17,
     "adjusted_away_cards_per_match": 2.77,
     "model_receives_factor": 0.918,
-    "model_draws_factor": 1.101
+    "model_draws_factor": 1.1
    }
   },
   {
@@ -35146,7 +35146,7 @@
     "adjusted_home_cards_per_match": 1.45,
     "adjusted_away_cards_per_match": 2.04,
     "model_receives_factor": 0.895,
-    "model_draws_factor": 1.053
+    "model_draws_factor": 1.052
    }
   },
   {
@@ -39398,7 +39398,7 @@
     "adjusted_home_cards_per_match": 1.57,
     "adjusted_away_cards_per_match": 2.1,
     "model_receives_factor": 0.974,
-    "model_draws_factor": 0.866
+    "model_draws_factor": 0.867
    }
   },
   {
@@ -39452,7 +39452,7 @@
     "adjusted_home_cards_per_match": 1.96,
     "adjusted_away_cards_per_match": 2.03,
     "model_receives_factor": 1.038,
-    "model_draws_factor": 0.95
+    "model_draws_factor": 0.951
    }
   },
   {
@@ -39800,7 +39800,7 @@
     "adjusted_home_cards_per_match": 2.11,
     "adjusted_away_cards_per_match": 1.97,
     "model_receives_factor": 1.043,
-    "model_draws_factor": 0.946
+    "model_draws_factor": 0.947
    }
   },
   {
@@ -41282,7 +41282,7 @@
    "referee_home_cards_per_match": null,
    "referee_away_matches": 0,
    "referee_away_cards_per_match": null,
-   "prob_over_3_5": 59.9,
+   "prob_over_3_5": 59.8,
    "fair_over_3_5": 1.67,
    "fair_under_3_5": 2.49,
    "prob_over_4_5": 40.4,
@@ -41304,7 +41304,7 @@
     0.1623,
     0.1127,
     0.0671,
-    0.035,
+    0.0349,
     0.0162,
     0.0067,
     0.0038
@@ -41580,7 +41580,7 @@
     0.0807,
     0.0411,
     0.0183,
-    0.0072,
+    0.0073,
     0.0026,
     0.0012
    ],
@@ -41588,7 +41588,7 @@
    "home_receives_factor": 1.021,
    "away_receives_factor": 1.043,
    "home_draws_factor": 0.891,
-   "away_draws_factor": 0.946
+   "away_draws_factor": 0.947
   },
   {
    "league": "BL1",
@@ -41726,7 +41726,7 @@
    "fair_over_3_5": 1.69,
    "fair_under_3_5": 2.46,
    "prob_over_4_5": 40.9,
-   "fair_over_4_5": 2.44,
+   "fair_over_4_5": 2.45,
    "fair_under_4_5": 1.69,
    "prob_over_5_5": 25.5,
    "fair_over_5_5": 3.93,
@@ -41793,13 +41793,13 @@
    "distribution": [
     0.0339,
     0.1094,
-    0.1816,
+    0.1815,
     0.2064,
     0.1807,
     0.1298,
     0.0797,
-    0.0429,
-    0.0207,
+    0.043,
+    0.0208,
     0.0091,
     0.0037,
     0.0021
@@ -41848,7 +41848,7 @@
    "distribution": [
     0.0129,
     0.056,
-    0.1217,
+    0.1218,
     0.1766,
     0.1922,
     0.1675,
@@ -41877,7 +41877,7 @@
    "referee_source": null,
    "source_url": null,
    "projected_cards": 3.74,
-   "projected_booking_points": 39.2,
+   "projected_booking_points": 39.3,
    "basis": "model: both teams and league (referee not appointed yet)",
    "home_cards_received": 1.92,
    "away_cards_received": 1.74,
@@ -41898,15 +41898,15 @@
    "fair_under_5_5": 1.21,
    "home_prob_over_1_5": 48.6,
    "home_prob_over_2_5": 22.6,
-   "away_prob_over_1_5": 62.1,
+   "away_prob_over_1_5": 62.2,
    "away_prob_over_2_5": 35.2,
    "distribution": [
     0.0239,
     0.0891,
-    0.1663,
+    0.1662,
     0.207,
     0.1934,
-    0.1446,
+    0.1447,
     0.0902,
     0.0483,
     0.0226,
@@ -41948,7 +41948,7 @@
    "prob_over_4_5": 32.0,
    "fair_over_4_5": 3.12,
    "fair_under_4_5": 1.47,
-   "prob_over_5_5": 17.5,
+   "prob_over_5_5": 17.6,
    "fair_over_5_5": 5.7,
    "fair_under_5_5": 1.21,
    "home_prob_over_1_5": 54.0,
@@ -42014,7 +42014,7 @@
     0.01,
     0.0433,
     0.0963,
-    0.1465,
+    0.1466,
     0.1715,
     0.1646,
     0.1348,
@@ -42114,7 +42114,7 @@
    "fair_over_4_5": 4.2,
    "fair_under_4_5": 1.31,
    "prob_over_5_5": 11.7,
-   "fair_over_5_5": 8.52,
+   "fair_over_5_5": 8.51,
    "fair_under_5_5": 1.13,
    "home_prob_over_1_5": 38.1,
    "home_prob_over_2_5": 14.8,
@@ -42125,8 +42125,8 @@
     0.1215,
     0.2006,
     0.2209,
-    0.1823,
-    0.1204,
+    0.1824,
+    0.1205,
     0.0663,
     0.0313,
     0.0129,
@@ -42185,7 +42185,7 @@
     0.0968,
     0.0534,
     0.0258,
-    0.0111,
+    0.011,
     0.0043,
     0.0022
    ],
@@ -42275,7 +42275,7 @@
    "prob_over_3_5": 66.6,
    "fair_over_3_5": 1.5,
    "fair_under_3_5": 2.99,
-   "prob_over_4_5": 47.8,
+   "prob_over_4_5": 47.7,
    "fair_over_4_5": 2.09,
    "fair_under_4_5": 1.91,
    "prob_over_5_5": 30.6,
@@ -42288,7 +42288,7 @@
    "distribution": [
     0.0106,
     0.0482,
-    0.1094,
+    0.1095,
     0.1658,
     0.1885,
     0.1715,
@@ -42302,7 +42302,7 @@
    "referee_factor": null,
    "home_receives_factor": 0.895,
    "away_receives_factor": 1.14,
-   "home_draws_factor": 1.053,
+   "home_draws_factor": 1.052,
    "away_draws_factor": 1.181
   },
   {
@@ -42449,7 +42449,7 @@
    "home_prob_over_1_5": 55.2,
    "home_prob_over_2_5": 28.2,
    "away_prob_over_1_5": 64.7,
-   "away_prob_over_2_5": 38.0,
+   "away_prob_over_2_5": 37.9,
    "distribution": [
     0.0173,
     0.0702,
@@ -42457,7 +42457,7 @@
     0.1925,
     0.1953,
     0.1585,
-    0.1072,
+    0.1071,
     0.0621,
     0.0315,
     0.0142,
@@ -42508,7 +42508,7 @@
    "distribution": [
     0.0312,
     0.1082,
-    0.1876,
+    0.1875,
     0.2168,
     0.1879,
     0.1303,
@@ -42520,7 +42520,7 @@
     0.0009
    ],
    "referee_factor": null,
-   "home_receives_factor": 0.891,
+   "home_receives_factor": 0.892,
    "away_receives_factor": 0.991,
    "home_draws_factor": 0.917,
    "away_draws_factor": 0.986
@@ -42621,9 +42621,9 @@
     0.1382,
     0.1896,
     0.195,
-    0.1606,
+    0.1605,
     0.1101,
-    0.0648,
+    0.0647,
     0.0333,
     0.0152,
     0.0063,
@@ -42632,7 +42632,7 @@
    "referee_factor": null,
    "home_receives_factor": 0.979,
    "away_receives_factor": 1.066,
-   "home_draws_factor": 1.024,
+   "home_draws_factor": 1.023,
    "away_draws_factor": 1.052
   },
   {
@@ -42702,7 +42702,7 @@
    "referee_source": null,
    "source_url": null,
    "projected_cards": 4.67,
-   "projected_booking_points": 50.5,
+   "projected_booking_points": 50.4,
    "basis": "model: both teams and league (referee not appointed yet)",
    "home_cards_received": 2.02,
    "away_cards_received": 2.43,
@@ -42830,16 +42830,16 @@
    "fair_under_4_5": 1.94,
    "prob_over_5_5": 31.3,
    "fair_over_5_5": 3.2,
-   "fair_under_5_5": 1.46,
+   "fair_under_5_5": 1.45,
    "home_prob_over_1_5": 60.1,
    "home_prob_over_2_5": 33.0,
    "away_prob_over_1_5": 72.6,
    "away_prob_over_2_5": 47.3,
    "distribution": [
     0.0101,
-    0.0465,
+    0.0466,
     0.1069,
-    0.1635,
+    0.1636,
     0.1877,
     0.1724,
     0.1319,
@@ -43052,12 +43052,12 @@
    "fair_over_5_5": 3.72,
    "fair_under_5_5": 1.37,
    "home_prob_over_1_5": 48.5,
-   "home_prob_over_2_5": 22.4,
+   "home_prob_over_2_5": 22.5,
    "away_prob_over_1_5": 75.1,
    "away_prob_over_2_5": 50.7,
    "distribution": [
     0.0132,
-    0.0571,
+    0.0572,
     0.1235,
     0.178,
     0.1926,
@@ -43087,7 +43087,7 @@
    "referee_source": null,
    "source_url": null,
    "projected_cards": 4.02,
-   "projected_booking_points": 43.5,
+   "projected_booking_points": 43.4,
    "basis": "model: both teams and league (referee not appointed yet)",
    "home_cards_received": 1.57,
    "away_cards_received": 2.21,
@@ -43112,7 +43112,7 @@
    "away_prob_over_2_5": 41.4,
    "distribution": [
     0.018,
-    0.0722,
+    0.0723,
     0.1452,
     0.1945,
     0.1954,
@@ -43170,20 +43170,20 @@
     0.1309,
     0.2091,
     0.2227,
-    0.1778,
+    0.1779,
     0.1136,
     0.0605,
     0.0276,
     0.011,
     0.0039,
-    0.0012,
+    0.0013,
     0.0005
    ],
    "referee_factor": null,
    "home_receives_factor": 0.896,
    "away_receives_factor": 0.974,
    "home_draws_factor": 0.935,
-   "away_draws_factor": 0.866
+   "away_draws_factor": 0.867
   },
   {
    "league": "BL1",
@@ -43285,7 +43285,7 @@
     0.1162,
     0.075,
     0.0433,
-    0.0227,
+    0.0228,
     0.011,
     0.0083
    ],
@@ -43604,7 +43604,7 @@
    "home_prob_over_1_5": 57.0,
    "home_prob_over_2_5": 30.0,
    "away_prob_over_1_5": 63.8,
-   "away_prob_over_2_5": 37.0,
+   "away_prob_over_2_5": 36.9,
    "distribution": [
     0.0169,
     0.0688,
@@ -43642,7 +43642,7 @@
    "home_cards_received": 2.33,
    "away_cards_received": 3.08,
    "projected_home_cards": 2.34,
-   "projected_away_cards": 3.03,
+   "projected_away_cards": 3.02,
    "referee_home_matches": 0,
    "referee_home_cards_per_match": null,
    "referee_away_matches": 0,
@@ -43726,7 +43726,7 @@
     0.0987,
     0.065,
     0.0391,
-    0.0217,
+    0.0218,
     0.0212
    ],
    "referee_factor": null,
@@ -43767,12 +43767,12 @@
    "fair_over_5_5": 3.72,
    "fair_under_5_5": 1.37,
    "home_prob_over_1_5": 66.4,
-   "home_prob_over_2_5": 39.9,
+   "home_prob_over_2_5": 39.8,
    "away_prob_over_1_5": 59.9,
    "away_prob_over_2_5": 32.8,
    "distribution": [
     0.0173,
-    0.0663,
+    0.0664,
     0.1308,
     0.1765,
     0.1835,
@@ -43814,7 +43814,7 @@
    "referee_away_cards_per_match": null,
    "prob_over_3_5": 55.5,
    "fair_over_3_5": 1.8,
-   "fair_under_3_5": 2.24,
+   "fair_under_3_5": 2.25,
    "prob_over_4_5": 36.0,
    "fair_over_4_5": 2.78,
    "fair_under_4_5": 1.56,
@@ -43870,7 +43870,7 @@
    "prob_over_3_5": 44.4,
    "fair_over_3_5": 2.25,
    "fair_under_3_5": 1.8,
-   "prob_over_4_5": 25.7,
+   "prob_over_4_5": 25.8,
    "fair_over_4_5": 3.88,
    "fair_under_4_5": 1.35,
    "prob_over_5_5": 13.1,
@@ -43882,7 +43882,7 @@
    "away_prob_over_2_5": 31.0,
    "distribution": [
     0.0331,
-    0.1128,
+    0.1127,
     0.1922,
     0.2184,
     0.1861,
@@ -43987,7 +43987,7 @@
    "fair_over_5_5": 3.02,
    "fair_under_5_5": 1.5,
    "home_prob_over_1_5": 57.8,
-   "home_prob_over_2_5": 30.7,
+   "home_prob_over_2_5": 30.8,
    "away_prob_over_1_5": 75.9,
    "away_prob_over_2_5": 51.6,
    "distribution": [
@@ -44048,7 +44048,7 @@
    "distribution": [
     0.0084,
     0.0371,
-    0.0846,
+    0.0847,
     0.1329,
     0.1615,
     0.1618,
@@ -44211,7 +44211,7 @@
    "away_prob_over_1_5": 64.9,
    "away_prob_over_2_5": 38.1,
    "distribution": [
-    0.0146,
+    0.0147,
     0.0618,
     0.1304,
     0.1835,
@@ -44330,7 +44330,7 @@
     0.1349,
     0.0989,
     0.0652,
-    0.0392,
+    0.0393,
     0.0218,
     0.0213
    ],
@@ -44462,7 +44462,7 @@
    "referee_source": null,
    "source_url": null,
    "projected_cards": 3.32,
-   "projected_booking_points": 35.3,
+   "projected_booking_points": 35.4,
    "basis": "model: both teams and league (referee not appointed yet)",
    "home_cards_received": 1.89,
    "away_cards_received": 1.59,
@@ -44487,15 +44487,15 @@
    "away_prob_over_2_5": 24.0,
    "distribution": [
     0.0363,
-    0.1204,
-    0.1996,
+    0.1203,
+    0.1995,
     0.2206,
     0.1829,
     0.1213,
     0.067,
     0.0318,
     0.0132,
-    0.0048,
+    0.0049,
     0.0016,
     0.0007
    ],
@@ -44587,7 +44587,7 @@
    "fair_under_3_5": 3.87,
    "prob_over_4_5": 57.9,
    "fair_over_4_5": 1.73,
-   "fair_under_4_5": 2.38,
+   "fair_under_4_5": 2.37,
    "prob_over_5_5": 41.5,
    "fair_over_5_5": 2.41,
    "fair_under_5_5": 1.71,
@@ -44598,8 +44598,8 @@
    "distribution": [
     0.0078,
     0.0354,
-    0.0827,
-    0.1323,
+    0.0828,
+    0.1324,
     0.1628,
     0.1642,
     0.1414,
@@ -44632,7 +44632,7 @@
    "home_cards_received": 2.03,
    "away_cards_received": 1.79,
    "projected_home_cards": 1.86,
-   "projected_away_cards": 2.12,
+   "projected_away_cards": 2.11,
    "referee_home_matches": 0,
    "referee_home_cards_per_match": null,
    "referee_away_matches": 0,
@@ -44821,9 +44821,9 @@
     0.1272,
     0.1738,
     0.1828,
-    0.1578,
+    0.1577,
     0.1163,
-    0.0754,
+    0.0753,
     0.0437,
     0.0231,
     0.0112,
@@ -44864,7 +44864,7 @@
    "fair_over_4_5": 3.3,
    "fair_under_4_5": 1.44,
    "prob_over_5_5": 17.0,
-   "fair_over_5_5": 5.9,
+   "fair_over_5_5": 5.89,
    "fair_under_5_5": 1.2,
    "home_prob_over_1_5": 56.6,
    "home_prob_over_2_5": 29.6,
@@ -44874,7 +44874,7 @@
     0.0314,
     0.1036,
     0.1756,
-    0.2039,
+    0.2038,
     0.1822,
     0.1337,
     0.0838,
@@ -44919,14 +44919,14 @@
    "fair_over_4_5": 3.33,
    "fair_under_4_5": 1.43,
    "prob_over_5_5": 16.1,
-   "fair_over_5_5": 6.23,
+   "fair_over_5_5": 6.22,
    "fair_under_5_5": 1.19,
    "home_prob_over_1_5": 44.9,
    "home_prob_over_2_5": 19.6,
    "away_prob_over_1_5": 62.4,
    "away_prob_over_2_5": 35.4,
    "distribution": [
-    0.0266,
+    0.0265,
     0.0962,
     0.1745,
     0.2111,
@@ -45052,7 +45052,7 @@
    "referee_factor": null,
    "home_receives_factor": 0.895,
    "away_receives_factor": 1.081,
-   "home_draws_factor": 1.053,
+   "home_draws_factor": 1.052,
    "away_draws_factor": 0.941
   },
   {
@@ -45317,8 +45317,8 @@
     0.1835,
     0.1939,
     0.164,
-    0.1157,
-    0.07,
+    0.1156,
+    0.0699,
     0.037,
     0.0174,
     0.0074,
@@ -45354,7 +45354,7 @@
    "referee_away_cards_per_match": null,
    "prob_over_3_5": 64.5,
    "fair_over_3_5": 1.55,
-   "fair_under_3_5": 2.81,
+   "fair_under_3_5": 2.82,
    "prob_over_4_5": 46.7,
    "fair_over_4_5": 2.14,
    "fair_under_4_5": 1.87,
@@ -45572,7 +45572,7 @@
    "referee_home_cards_per_match": null,
    "referee_away_matches": 0,
    "referee_away_cards_per_match": null,
-   "prob_over_3_5": 62.8,
+   "prob_over_3_5": 62.7,
    "fair_over_3_5": 1.59,
    "fair_under_3_5": 2.68,
    "prob_over_4_5": 43.5,
@@ -45592,7 +45592,7 @@
     0.1784,
     0.1929,
     0.1669,
-    0.1204,
+    0.1203,
     0.0744,
     0.0402,
     0.0193,
@@ -45636,7 +45636,7 @@
    "prob_over_5_5": 35.7,
    "fair_over_5_5": 2.8,
    "fair_under_5_5": 1.55,
-   "home_prob_over_1_5": 71.0,
+   "home_prob_over_1_5": 70.9,
    "home_prob_over_2_5": 45.2,
    "away_prob_over_1_5": 68.1,
    "away_prob_over_2_5": 41.8,
@@ -45689,7 +45689,7 @@
    "fair_over_4_5": 3.17,
    "fair_under_4_5": 1.46,
    "prob_over_5_5": 17.2,
-   "fair_over_5_5": 5.83,
+   "fair_over_5_5": 5.82,
    "fair_under_5_5": 1.21,
    "home_prob_over_1_5": 51.8,
    "home_prob_over_2_5": 25.3,
@@ -45712,7 +45712,7 @@
    "referee_factor": null,
    "home_receives_factor": 1.043,
    "away_receives_factor": 1.037,
-   "home_draws_factor": 0.946,
+   "home_draws_factor": 0.947,
    "away_draws_factor": 0.95
   },
   {
@@ -45755,7 +45755,7 @@
     0.1215,
     0.2006,
     0.2209,
-    0.1823,
+    0.1824,
     0.1204,
     0.0663,
     0.0313,
@@ -45767,7 +45767,7 @@
    "referee_factor": null,
    "home_receives_factor": 0.974,
    "away_receives_factor": 1.021,
-   "home_draws_factor": 0.866,
+   "home_draws_factor": 0.867,
    "away_draws_factor": 0.891
   },
   {
@@ -45849,7 +45849,7 @@
    "referee_away_cards_per_match": null,
    "prob_over_3_5": 52.3,
    "fair_over_3_5": 1.91,
-   "fair_under_3_5": 2.09,
+   "fair_under_3_5": 2.1,
    "prob_over_4_5": 32.9,
    "fair_over_4_5": 3.04,
    "fair_under_4_5": 1.49,
@@ -46022,12 +46022,12 @@
    "fair_over_5_5": 4.04,
    "fair_under_5_5": 1.33,
    "home_prob_over_1_5": 54.5,
-   "home_prob_over_2_5": 27.6,
+   "home_prob_over_2_5": 27.7,
    "away_prob_over_1_5": 67.8,
    "away_prob_over_2_5": 41.4,
    "distribution": [
     0.0193,
-    0.0724,
+    0.0723,
     0.1391,
     0.1829,
     0.1851,
@@ -46244,7 +46244,7 @@
    "home_prob_over_1_5": 43.9,
    "home_prob_over_2_5": 18.9,
    "away_prob_over_1_5": 66.2,
-   "away_prob_over_2_5": 39.6,
+   "away_prob_over_2_5": 39.5,
    "distribution": [
     0.0233,
     0.0875,
@@ -46289,7 +46289,7 @@
    "referee_away_cards_per_match": null,
    "prob_over_3_5": 71.4,
    "fair_over_3_5": 1.4,
-   "fair_under_3_5": 3.5,
+   "fair_under_3_5": 3.49,
    "prob_over_4_5": 54.4,
    "fair_over_4_5": 1.84,
    "fair_under_4_5": 2.2,
@@ -46307,7 +46307,7 @@
     0.1429,
     0.1694,
     0.1647,
-    0.1367,
+    0.1366,
     0.0995,
     0.0648,
     0.0384,
@@ -46397,7 +46397,7 @@
    "referee_home_cards_per_match": null,
    "referee_away_matches": 0,
    "referee_away_cards_per_match": null,
-   "prob_over_3_5": 75.4,
+   "prob_over_3_5": 75.3,
    "fair_over_3_5": 1.33,
    "fair_under_3_5": 4.06,
    "prob_over_4_5": 59.6,
@@ -46456,7 +46456,7 @@
    "fair_over_3_5": 1.99,
    "fair_under_3_5": 2.01,
    "prob_over_4_5": 31.9,
-   "fair_over_4_5": 3.14,
+   "fair_over_4_5": 3.13,
    "fair_under_4_5": 1.47,
    "prob_over_5_5": 18.2,
    "fair_over_5_5": 5.51,
@@ -46523,10 +46523,10 @@
    "distribution": [
     0.0478,
     0.1453,
-    0.221,
+    0.2209,
     0.224,
     0.1703,
-    0.1035,
+    0.1036,
     0.0525,
     0.0228,
     0.0087,
@@ -46627,7 +46627,7 @@
    "fair_over_5_5": 1.9,
    "fair_under_5_5": 2.11,
    "home_prob_over_1_5": 80.8,
-   "home_prob_over_2_5": 58.8,
+   "home_prob_over_2_5": 58.7,
    "away_prob_over_1_5": 77.8,
    "away_prob_over_2_5": 54.3,
    "distribution": [
@@ -46683,7 +46683,7 @@
    "fair_under_5_5": 1.54,
    "home_prob_over_1_5": 76.4,
    "home_prob_over_2_5": 52.4,
-   "away_prob_over_1_5": 59.8,
+   "away_prob_over_1_5": 59.9,
    "away_prob_over_2_5": 32.8,
    "distribution": [
     0.0118,
@@ -46789,7 +46789,7 @@
    "fair_over_4_5": 1.82,
    "fair_under_4_5": 2.22,
    "prob_over_5_5": 37.4,
-   "fair_over_5_5": 2.67,
+   "fair_over_5_5": 2.68,
    "fair_under_5_5": 1.6,
    "home_prob_over_1_5": 70.0,
    "home_prob_over_2_5": 44.1,
@@ -46797,12 +46797,12 @@
    "away_prob_over_2_5": 45.6,
    "distribution": [
     0.0072,
-    0.0354,
+    0.0355,
     0.0874,
     0.1437,
     0.1773,
     0.1751,
-    0.1443,
+    0.1442,
     0.1019,
     0.063,
     0.0347,
@@ -46915,7 +46915,7 @@
     0.1356,
     0.1,
     0.0663,
-    0.0401,
+    0.0402,
     0.0225,
     0.0221
    ],
@@ -46983,7 +46983,7 @@
  ],
  "data_quality": {
   "joined_matches": 6743,
-  "unmatched_rows": 0,
+  "unmatched_rows": 2,
   "appointments_used": 0,
   "appointment_problems": [],
   "matches_without_card_data": [
