@@ -438,13 +438,14 @@ Referees/
      they're history, and the API's own referee wins once it appears.
   3. `uv run referees export-dashboard`. It builds in memory from `data/raw` and never touches the
      bot's `data/*` files. It prints "Referees from web lookup used" and any PROBLEM lines: fix them.
-  4. Upload each of the 10 JSON files as an asset (`Artifact` publish, `url` above, `asset: true`,
-     one call each, since they're JSON).
-  5. `ArtifactData` batch `update` of each `datasets/<id>`: `source.url` (new `/_blob/…`),
-     `updated: {at: <"Data generated at" time>, by: …}` and `edit`, pinned with `if_version`.
-     If the page changed, `set` `files/index.html` from `dashboard/index.html` in the same batch.
-  6. Delete the old assets. Read `data/users/me/check` (it only runs while the dashboard is open;
-     no document can also mean it is closed), then commit the appointments file.
+  4. Upload the JSON files as assets (`upload_asset`, slug `4a393fa3-08c0-46a2-9b8d-8ce930678488`,
+     up to 10 per call; the old Artifact/ArtifactData tools were replaced in December 2026).
+  5. `db_write` `update` of each `datasets/<id>`: `source.url` (new `/_blob/…`),
+     `updated: {at: <"Data generated at" time>, by: …}` and `edit`, pinned with `ifVersion`.
+     If the page changed, `set` `files/index.html` from `dashboard/index.html` in the same call.
+  6. **Old assets are not deleted** (user's decision, 2026-12-12: every delete needs its own approval
+     prompt, and the old copies are unused). Read `data/users/me/check` (it only runs while the dashboard
+     is open; no document can also mean it is closed), then commit the appointments file.
 - Referee lookup details: `appointments.py`. Names match a known referee when every word of the
   announced name is in the full name (single letters count as initials, so "S. Jablonski" works and
   so do Spanish surname-only names). Two possible matches count as none. Unmatched names are still

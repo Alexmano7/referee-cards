@@ -57,23 +57,26 @@ Project facts and rules are in `CLAUDE.md`; this is the routine.
 ## 3. Rebuild and publish the dashboard
 1. `uv run referees export-dashboard`. It must print no `PROBLEM:` lines. Fix any: usually a
    team-name typo in the appointments file.
-2. Upload these 10 files from `data/dashboard/` as assets (Artifact publish, `url`
-   https://claude.ai/artifact/AAbaGSrga4xFAG6SG47hMZ, `asset: true`, one call each):
+2. Upload these 10 files from `data/dashboard/` as assets (`upload_asset`, slug
+   `4a393fa3-08c0-46a2-9b8d-8ce930678488` = https://claude.ai/artifact/AAbaGSrga4xFAG6SG47hMZ, up to 10
+   files per call):
    `hot_picks`, `hot_treble`, `fixtures`, `fixture_distribution`, `referee_stats`, `team_stats`,
    `league_summary`, `league_bars`, `data_checks`, `bets`. Re-upload `model_quality`, `calibration`,
    `hot_picks_record` and `treble_record` only after a new `referees backtest`.
-   **EuroLeague:** run `uv run referees el-fetch` then `uv run referees el-export` (it rebuilds the
+   **EuroLeague:** run `uv run referees el-fetch` then `uv run referees el-export --out data/dashboard`
+   (`--out` leaves the bot's `data/euroleague_referees.json` alone; it rebuilds the
    figures and reads each upcoming game's crew from the official feed; no web lookup). Upload these 8
    files too: `el_hot_picks`, `el_hot_treble`, `el_games`, `el_game_players`, `el_teams`, `el_players`,
    `el_referees`, `el_league`. Re-upload `el_pick_record`, `el_calibration` and `el_treble_record` only
    after `uv run referees el-backtest`.
    A 403/429 from the feed means stop the EuroLeague part and report it (never work around it).
-3. `ArtifactData` `list` collection `datasets` to get each document's current `version`. Then one
-   `batch` of `update`s, each pinned with `if_version`, setting `source.url` (the new `/_blob/…`),
+3. `db_list` collection `datasets` to get each document's current `version`. Then one `db_write` of
+   `update` ops on `datasets/<id>`, each pinned with `ifVersion`, setting `source.url` (the new `/_blob/…`),
    `updated: {at: <"Data generated at" time>, by: "Claude Code refresh"}` and `edit: {via: "claude", at: <now>}`.
    If `dashboard/index.html` changed since the last publish, also `set` `files/index.html`.
-4. Delete the replaced assets (the old `/_blob/` ids from the list in step 3).
-5. Read `data/users/me` doc `check` (up to 5 reads). It only runs while the dashboard is open;
+4. **Don't delete the replaced assets** (the user's decision, 2026-12-12): each delete needs its own
+   approval prompt. The old copies are unused and harmless.
+5. Read `data/users/me/check` with `db_get` (up to 5 reads). It only runs while the dashboard is open;
    "no document" can also mean it's closed. Say which it was. Don't screenshot or browse the dashboard.
 
 ## 4. Finish
