@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T21:53:12+00:00",
+ "generated_at": "2026-12-12T20:35:08+00:00",
  "competition": "EuroLeague",
  "seasons": [
   "2024/25",
@@ -30,15 +30,15 @@
   "FF": "Final Four"
  },
  "league_average": {
-  "fouls_total": 42.01,
+  "fouls_total": 42.0,
   "fouls_home": 20.71,
   "fouls_away": 21.29,
-  "ftm_total": 30.33,
-  "ftm_home": 15.5,
-  "ftm_away": 14.82,
+  "ftm_total": 30.32,
+  "ftm_home": 15.51,
+  "ftm_away": 14.81,
   "fta_total": 38.96,
-  "fta_home": 19.88,
-  "fta_away": 19.08
+  "fta_home": 19.89,
+  "fta_away": 19.07
  },
  "league_by_season": {
   "2024/25": {
@@ -66,19 +66,19 @@
    "fta_away": 18.84
   },
   "2026/27": {
-   "games": 159,
-   "fouls_total": 42.99,
-   "fouls_home": 21.4,
-   "fouls_away": 21.59,
-   "ftm_total": 30.37,
-   "ftm_home": 15.15,
-   "ftm_away": 15.22,
+   "games": 160,
+   "fouls_total": 42.96,
+   "fouls_home": 21.38,
+   "fouls_away": 21.58,
+   "ftm_total": 30.35,
+   "ftm_home": 15.16,
+   "ftm_away": 15.19,
    "fta_total": 39.45,
-   "fta_home": 19.63,
-   "fta_away": 19.82
+   "fta_home": 19.66,
+   "fta_away": 19.79
   }
  },
- "games": 891,
+ "games": 892,
  "referees": [
   {
    "referee": "Carlos Peruga",
@@ -102,7 +102,7 @@
    },
    "adjusted": {
     "fouls_total": 41.55,
-    "fouls_home": 20.85,
+    "fouls_home": 20.84,
     "fouls_away": 20.7,
     "ftm_total": 29.83,
     "ftm_home": 14.77,
@@ -117,7 +117,7 @@
     "fouls_away": 0.972,
     "ftm_total": 0.984,
     "ftm_home": 0.952,
-    "ftm_away": 1.016,
+    "ftm_away": 1.017,
     "fta_total": 0.992,
     "fta_home": 0.955,
     "fta_away": 1.03
@@ -160,15 +160,15 @@
     "fta_away": 19.38
    },
    "factor": {
-    "fouls_total": 1.004,
+    "fouls_total": 1.005,
     "fouls_home": 1.013,
-    "fouls_away": 0.996,
+    "fouls_away": 0.997,
     "ftm_total": 0.996,
     "ftm_home": 0.97,
-    "ftm_away": 1.024,
+    "ftm_away": 1.025,
     "fta_total": 0.994,
     "fta_home": 0.973,
-    "fta_away": 1.016
+    "fta_away": 1.017
    },
    "player_foul_effect": {
     "committed": 1.03,
@@ -205,7 +205,7 @@
     "ftm_away": 15.5,
     "fta_total": 39.4,
     "fta_home": 19.39,
-    "fta_away": 20.01
+    "fta_away": 20.0
    },
    "factor": {
     "fouls_total": 1.005,
@@ -213,7 +213,7 @@
     "fouls_away": 0.998,
     "ftm_total": 1.011,
     "ftm_home": 0.977,
-    "ftm_away": 1.046,
+    "ftm_away": 1.047,
     "fta_total": 1.011,
     "fta_home": 0.975,
     "fta_away": 1.049
@@ -252,7 +252,7 @@
     "ftm_home": 15.58,
     "ftm_away": 13.64,
     "fta_total": 37.56,
-    "fta_home": 20.07,
+    "fta_home": 20.08,
     "fta_away": 17.49
    },
    "factor": {
@@ -261,9 +261,9 @@
     "fouls_away": 1.005,
     "ftm_total": 0.964,
     "ftm_home": 1.005,
-    "ftm_away": 0.92,
+    "ftm_away": 0.921,
     "fta_total": 0.964,
-    "fta_home": 1.01,
+    "fta_home": 1.009,
     "fta_away": 0.917
    },
    "player_foul_effect": {
@@ -274,51 +274,51 @@
   },
   {
    "referee": "Emin Mogulkoc",
-   "games": 75,
+   "games": 76,
    "games_by_season": {
     "2024/25": 27,
     "2025/26": 34,
-    "2026/27": 14
+    "2026/27": 15
    },
    "playoff_games": 6,
    "raw": {
-    "fouls_total": 41.24,
-    "fouls_home": 20.19,
-    "fouls_away": 21.05,
-    "ftm_total": 29.31,
-    "ftm_home": 15.04,
-    "ftm_away": 14.27,
-    "fta_total": 37.96,
-    "fta_home": 19.28,
-    "fta_away": 18.68
+    "fouls_total": 41.21,
+    "fouls_home": 20.17,
+    "fouls_away": 21.04,
+    "ftm_total": 29.28,
+    "ftm_home": 15.05,
+    "ftm_away": 14.22,
+    "fta_total": 37.97,
+    "fta_home": 19.34,
+    "fta_away": 18.63
    },
    "adjusted": {
-    "fouls_total": 41.53,
-    "fouls_home": 20.42,
-    "fouls_away": 21.12,
-    "ftm_total": 29.91,
-    "ftm_home": 15.26,
-    "ftm_away": 14.64,
-    "fta_total": 38.47,
-    "fta_home": 19.49,
-    "fta_away": 18.98
+    "fouls_total": 41.48,
+    "fouls_home": 20.39,
+    "fouls_away": 21.1,
+    "ftm_total": 29.85,
+    "ftm_home": 15.28,
+    "ftm_away": 14.57,
+    "fta_total": 38.48,
+    "fta_home": 19.58,
+    "fta_away": 18.91
    },
    "factor": {
-    "fouls_total": 0.989,
-    "fouls_home": 0.986,
-    "fouls_away": 0.992,
-    "ftm_total": 0.986,
-    "ftm_home": 0.984,
-    "ftm_away": 0.988,
+    "fouls_total": 0.988,
+    "fouls_home": 0.984,
+    "fouls_away": 0.991,
+    "ftm_total": 0.985,
+    "ftm_home": 0.985,
+    "ftm_away": 0.984,
     "fta_total": 0.988,
-    "fta_home": 0.98,
-    "fta_away": 0.995
+    "fta_home": 0.984,
+    "fta_away": 0.992
    },
    "player_foul_effect": {
-    "committed": 0.998,
+    "committed": 0.996,
     "drawn": 0.982
    },
-   "last_game": "2026-12-04"
+   "last_game": "2026-12-11"
   },
   {
    "referee": "Ilija Belosevic",
@@ -348,7 +348,7 @@
     "ftm_home": 16.16,
     "ftm_away": 13.81,
     "fta_total": 38.7,
-    "fta_home": 20.8,
+    "fta_home": 20.81,
     "fta_away": 17.9
    },
    "factor": {
@@ -360,7 +360,7 @@
     "ftm_away": 0.932,
     "fta_total": 0.994,
     "fta_home": 1.046,
-    "fta_away": 0.938
+    "fta_away": 0.939
    },
    "player_foul_effect": {
     "committed": 1.018,
@@ -405,9 +405,9 @@
     "fouls_away": 1.015,
     "ftm_total": 1.047,
     "ftm_home": 1.042,
-    "ftm_away": 1.052,
+    "ftm_away": 1.053,
     "fta_total": 1.05,
-    "fta_home": 1.042,
+    "fta_home": 1.041,
     "fta_away": 1.058
    },
    "player_foul_effect": {
@@ -442,7 +442,7 @@
     "fouls_away": 21.04,
     "ftm_total": 29.7,
     "ftm_home": 15.87,
-    "ftm_away": 13.84,
+    "ftm_away": 13.83,
     "fta_total": 38.21,
     "fta_home": 20.17,
     "fta_away": 18.05
@@ -451,7 +451,7 @@
     "fouls_total": 0.972,
     "fouls_home": 0.955,
     "fouls_away": 0.988,
-    "ftm_total": 0.979,
+    "ftm_total": 0.98,
     "ftm_home": 1.023,
     "ftm_away": 0.934,
     "fta_total": 0.981,
@@ -535,21 +535,21 @@
    "adjusted": {
     "fouls_total": 40.48,
     "fouls_home": 20.02,
-    "fouls_away": 20.47,
+    "fouls_away": 20.46,
     "ftm_total": 29.55,
     "ftm_home": 15.17,
     "ftm_away": 14.38,
     "fta_total": 37.59,
     "fta_home": 19.33,
-    "fta_away": 18.26
+    "fta_away": 18.25
    },
    "factor": {
     "fouls_total": 0.964,
-    "fouls_home": 0.966,
+    "fouls_home": 0.967,
     "fouls_away": 0.961,
-    "ftm_total": 0.974,
+    "ftm_total": 0.975,
     "ftm_home": 0.978,
-    "ftm_away": 0.97,
+    "ftm_away": 0.971,
     "fta_total": 0.965,
     "fta_home": 0.972,
     "fta_away": 0.957
@@ -595,7 +595,7 @@
     "fouls_total": 0.961,
     "fouls_home": 0.962,
     "fouls_away": 0.959,
-    "ftm_total": 0.923,
+    "ftm_total": 0.924,
     "ftm_home": 0.916,
     "ftm_away": 0.931,
     "fta_total": 0.921,
@@ -677,7 +677,7 @@
     "fta_away": 18.53
    },
    "adjusted": {
-    "fouls_total": 41.61,
+    "fouls_total": 41.6,
     "fouls_home": 20.48,
     "fouls_away": 21.13,
     "ftm_total": 30.21,
@@ -688,12 +688,12 @@
     "fta_away": 18.71
    },
    "factor": {
-    "fouls_total": 0.99,
+    "fouls_total": 0.991,
     "fouls_home": 0.989,
     "fouls_away": 0.992,
-    "ftm_total": 0.996,
+    "ftm_total": 0.997,
     "ftm_home": 1.003,
-    "ftm_away": 0.989,
+    "ftm_away": 0.99,
     "fta_total": 0.997,
     "fta_home": 1.013,
     "fta_away": 0.981
@@ -741,7 +741,7 @@
     "fouls_away": 1.019,
     "ftm_total": 1.013,
     "ftm_home": 1.042,
-    "ftm_away": 0.983,
+    "ftm_away": 0.984,
     "fta_total": 1.012,
     "fta_home": 1.03,
     "fta_away": 0.994
@@ -801,51 +801,51 @@
   },
   {
    "referee": "Borys Ryzhyk",
-   "games": 60,
+   "games": 61,
    "games_by_season": {
     "2024/25": 18,
     "2025/26": 30,
-    "2026/27": 12
+    "2026/27": 13
    },
    "playoff_games": 2,
    "raw": {
-    "fouls_total": 40.48,
-    "fouls_home": 19.93,
-    "fouls_away": 20.55,
-    "ftm_total": 28.2,
-    "ftm_home": 14.55,
-    "ftm_away": 13.65,
-    "fta_total": 35.93,
-    "fta_home": 18.33,
-    "fta_away": 17.6
+    "fouls_total": 40.46,
+    "fouls_home": 19.92,
+    "fouls_away": 20.54,
+    "ftm_total": 28.18,
+    "ftm_home": 14.57,
+    "ftm_away": 13.61,
+    "fta_total": 35.98,
+    "fta_home": 18.43,
+    "fta_away": 17.56
    },
    "adjusted": {
-    "fouls_total": 41.2,
-    "fouls_home": 20.28,
-    "fouls_away": 20.92,
-    "ftm_total": 28.95,
-    "ftm_home": 14.77,
-    "ftm_away": 14.18,
-    "fta_total": 36.96,
-    "fta_home": 18.73,
-    "fta_away": 18.23
+    "fouls_total": 41.15,
+    "fouls_home": 20.25,
+    "fouls_away": 20.9,
+    "ftm_total": 28.9,
+    "ftm_home": 14.8,
+    "ftm_away": 14.11,
+    "fta_total": 37.0,
+    "fta_home": 18.85,
+    "fta_away": 18.15
    },
    "factor": {
-    "fouls_total": 0.981,
-    "fouls_home": 0.979,
+    "fouls_total": 0.98,
+    "fouls_home": 0.978,
     "fouls_away": 0.982,
-    "ftm_total": 0.955,
-    "ftm_home": 0.953,
-    "ftm_away": 0.957,
-    "fta_total": 0.949,
-    "fta_home": 0.942,
-    "fta_away": 0.955
+    "ftm_total": 0.953,
+    "ftm_home": 0.954,
+    "ftm_away": 0.952,
+    "fta_total": 0.95,
+    "fta_home": 0.948,
+    "fta_away": 0.952
    },
    "player_foul_effect": {
-    "committed": 0.981,
+    "committed": 0.979,
     "drawn": 0.973
    },
-   "last_game": "2026-12-03"
+   "last_game": "2026-12-11"
   },
   {
    "referee": "Carlos Cortes",
@@ -868,26 +868,26 @@
     "fta_away": 19.88
    },
    "adjusted": {
-    "fouls_total": 42.32,
+    "fouls_total": 42.31,
     "fouls_home": 21.34,
     "fouls_away": 20.97,
     "ftm_total": 30.56,
     "ftm_home": 14.98,
-    "ftm_away": 15.58,
+    "ftm_away": 15.57,
     "fta_total": 39.6,
     "fta_home": 19.24,
     "fta_away": 20.36
    },
    "factor": {
     "fouls_total": 1.007,
-    "fouls_home": 1.03,
+    "fouls_home": 1.031,
     "fouls_away": 0.985,
     "ftm_total": 1.008,
     "ftm_home": 0.966,
     "ftm_away": 1.051,
     "fta_total": 1.016,
-    "fta_home": 0.968,
-    "fta_away": 1.067
+    "fta_home": 0.967,
+    "fta_away": 1.068
    },
    "player_foul_effect": {
     "committed": 1.015,
@@ -932,10 +932,10 @@
     "fouls_away": 1.001,
     "ftm_total": 1.063,
     "ftm_home": 1.056,
-    "ftm_away": 1.07,
+    "ftm_away": 1.071,
     "fta_total": 1.054,
     "fta_home": 1.045,
-    "fta_away": 1.063
+    "fta_away": 1.064
    },
    "player_foul_effect": {
     "committed": 1.039,
@@ -972,7 +972,7 @@
     "ftm_away": 14.18,
     "fta_total": 38.15,
     "fta_home": 19.71,
-    "fta_away": 18.45
+    "fta_away": 18.44
    },
    "factor": {
     "fouls_total": 0.989,
@@ -986,7 +986,7 @@
     "fta_away": 0.967
    },
    "player_foul_effect": {
-    "committed": 1.002,
+    "committed": 1.003,
     "drawn": 0.984
    },
    "last_game": "2026-12-10"
@@ -1012,7 +1012,7 @@
    },
    "adjusted": {
     "fouls_total": 41.11,
-    "fouls_home": 20.16,
+    "fouls_home": 20.15,
     "fouls_away": 20.96,
     "ftm_total": 30.45,
     "ftm_home": 15.57,
@@ -1027,10 +1027,10 @@
     "fouls_away": 0.984,
     "ftm_total": 1.004,
     "ftm_home": 1.004,
-    "ftm_away": 1.004,
+    "ftm_away": 1.005,
     "fta_total": 0.996,
     "fta_home": 1.002,
-    "fta_away": 0.989
+    "fta_away": 0.99
    },
    "player_foul_effect": {
     "committed": 0.984,
@@ -1064,13 +1064,13 @@
     "fouls_away": 21.5,
     "ftm_total": 30.81,
     "ftm_home": 15.62,
-    "ftm_away": 15.19,
+    "ftm_away": 15.18,
     "fta_total": 39.15,
     "fta_home": 19.77,
     "fta_away": 19.38
    },
    "factor": {
-    "fouls_total": 1.008,
+    "fouls_total": 1.009,
     "fouls_home": 1.007,
     "fouls_away": 1.01,
     "ftm_total": 1.016,
@@ -1078,10 +1078,10 @@
     "ftm_away": 1.025,
     "fta_total": 1.005,
     "fta_home": 0.994,
-    "fta_away": 1.016
+    "fta_away": 1.017
    },
    "player_foul_effect": {
-    "committed": 1.031,
+    "committed": 1.032,
     "drawn": 0.996
    },
    "last_game": "2026-12-04"
@@ -1115,11 +1115,11 @@
     "ftm_away": 14.96,
     "fta_total": 38.97,
     "fta_home": 19.7,
-    "fta_away": 19.27
+    "fta_away": 19.26
    },
    "factor": {
     "fouls_total": 1.003,
-    "fouls_home": 1.017,
+    "fouls_home": 1.018,
     "fouls_away": 0.989,
     "ftm_total": 0.994,
     "ftm_home": 0.978,
@@ -1155,7 +1155,7 @@
     "fta_away": 19.06
    },
    "adjusted": {
-    "fouls_total": 41.71,
+    "fouls_total": 41.7,
     "fouls_home": 20.54,
     "fouls_away": 21.17,
     "ftm_total": 30.47,
@@ -1163,7 +1163,7 @@
     "ftm_away": 14.61,
     "fta_total": 39.05,
     "fta_home": 20.28,
-    "fta_away": 18.77
+    "fta_away": 18.76
    },
    "factor": {
     "fouls_total": 0.993,
@@ -1216,7 +1216,7 @@
    "factor": {
     "fouls_total": 1.013,
     "fouls_home": 1.004,
-    "fouls_away": 1.021,
+    "fouls_away": 1.022,
     "ftm_total": 1.011,
     "ftm_home": 1.005,
     "ftm_away": 1.017,
@@ -1254,7 +1254,7 @@
     "fouls_total": 41.51,
     "fouls_home": 20.16,
     "fouls_away": 21.35,
-    "ftm_total": 30.45,
+    "ftm_total": 30.44,
     "ftm_home": 15.37,
     "ftm_away": 15.08,
     "fta_total": 39.65,
@@ -1267,9 +1267,9 @@
     "fouls_away": 1.003,
     "ftm_total": 1.004,
     "ftm_home": 0.991,
-    "ftm_away": 1.017,
+    "ftm_away": 1.018,
     "fta_total": 1.018,
-    "fta_home": 1.005,
+    "fta_home": 1.004,
     "fta_away": 1.031
    },
    "player_foul_effect": {
@@ -1302,12 +1302,12 @@
     "fouls_total": 41.05,
     "fouls_home": 20.12,
     "fouls_away": 20.93,
-    "ftm_total": 28.42,
+    "ftm_total": 28.41,
     "ftm_home": 14.61,
     "ftm_away": 13.8,
     "fta_total": 36.64,
     "fta_home": 19.07,
-    "fta_away": 17.58
+    "fta_away": 17.57
    },
    "factor": {
     "fouls_total": 0.977,
@@ -1315,10 +1315,10 @@
     "fouls_away": 0.983,
     "ftm_total": 0.937,
     "ftm_home": 0.942,
-    "ftm_away": 0.931,
+    "ftm_away": 0.932,
     "fta_total": 0.941,
     "fta_home": 0.959,
-    "fta_away": 0.921
+    "fta_away": 0.922
    },
    "player_foul_effect": {
     "committed": 0.991,
@@ -1363,9 +1363,9 @@
     "fouls_away": 1.021,
     "ftm_total": 1.057,
     "ftm_home": 1.022,
-    "ftm_away": 1.094,
+    "ftm_away": 1.095,
     "fta_total": 1.052,
-    "fta_home": 1.027,
+    "fta_home": 1.026,
     "fta_away": 1.078
    },
    "player_foul_effect": {
@@ -1395,25 +1395,25 @@
     "fta_away": 19.42
    },
    "adjusted": {
-    "fouls_total": 41.96,
+    "fouls_total": 41.95,
     "fouls_home": 20.64,
     "fouls_away": 21.31,
     "ftm_total": 30.64,
     "ftm_home": 15.64,
     "ftm_away": 15.0,
     "fta_total": 38.86,
-    "fta_home": 19.63,
+    "fta_home": 19.64,
     "fta_away": 19.23
    },
    "factor": {
     "fouls_total": 0.999,
     "fouls_home": 0.997,
     "fouls_away": 1.001,
-    "ftm_total": 1.01,
+    "ftm_total": 1.011,
     "ftm_home": 1.009,
-    "ftm_away": 1.012,
+    "ftm_away": 1.013,
     "fta_total": 0.998,
-    "fta_home": 0.988,
+    "fta_home": 0.987,
     "fta_away": 1.008
    },
    "player_foul_effect": {
@@ -1443,15 +1443,15 @@
     "fta_away": 17.95
    },
    "adjusted": {
-    "fouls_total": 42.61,
+    "fouls_total": 42.6,
     "fouls_home": 20.51,
     "fouls_away": 22.09,
     "ftm_total": 30.03,
     "ftm_home": 16.01,
-    "ftm_away": 14.02,
+    "ftm_away": 14.01,
     "fta_total": 38.69,
     "fta_home": 20.48,
-    "fta_away": 18.21
+    "fta_away": 18.2
    },
    "factor": {
     "fouls_total": 1.014,
@@ -1462,7 +1462,7 @@
     "ftm_away": 0.946,
     "fta_total": 0.993,
     "fta_home": 1.03,
-    "fta_away": 0.954
+    "fta_away": 0.955
    },
    "player_foul_effect": {
     "committed": 1.025,
@@ -1491,7 +1491,7 @@
     "fta_away": 19.8
    },
    "adjusted": {
-    "fouls_total": 42.61,
+    "fouls_total": 42.6,
     "fouls_home": 21.16,
     "fouls_away": 21.44,
     "ftm_total": 31.21,
@@ -1541,13 +1541,13 @@
    "adjusted": {
     "fouls_total": 42.64,
     "fouls_home": 21.06,
-    "fouls_away": 21.59,
-    "ftm_total": 29.94,
+    "fouls_away": 21.58,
+    "ftm_total": 29.93,
     "ftm_home": 15.04,
     "ftm_away": 14.89,
     "fta_total": 38.34,
     "fta_home": 19.47,
-    "fta_away": 18.88
+    "fta_away": 18.87
    },
    "factor": {
     "fouls_total": 1.015,
@@ -1558,7 +1558,7 @@
     "ftm_away": 1.005,
     "fta_total": 0.984,
     "fta_home": 0.979,
-    "fta_away": 0.989
+    "fta_away": 0.99
    },
    "player_foul_effect": {
     "committed": 1.019,
@@ -1588,7 +1588,7 @@
    },
    "adjusted": {
     "fouls_total": 42.97,
-    "fouls_home": 20.79,
+    "fouls_home": 20.78,
     "fouls_away": 22.19,
     "ftm_total": 31.77,
     "ftm_home": 16.55,
@@ -1599,11 +1599,11 @@
    },
    "factor": {
     "fouls_total": 1.023,
-    "fouls_home": 1.003,
+    "fouls_home": 1.004,
     "fouls_away": 1.042,
     "ftm_total": 1.048,
     "ftm_home": 1.067,
-    "ftm_away": 1.027,
+    "ftm_away": 1.028,
     "fta_total": 1.045,
     "fta_home": 1.06,
     "fta_away": 1.029
@@ -1635,15 +1635,15 @@
     "fta_away": 19.86
    },
    "adjusted": {
-    "fouls_total": 42.38,
+    "fouls_total": 42.37,
     "fouls_home": 21.14,
     "fouls_away": 21.23,
     "ftm_total": 30.55,
     "ftm_home": 15.54,
-    "ftm_away": 15.01,
+    "ftm_away": 15.0,
     "fta_total": 39.39,
     "fta_home": 19.84,
-    "fta_away": 19.55
+    "fta_away": 19.54
    },
    "factor": {
     "fouls_total": 1.009,
@@ -1651,7 +1651,7 @@
     "fouls_away": 0.997,
     "ftm_total": 1.007,
     "ftm_home": 1.002,
-    "ftm_away": 1.012,
+    "ftm_away": 1.013,
     "fta_total": 1.011,
     "fta_home": 0.998,
     "fta_away": 1.025
@@ -1688,9 +1688,9 @@
     "fouls_away": 21.16,
     "ftm_total": 29.81,
     "ftm_home": 15.52,
-    "ftm_away": 14.3,
+    "ftm_away": 14.29,
     "fta_total": 38.5,
-    "fta_home": 19.9,
+    "fta_home": 19.91,
     "fta_away": 18.59
    },
    "factor": {
@@ -1705,7 +1705,7 @@
     "fta_away": 0.975
    },
    "player_foul_effect": {
-    "committed": 0.992,
+    "committed": 0.993,
     "drawn": 0.981
    },
    "last_game": "2026-12-04"
@@ -1742,7 +1742,7 @@
     "fta_away": 17.94
    },
    "factor": {
-    "fouls_total": 0.961,
+    "fouls_total": 0.962,
     "fouls_home": 0.961,
     "fouls_away": 0.962,
     "ftm_total": 0.938,
@@ -1780,7 +1780,7 @@
    },
    "adjusted": {
     "fouls_total": 42.12,
-    "fouls_home": 21.15,
+    "fouls_home": 21.14,
     "fouls_away": 20.98,
     "ftm_total": 29.91,
     "ftm_home": 14.95,
@@ -1834,16 +1834,16 @@
     "ftm_home": 15.41,
     "ftm_away": 16.32,
     "fta_total": 41.0,
-    "fta_home": 20.11,
+    "fta_home": 20.12,
     "fta_away": 20.89
    },
    "factor": {
-    "fouls_total": 1.007,
+    "fouls_total": 1.008,
     "fouls_home": 1.032,
     "fouls_away": 0.984,
-    "ftm_total": 1.046,
+    "ftm_total": 1.047,
     "ftm_home": 0.994,
-    "ftm_away": 1.101,
+    "ftm_away": 1.102,
     "fta_total": 1.053,
     "fta_home": 1.012,
     "fta_away": 1.095
@@ -1856,51 +1856,51 @@
   },
   {
    "referee": "Seffi Shemmesh",
-   "games": 33,
+   "games": 34,
    "games_by_season": {
     "2024/25": 14,
     "2025/26": 15,
-    "2026/27": 4
+    "2026/27": 5
    },
    "playoff_games": 0,
    "raw": {
-    "fouls_total": 41.61,
-    "fouls_home": 20.76,
-    "fouls_away": 20.85,
-    "ftm_total": 29.79,
-    "ftm_home": 14.91,
-    "ftm_away": 14.88,
-    "fta_total": 37.55,
-    "fta_home": 18.82,
-    "fta_away": 18.73
+    "fouls_total": 41.53,
+    "fouls_home": 20.71,
+    "fouls_away": 20.82,
+    "ftm_total": 29.71,
+    "ftm_home": 14.94,
+    "ftm_away": 14.76,
+    "fta_total": 37.59,
+    "fta_home": 18.97,
+    "fta_away": 18.62
    },
    "adjusted": {
-    "fouls_total": 41.61,
-    "fouls_home": 20.57,
-    "fouls_away": 21.04,
-    "ftm_total": 29.76,
-    "ftm_home": 15.02,
-    "ftm_away": 14.74,
-    "fta_total": 37.84,
-    "fta_home": 19.17,
-    "fta_away": 18.67
+    "fouls_total": 41.51,
+    "fouls_home": 20.51,
+    "fouls_away": 21.0,
+    "ftm_total": 29.66,
+    "ftm_home": 15.06,
+    "ftm_away": 14.6,
+    "fta_total": 37.88,
+    "fta_home": 19.35,
+    "fta_away": 18.53
    },
    "factor": {
-    "fouls_total": 0.991,
-    "fouls_home": 0.993,
-    "fouls_away": 0.988,
-    "ftm_total": 0.981,
-    "ftm_home": 0.969,
-    "ftm_away": 0.995,
-    "fta_total": 0.971,
-    "fta_home": 0.964,
-    "fta_away": 0.979
+    "fouls_total": 0.988,
+    "fouls_home": 0.99,
+    "fouls_away": 0.987,
+    "ftm_total": 0.978,
+    "ftm_home": 0.971,
+    "ftm_away": 0.986,
+    "fta_total": 0.972,
+    "fta_home": 0.973,
+    "fta_away": 0.972
    },
    "player_foul_effect": {
-    "committed": 1.003,
-    "drawn": 0.997
+    "committed": 0.998,
+    "drawn": 0.996
    },
-   "last_game": "2026-12-03"
+   "last_game": "2026-12-11"
   },
   {
    "referee": "Uros Nikolic",
@@ -1934,7 +1934,7 @@
    },
    "factor": {
     "fouls_total": 1.007,
-    "fouls_home": 0.984,
+    "fouls_home": 0.985,
     "fouls_away": 1.028,
     "ftm_total": 1.054,
     "ftm_home": 1.097,
@@ -1971,7 +1971,7 @@
    },
    "adjusted": {
     "fouls_total": 42.53,
-    "fouls_home": 21.37,
+    "fouls_home": 21.36,
     "fouls_away": 21.17,
     "ftm_total": 29.84,
     "ftm_home": 15.04,
@@ -1982,14 +1982,14 @@
    },
    "factor": {
     "fouls_total": 1.013,
-    "fouls_home": 1.031,
+    "fouls_home": 1.032,
     "fouls_away": 0.994,
     "ftm_total": 0.984,
     "ftm_home": 0.97,
     "ftm_away": 0.999,
     "fta_total": 0.998,
     "fta_home": 0.977,
-    "fta_away": 1.02
+    "fta_away": 1.021
    },
    "player_foul_effect": {
     "committed": 1.022,
@@ -2034,7 +2034,7 @@
     "fouls_away": 0.995,
     "ftm_total": 0.982,
     "ftm_home": 0.991,
-    "ftm_away": 0.972,
+    "ftm_away": 0.973,
     "fta_total": 0.98,
     "fta_home": 0.974,
     "fta_away": 0.986
@@ -2069,7 +2069,7 @@
     "fouls_total": 42.42,
     "fouls_home": 20.83,
     "fouls_away": 21.59,
-    "ftm_total": 32.13,
+    "ftm_total": 32.12,
     "ftm_home": 16.63,
     "ftm_away": 15.49,
     "fta_total": 41.8,
@@ -2080,9 +2080,9 @@
     "fouls_total": 1.01,
     "fouls_home": 1.006,
     "fouls_away": 1.014,
-    "ftm_total": 1.059,
+    "ftm_total": 1.06,
     "ftm_home": 1.073,
-    "ftm_away": 1.045,
+    "ftm_away": 1.046,
     "fta_total": 1.073,
     "fta_home": 1.1,
     "fta_away": 1.045
@@ -2137,7 +2137,7 @@
    },
    "player_foul_effect": {
     "committed": 1.034,
-    "drawn": 1.01
+    "drawn": 1.011
    },
    "last_game": "2026-11-25"
   },
@@ -2215,15 +2215,15 @@
     "fouls_away": 22.09,
     "ftm_total": 32.27,
     "ftm_home": 16.69,
-    "ftm_away": 15.59,
+    "ftm_away": 15.58,
     "fta_total": 40.75,
     "fta_home": 21.16,
-    "fta_away": 19.59
+    "fta_away": 19.58
    },
    "factor": {
     "fouls_total": 1.022,
     "fouls_home": 1.006,
-    "fouls_away": 1.037,
+    "fouls_away": 1.038,
     "ftm_total": 1.064,
     "ftm_home": 1.076,
     "ftm_away": 1.052,
@@ -2266,7 +2266,7 @@
     "ftm_away": 15.27,
     "fta_total": 39.31,
     "fta_home": 19.75,
-    "fta_away": 19.57
+    "fta_away": 19.56
    },
    "factor": {
     "fouls_total": 1.007,
@@ -2274,7 +2274,7 @@
     "fouls_away": 0.998,
     "ftm_total": 1.02,
     "ftm_home": 1.01,
-    "ftm_away": 1.03,
+    "ftm_away": 1.031,
     "fta_total": 1.009,
     "fta_home": 0.993,
     "fta_away": 1.026
@@ -2324,7 +2324,7 @@
     "ftm_home": 0.965,
     "ftm_away": 0.996,
     "fta_total": 0.966,
-    "fta_home": 0.937,
+    "fta_home": 0.936,
     "fta_away": 0.997
    },
    "player_foul_effect": {
@@ -2357,9 +2357,9 @@
     "fouls_total": 42.91,
     "fouls_home": 21.57,
     "fouls_away": 21.34,
-    "ftm_total": 30.67,
+    "ftm_total": 30.66,
     "ftm_home": 15.47,
-    "ftm_away": 15.2,
+    "ftm_away": 15.19,
     "fta_total": 39.75,
     "fta_home": 19.95,
     "fta_away": 19.8
@@ -2370,7 +2370,7 @@
     "fouls_away": 1.002,
     "ftm_total": 1.011,
     "ftm_home": 0.998,
-    "ftm_away": 1.025,
+    "ftm_away": 1.026,
     "fta_total": 1.02,
     "fta_home": 1.003,
     "fta_away": 1.038
@@ -2405,18 +2405,18 @@
     "fouls_away": 20.7,
     "ftm_total": 28.79,
     "ftm_home": 14.45,
-    "ftm_away": 14.34,
+    "ftm_away": 14.33,
     "fta_total": 37.43,
-    "fta_home": 18.72,
-    "fta_away": 18.71
+    "fta_home": 18.73,
+    "fta_away": 18.7
    },
    "factor": {
-    "fouls_total": 0.98,
+    "fouls_total": 0.981,
     "fouls_home": 0.989,
     "fouls_away": 0.972,
     "ftm_total": 0.949,
     "ftm_home": 0.932,
-    "ftm_away": 0.967,
+    "ftm_away": 0.968,
     "fta_total": 0.961,
     "fta_home": 0.942,
     "fta_away": 0.981
@@ -2453,10 +2453,10 @@
     "fouls_away": 21.33,
     "ftm_total": 31.11,
     "ftm_home": 15.55,
-    "ftm_away": 15.57,
+    "ftm_away": 15.56,
     "fta_total": 40.13,
     "fta_home": 20.04,
-    "fta_away": 20.09
+    "fta_away": 20.08
    },
    "factor": {
     "fouls_total": 1.014,
@@ -2464,7 +2464,7 @@
     "fouls_away": 1.002,
     "ftm_total": 1.026,
     "ftm_home": 1.003,
-    "ftm_away": 1.05,
+    "ftm_away": 1.051,
     "fta_total": 1.03,
     "fta_home": 1.008,
     "fta_away": 1.053
@@ -2498,13 +2498,13 @@
    "adjusted": {
     "fouls_total": 41.82,
     "fouls_home": 20.69,
-    "fouls_away": 21.13,
+    "fouls_away": 21.12,
     "ftm_total": 29.96,
     "ftm_home": 15.7,
     "ftm_away": 14.26,
     "fta_total": 38.81,
-    "fta_home": 20.02,
-    "fta_away": 18.79
+    "fta_home": 20.03,
+    "fta_away": 18.78
    },
    "factor": {
     "fouls_total": 0.996,
@@ -2512,13 +2512,13 @@
     "fouls_away": 0.992,
     "ftm_total": 0.988,
     "ftm_home": 1.013,
-    "ftm_away": 0.962,
+    "ftm_away": 0.963,
     "fta_total": 0.996,
     "fta_home": 1.007,
     "fta_away": 0.985
    },
    "player_foul_effect": {
-    "committed": 0.994,
+    "committed": 0.995,
     "drawn": 0.978
    },
    "last_game": "2026-12-10"
@@ -2549,15 +2549,15 @@
     "fouls_away": 21.45,
     "ftm_total": 30.09,
     "ftm_home": 16.03,
-    "ftm_away": 14.07,
+    "ftm_away": 14.06,
     "fta_total": 38.62,
-    "fta_home": 20.6,
+    "fta_home": 20.61,
     "fta_away": 18.02
    },
    "factor": {
     "fouls_total": 0.984,
     "fouls_home": 0.96,
-    "fouls_away": 1.007,
+    "fouls_away": 1.008,
     "ftm_total": 0.992,
     "ftm_home": 1.034,
     "ftm_away": 0.949,
@@ -2566,7 +2566,7 @@
     "fta_away": 0.945
    },
    "player_foul_effect": {
-    "committed": 0.998,
+    "committed": 0.999,
     "drawn": 0.971
    },
    "last_game": "2026-11-25"
@@ -2593,9 +2593,9 @@
    },
    "adjusted": {
     "fouls_total": 42.42,
-    "fouls_home": 20.69,
+    "fouls_home": 20.68,
     "fouls_away": 21.73,
-    "ftm_total": 29.57,
+    "ftm_total": 29.56,
     "ftm_home": 14.7,
     "ftm_away": 14.86,
     "fta_total": 38.23,
@@ -2610,7 +2610,7 @@
     "ftm_home": 0.948,
     "ftm_away": 1.003,
     "fta_total": 0.981,
-    "fta_home": 0.959,
+    "fta_home": 0.958,
     "fta_away": 1.005
    },
    "player_foul_effect": {
@@ -2646,8 +2646,8 @@
     "ftm_home": 15.78,
     "ftm_away": 15.64,
     "fta_total": 39.71,
-    "fta_home": 20.18,
-    "fta_away": 19.53
+    "fta_home": 20.19,
+    "fta_away": 19.52
    },
    "factor": {
     "fouls_total": 0.994,
@@ -2695,18 +2695,18 @@
     "ftm_away": 15.33,
     "fta_total": 38.8,
     "fta_home": 19.2,
-    "fta_away": 19.6
+    "fta_away": 19.59
    },
    "factor": {
     "fouls_total": 0.995,
     "fouls_home": 1.011,
     "fouls_away": 0.98,
-    "ftm_total": 1.002,
+    "ftm_total": 1.003,
     "ftm_home": 0.972,
     "ftm_away": 1.035,
     "fta_total": 0.996,
     "fta_home": 0.966,
-    "fta_away": 1.027
+    "fta_away": 1.028
    },
    "player_foul_effect": {
     "committed": 1.005,
@@ -2735,7 +2735,7 @@
     "fta_away": 18.31
    },
    "adjusted": {
-    "fouls_total": 43.44,
+    "fouls_total": 43.43,
     "fouls_home": 21.22,
     "fouls_away": 22.22,
     "ftm_total": 30.43,
@@ -2754,7 +2754,7 @@
     "ftm_away": 0.982,
     "fta_total": 1.003,
     "fta_home": 1.027,
-    "fta_away": 0.978
+    "fta_away": 0.979
    },
    "player_foul_effect": {
     "committed": 1.031,
@@ -2783,7 +2783,7 @@
     "fta_away": 14.85
    },
    "adjusted": {
-    "fouls_total": 41.4,
+    "fouls_total": 41.39,
     "fouls_home": 20.1,
     "fouls_away": 21.3,
     "ftm_total": 29.33,
@@ -2791,18 +2791,18 @@
     "ftm_away": 12.96,
     "fta_total": 36.96,
     "fta_home": 20.78,
-    "fta_away": 16.19
+    "fta_away": 16.18
    },
    "factor": {
-    "fouls_total": 0.985,
+    "fouls_total": 0.986,
     "fouls_home": 0.97,
     "fouls_away": 1.0,
     "ftm_total": 0.967,
     "ftm_home": 1.056,
-    "ftm_away": 0.874,
+    "ftm_away": 0.875,
     "fta_total": 0.949,
     "fta_home": 1.045,
-    "fta_away": 0.848
+    "fta_away": 0.849
    },
    "player_foul_effect": {
     "committed": 0.988,
@@ -2831,14 +2831,14 @@
     "fta_away": 19.42
    },
    "adjusted": {
-    "fouls_total": 42.79,
-    "fouls_home": 21.54,
+    "fouls_total": 42.78,
+    "fouls_home": 21.53,
     "fouls_away": 21.25,
     "ftm_total": 30.89,
     "ftm_home": 15.43,
     "ftm_away": 15.46,
     "fta_total": 39.2,
-    "fta_home": 19.57,
+    "fta_home": 19.58,
     "fta_away": 19.63
    },
    "factor": {
@@ -2847,7 +2847,7 @@
     "fouls_away": 0.998,
     "ftm_total": 1.019,
     "ftm_home": 0.995,
-    "ftm_away": 1.043,
+    "ftm_away": 1.044,
     "fta_total": 1.006,
     "fta_home": 0.984,
     "fta_away": 1.029
@@ -2879,23 +2879,23 @@
     "fta_away": 17.42
    },
    "adjusted": {
-    "fouls_total": 42.11,
-    "fouls_home": 20.8,
+    "fouls_total": 42.1,
+    "fouls_home": 20.79,
     "fouls_away": 21.31,
     "ftm_total": 29.76,
     "ftm_home": 15.43,
-    "ftm_away": 14.34,
+    "ftm_away": 14.33,
     "fta_total": 38.15,
     "fta_home": 19.74,
-    "fta_away": 18.41
+    "fta_away": 18.4
    },
    "factor": {
-    "fouls_total": 1.002,
+    "fouls_total": 1.003,
     "fouls_home": 1.004,
     "fouls_away": 1.001,
-    "ftm_total": 0.981,
+    "ftm_total": 0.982,
     "ftm_home": 0.995,
-    "ftm_away": 0.967,
+    "ftm_away": 0.968,
     "fta_total": 0.979,
     "fta_home": 0.993,
     "fta_away": 0.965
@@ -2930,12 +2930,12 @@
     "fouls_total": 42.4,
     "fouls_home": 21.23,
     "fouls_away": 21.17,
-    "ftm_total": 31.1,
+    "ftm_total": 31.09,
     "ftm_home": 16.05,
     "ftm_away": 15.04,
     "fta_total": 40.84,
     "fta_home": 20.98,
-    "fta_away": 19.86
+    "fta_away": 19.85
    },
    "factor": {
     "fouls_total": 1.009,
@@ -2980,7 +2980,7 @@
     "fouls_away": 21.46,
     "ftm_total": 31.37,
     "ftm_home": 16.13,
-    "ftm_away": 15.24,
+    "ftm_away": 15.23,
     "fta_total": 40.29,
     "fta_home": 20.23,
     "fta_away": 20.06
@@ -2989,7 +2989,7 @@
     "fouls_total": 1.022,
     "fouls_home": 1.035,
     "fouls_away": 1.008,
-    "ftm_total": 1.034,
+    "ftm_total": 1.035,
     "ftm_home": 1.04,
     "ftm_away": 1.028,
     "fta_total": 1.034,
@@ -3026,9 +3026,9 @@
     "fouls_total": 42.57,
     "fouls_home": 21.19,
     "fouls_away": 21.38,
-    "ftm_total": 30.35,
+    "ftm_total": 30.34,
     "ftm_home": 15.11,
-    "ftm_away": 15.24,
+    "ftm_away": 15.23,
     "fta_total": 39.35,
     "fta_home": 19.67,
     "fta_away": 19.68
@@ -3045,7 +3045,7 @@
     "fta_away": 1.032
    },
    "player_foul_effect": {
-    "committed": 0.996,
+    "committed": 0.997,
     "drawn": 1.019
    },
    "last_game": "2026-11-20"
@@ -3072,19 +3072,19 @@
    "adjusted": {
     "fouls_total": 42.28,
     "fouls_home": 21.28,
-    "fouls_away": 21.0,
+    "fouls_away": 20.99,
     "ftm_total": 31.37,
     "ftm_home": 15.2,
-    "ftm_away": 16.17,
+    "ftm_away": 16.16,
     "fta_total": 39.73,
-    "fta_home": 19.12,
-    "fta_away": 20.61
+    "fta_home": 19.13,
+    "fta_away": 20.6
    },
    "factor": {
     "fouls_total": 1.007,
     "fouls_home": 1.028,
     "fouls_away": 0.986,
-    "ftm_total": 1.034,
+    "ftm_total": 1.035,
     "ftm_home": 0.98,
     "ftm_away": 1.091,
     "fta_total": 1.02,
@@ -3092,7 +3092,7 @@
     "fta_away": 1.08
    },
    "player_foul_effect": {
-    "committed": 1.0,
+    "committed": 1.001,
     "drawn": 1.003
    },
    "last_game": "2026-12-10"
@@ -3122,7 +3122,7 @@
     "fouls_away": 22.01,
     "ftm_total": 32.11,
     "ftm_home": 15.22,
-    "ftm_away": 16.89,
+    "ftm_away": 16.88,
     "fta_total": 41.54,
     "fta_home": 19.93,
     "fta_away": 21.61
@@ -3133,7 +3133,7 @@
     "fouls_away": 1.034,
     "ftm_total": 1.059,
     "ftm_home": 0.982,
-    "ftm_away": 1.139,
+    "ftm_away": 1.14,
     "fta_total": 1.066,
     "fta_home": 1.002,
     "fta_away": 1.133
@@ -3165,7 +3165,7 @@
    },
    "adjusted": {
     "fouls_total": 41.5,
-    "fouls_home": 21.19,
+    "fouls_home": 21.18,
     "fouls_away": 20.32,
     "ftm_total": 29.35,
     "ftm_home": 14.55,
@@ -3179,7 +3179,7 @@
     "fouls_home": 1.023,
     "fouls_away": 0.954,
     "ftm_total": 0.968,
-    "ftm_home": 0.939,
+    "ftm_home": 0.938,
     "ftm_away": 0.999,
     "fta_total": 0.958,
     "fta_home": 0.93,
@@ -3219,7 +3219,7 @@
     "ftm_away": 13.98,
     "fta_total": 40.32,
     "fta_home": 21.07,
-    "fta_away": 19.25
+    "fta_away": 19.24
    },
    "factor": {
     "fouls_total": 1.002,
@@ -3234,7 +3234,7 @@
    },
    "player_foul_effect": {
     "committed": 0.995,
-    "drawn": 0.997
+    "drawn": 0.998
    },
    "last_game": "2026-10-30"
   },
@@ -3260,14 +3260,14 @@
    },
    "adjusted": {
     "fouls_total": 41.86,
-    "fouls_home": 20.9,
-    "fouls_away": 20.97,
-    "ftm_total": 30.37,
+    "fouls_home": 20.89,
+    "fouls_away": 20.96,
+    "ftm_total": 30.36,
     "ftm_home": 15.7,
-    "ftm_away": 14.67,
+    "ftm_away": 14.66,
     "fta_total": 39.28,
     "fta_home": 20.32,
-    "fta_away": 18.97
+    "fta_away": 18.96
    },
    "factor": {
     "fouls_total": 0.997,
@@ -3306,15 +3306,15 @@
     "fta_away": 18.8
    },
    "adjusted": {
-    "fouls_total": 41.96,
+    "fouls_total": 41.95,
     "fouls_home": 21.02,
     "fouls_away": 20.93,
     "ftm_total": 29.42,
-    "ftm_home": 14.31,
-    "ftm_away": 15.11,
+    "ftm_home": 14.32,
+    "ftm_away": 15.1,
     "fta_total": 38.04,
     "fta_home": 18.76,
-    "fta_away": 19.29
+    "fta_away": 19.28
    },
    "factor": {
     "fouls_total": 0.999,
@@ -3322,9 +3322,9 @@
     "fouls_away": 0.983,
     "ftm_total": 0.97,
     "ftm_home": 0.923,
-    "ftm_away": 1.019,
+    "ftm_away": 1.02,
     "fta_total": 0.977,
-    "fta_home": 0.944,
+    "fta_home": 0.943,
     "fta_away": 1.011
    },
    "player_foul_effect": {
@@ -3356,15 +3356,15 @@
     "fouls_total": 42.53,
     "fouls_home": 21.02,
     "fouls_away": 21.51,
-    "ftm_total": 30.73,
+    "ftm_total": 30.72,
     "ftm_home": 15.55,
-    "ftm_away": 15.18,
+    "ftm_away": 15.17,
     "fta_total": 39.19,
     "fta_home": 19.62,
     "fta_away": 19.57
    },
    "factor": {
-    "fouls_total": 1.012,
+    "fouls_total": 1.013,
     "fouls_home": 1.015,
     "fouls_away": 1.01,
     "ftm_total": 1.013,
@@ -3400,15 +3400,15 @@
     "fta_away": 27.25
    },
    "adjusted": {
-    "fouls_total": 42.85,
+    "fouls_total": 42.84,
     "fouls_home": 21.31,
     "fouls_away": 21.54,
     "ftm_total": 31.89,
     "ftm_home": 16.14,
-    "ftm_away": 15.76,
+    "ftm_away": 15.75,
     "fta_total": 40.82,
-    "fta_home": 20.53,
-    "fta_away": 20.29
+    "fta_home": 20.54,
+    "fta_away": 20.28
    },
    "factor": {
     "fouls_total": 1.02,
@@ -3450,12 +3450,12 @@
     "fouls_total": 41.68,
     "fouls_home": 20.57,
     "fouls_away": 21.11,
-    "ftm_total": 30.0,
+    "ftm_total": 29.99,
     "ftm_home": 15.32,
-    "ftm_away": 14.68,
+    "ftm_away": 14.67,
     "fta_total": 38.5,
-    "fta_home": 19.78,
-    "fta_away": 18.72
+    "fta_home": 19.79,
+    "fta_away": 18.71
    },
    "factor": {
     "fouls_total": 0.992,
@@ -3493,14 +3493,14 @@
     "fta_away": 24.5
    },
    "adjusted": {
-    "fouls_total": 42.17,
+    "fouls_total": 42.16,
     "fouls_home": 20.94,
-    "fouls_away": 21.23,
-    "ftm_total": 30.96,
+    "fouls_away": 21.22,
+    "ftm_total": 30.95,
     "ftm_home": 15.67,
-    "ftm_away": 15.29,
+    "ftm_away": 15.28,
     "fta_total": 39.54,
-    "fta_home": 20.01,
+    "fta_home": 20.02,
     "fta_away": 19.52
    },
    "factor": {
@@ -3512,7 +3512,7 @@
     "ftm_away": 1.032,
     "fta_total": 1.015,
     "fta_home": 1.007,
-    "fta_away": 1.023
+    "fta_away": 1.024
    },
    "player_foul_effect": {
     "committed": 0.999,
@@ -3539,15 +3539,15 @@
     "fta_away": 21.0
    },
    "adjusted": {
-    "fouls_total": 41.94,
+    "fouls_total": 41.93,
     "fouls_home": 20.73,
     "fouls_away": 21.2,
     "ftm_total": 30.09,
     "ftm_home": 15.26,
     "ftm_away": 14.83,
     "fta_total": 38.75,
-    "fta_home": 19.54,
-    "fta_away": 19.21
+    "fta_home": 19.55,
+    "fta_away": 19.2
    },
    "factor": {
     "fouls_total": 0.998,
@@ -3585,15 +3585,15 @@
     "fta_away": 22.0
    },
    "adjusted": {
-    "fouls_total": 41.75,
+    "fouls_total": 41.74,
     "fouls_home": 20.68,
     "fouls_away": 21.06,
-    "ftm_total": 29.97,
+    "ftm_total": 29.96,
     "ftm_home": 15.18,
     "ftm_away": 14.78,
     "fta_total": 38.61,
-    "fta_home": 19.41,
-    "fta_away": 19.2
+    "fta_home": 19.42,
+    "fta_away": 19.19
    },
    "factor": {
     "fouls_total": 0.994,
@@ -3631,14 +3631,14 @@
     "fta_away": 23.0
    },
    "adjusted": {
-    "fouls_total": 42.23,
+    "fouls_total": 42.22,
     "fouls_home": 21.19,
-    "fouls_away": 21.04,
-    "ftm_total": 30.18,
+    "fouls_away": 21.03,
+    "ftm_total": 30.17,
     "ftm_home": 14.89,
     "ftm_away": 15.28,
     "fta_total": 39.07,
-    "fta_home": 19.56,
+    "fta_home": 19.57,
     "fta_away": 19.51
    },
    "factor": {
@@ -12336,13 +12336,13 @@
    "player_id": "P004761",
    "player": "Vanja Marinkovic",
    "team": "PAR",
-   "games": 5,
-   "minutes_per_game": 19.3,
-   "ftm_per_game": 0.8,
-   "fta_per_game": 0.8,
+   "games": 6,
+   "minutes_per_game": 19.8,
+   "ftm_per_game": 0.67,
+   "fta_per_game": 0.67,
    "ft_pct": 100.0,
-   "fouls_committed_per_game": 2.0,
-   "fouls_drawn_per_game": 1.4
+   "fouls_committed_per_game": 1.67,
+   "fouls_drawn_per_game": 1.17
   },
   {
    "season": "2026/27",
@@ -12375,13 +12375,13 @@
    "player_id": "P005637",
    "player": "Nikola Tanaskovic",
    "team": "PAR",
-   "games": 15,
-   "minutes_per_game": 19.8,
-   "ftm_per_game": 1.27,
-   "fta_per_game": 1.93,
+   "games": 16,
+   "minutes_per_game": 19.4,
+   "ftm_per_game": 1.19,
+   "fta_per_game": 1.81,
    "ft_pct": 65.5,
-   "fouls_committed_per_game": 2.2,
-   "fouls_drawn_per_game": 1.8
+   "fouls_committed_per_game": 2.19,
+   "fouls_drawn_per_game": 1.69
   },
   {
    "season": "2026/27",
@@ -12622,13 +12622,13 @@
    "player_id": "P006739",
    "player": "Alessandro Pajola",
    "team": "PAR",
-   "games": 15,
-   "minutes_per_game": 21.4,
-   "ftm_per_game": 0.6,
-   "fta_per_game": 1.2,
+   "games": 16,
+   "minutes_per_game": 21.3,
+   "ftm_per_game": 0.62,
+   "fta_per_game": 1.25,
    "ft_pct": 50.0,
-   "fouls_committed_per_game": 2.47,
-   "fouls_drawn_per_game": 2.0
+   "fouls_committed_per_game": 2.5,
+   "fouls_drawn_per_game": 1.94
   },
   {
    "season": "2026/27",
@@ -12817,13 +12817,13 @@
    "player_id": "P007464",
    "player": "Joel Parra",
    "team": "BAR",
-   "games": 14,
-   "minutes_per_game": 24.3,
-   "ftm_per_game": 0.86,
-   "fta_per_game": 1.21,
-   "ft_pct": 70.6,
-   "fouls_committed_per_game": 2.64,
-   "fouls_drawn_per_game": 1.86
+   "games": 15,
+   "minutes_per_game": 24.2,
+   "ftm_per_game": 0.93,
+   "fta_per_game": 1.33,
+   "ft_pct": 70.0,
+   "fouls_committed_per_game": 2.47,
+   "fouls_drawn_per_game": 1.93
   },
   {
    "season": "2026/27",
@@ -12882,13 +12882,13 @@
    "player_id": "P007553",
    "player": "Olek Balcerowski",
    "team": "BAR",
-   "games": 15,
-   "minutes_per_game": 16.3,
-   "ftm_per_game": 2.2,
-   "fta_per_game": 2.67,
+   "games": 16,
+   "minutes_per_game": 16.9,
+   "ftm_per_game": 2.06,
+   "fta_per_game": 2.5,
    "ft_pct": 82.5,
-   "fouls_committed_per_game": 2.47,
-   "fouls_drawn_per_game": 2.4
+   "fouls_committed_per_game": 2.5,
+   "fouls_drawn_per_game": 2.38
   },
   {
    "season": "2026/27",
@@ -12908,13 +12908,13 @@
    "player_id": "P007736",
    "player": "Arijan Lakic",
    "team": "PAR",
-   "games": 14,
-   "minutes_per_game": 13.8,
-   "ftm_per_game": 0.21,
-   "fta_per_game": 0.29,
+   "games": 15,
+   "minutes_per_game": 13.3,
+   "ftm_per_game": 0.2,
+   "fta_per_game": 0.27,
    "ft_pct": 75.0,
-   "fouls_committed_per_game": 2.14,
-   "fouls_drawn_per_game": 0.64
+   "fouls_committed_per_game": 2.0,
+   "fouls_drawn_per_game": 0.6
   },
   {
    "season": "2026/27",
@@ -13298,13 +13298,13 @@
    "player_id": "P009661",
    "player": "Killian Hayes",
    "team": "BAR",
-   "games": 1,
-   "minutes_per_game": 10.5,
+   "games": 2,
+   "minutes_per_game": 16.8,
    "ftm_per_game": 0.0,
    "fta_per_game": 0.0,
    "ft_pct": null,
-   "fouls_committed_per_game": 4.0,
-   "fouls_drawn_per_game": 4.0
+   "fouls_committed_per_game": 3.0,
+   "fouls_drawn_per_game": 2.5
   },
   {
    "season": "2026/27",
@@ -13337,13 +13337,13 @@
    "player_id": "P009733",
    "player": "Tonye Jekiri",
    "team": "PAR",
-   "games": 11,
-   "minutes_per_game": 18.2,
-   "ftm_per_game": 1.36,
+   "games": 12,
+   "minutes_per_game": 18.0,
+   "ftm_per_game": 1.33,
    "fta_per_game": 2.0,
-   "ft_pct": 68.2,
-   "fouls_committed_per_game": 1.91,
-   "fouls_drawn_per_game": 2.55
+   "ft_pct": 66.7,
+   "fouls_committed_per_game": 1.83,
+   "fouls_drawn_per_game": 2.5
   },
   {
    "season": "2026/27",
@@ -13519,13 +13519,13 @@
    "player_id": "P010390",
    "player": "Kevarrius Hayes",
    "team": "PAR",
-   "games": 12,
-   "minutes_per_game": 20.1,
-   "ftm_per_game": 1.83,
-   "fta_per_game": 3.17,
-   "ft_pct": 57.9,
-   "fouls_committed_per_game": 2.75,
-   "fouls_drawn_per_game": 3.33
+   "games": 13,
+   "minutes_per_game": 20.0,
+   "ftm_per_game": 2.08,
+   "fta_per_game": 3.38,
+   "ft_pct": 61.4,
+   "fouls_committed_per_game": 2.77,
+   "fouls_drawn_per_game": 3.38
   },
   {
    "season": "2026/27",
@@ -13987,13 +13987,13 @@
    "player_id": "P011924",
    "player": "Kyle Allman",
    "team": "PAR",
-   "games": 11,
+   "games": 12,
    "minutes_per_game": 19.1,
-   "ftm_per_game": 2.27,
-   "fta_per_game": 2.91,
-   "ft_pct": 78.1,
-   "fouls_committed_per_game": 2.0,
-   "fouls_drawn_per_game": 2.73
+   "ftm_per_game": 2.17,
+   "fta_per_game": 2.83,
+   "ft_pct": 76.5,
+   "fouls_committed_per_game": 2.08,
+   "fouls_drawn_per_game": 2.83
   },
   {
    "season": "2026/27",
@@ -14559,13 +14559,13 @@
    "player_id": "P013369",
    "player": "Carlik Jones",
    "team": "PAR",
-   "games": 15,
-   "minutes_per_game": 28.4,
-   "ftm_per_game": 3.87,
-   "fta_per_game": 4.53,
-   "ft_pct": 85.3,
-   "fouls_committed_per_game": 1.93,
-   "fouls_drawn_per_game": 4.33
+   "games": 16,
+   "minutes_per_game": 28.5,
+   "ftm_per_game": 3.94,
+   "fta_per_game": 4.62,
+   "ft_pct": 85.1,
+   "fouls_committed_per_game": 1.94,
+   "fouls_drawn_per_game": 4.38
   },
   {
    "season": "2026/27",
@@ -14767,13 +14767,13 @@
    "player_id": "P013855",
    "player": "Umoja Gibson",
    "team": "BAR",
-   "games": 9,
-   "minutes_per_game": 16.0,
-   "ftm_per_game": 1.22,
-   "fta_per_game": 1.33,
+   "games": 10,
+   "minutes_per_game": 16.2,
+   "ftm_per_game": 1.1,
+   "fta_per_game": 1.2,
    "ft_pct": 91.7,
-   "fouls_committed_per_game": 1.56,
-   "fouls_drawn_per_game": 1.78
+   "fouls_committed_per_game": 1.7,
+   "fouls_drawn_per_game": 1.7
   },
   {
    "season": "2026/27",
@@ -14845,13 +14845,13 @@
    "player_id": "P014008",
    "player": "Justin Robinson",
    "team": "BAR",
-   "games": 15,
+   "games": 16,
    "minutes_per_game": 22.6,
-   "ftm_per_game": 2.2,
-   "fta_per_game": 2.73,
-   "ft_pct": 80.5,
-   "fouls_committed_per_game": 3.2,
-   "fouls_drawn_per_game": 4.0
+   "ftm_per_game": 2.25,
+   "fta_per_game": 2.81,
+   "ft_pct": 80.0,
+   "fouls_committed_per_game": 3.19,
+   "fouls_drawn_per_game": 4.12
   },
   {
    "season": "2026/27",
@@ -15183,13 +15183,13 @@
    "player_id": "P014220",
    "player": "Chris Silva",
    "team": "PAR",
-   "games": 7,
-   "minutes_per_game": 5.5,
-   "ftm_per_game": 0.86,
-   "fta_per_game": 1.29,
-   "ft_pct": 66.7,
-   "fouls_committed_per_game": 2.14,
-   "fouls_drawn_per_game": 0.86
+   "games": 8,
+   "minutes_per_game": 5.3,
+   "ftm_per_game": 0.75,
+   "fta_per_game": 1.38,
+   "ft_pct": 54.5,
+   "fouls_committed_per_game": 2.0,
+   "fouls_drawn_per_game": 1.0
   },
   {
    "season": "2026/27",
@@ -15404,13 +15404,13 @@
    "player_id": "P014742",
    "player": "Ethan Thompson",
    "team": "PAR",
-   "games": 12,
-   "minutes_per_game": 18.8,
-   "ftm_per_game": 1.42,
-   "fta_per_game": 2.17,
+   "games": 13,
+   "minutes_per_game": 19.3,
+   "ftm_per_game": 1.31,
+   "fta_per_game": 2.0,
    "ft_pct": 65.4,
-   "fouls_committed_per_game": 2.58,
-   "fouls_drawn_per_game": 1.58
+   "fouls_committed_per_game": 2.46,
+   "fouls_drawn_per_game": 1.46
   },
   {
    "season": "2026/27",
@@ -15547,65 +15547,65 @@
    "player_id": "P015138",
    "player": "Tyrese Martin",
    "team": "BAR",
-   "games": 15,
-   "minutes_per_game": 23.3,
-   "ftm_per_game": 0.67,
-   "fta_per_game": 1.0,
+   "games": 16,
+   "minutes_per_game": 23.2,
+   "ftm_per_game": 0.62,
+   "fta_per_game": 0.94,
    "ft_pct": 66.7,
-   "fouls_committed_per_game": 1.6,
-   "fouls_drawn_per_game": 1.07
+   "fouls_committed_per_game": 1.62,
+   "fouls_drawn_per_game": 1.0
   },
   {
    "season": "2026/27",
    "player_id": "P015139",
    "player": "Stanley Umude",
    "team": "BAR",
-   "games": 15,
-   "minutes_per_game": 15.3,
-   "ftm_per_game": 0.47,
-   "fta_per_game": 0.87,
+   "games": 16,
+   "minutes_per_game": 15.0,
+   "ftm_per_game": 0.44,
+   "fta_per_game": 0.81,
    "ft_pct": 53.8,
-   "fouls_committed_per_game": 2.47,
-   "fouls_drawn_per_game": 0.93
+   "fouls_committed_per_game": 2.31,
+   "fouls_drawn_per_game": 0.88
   },
   {
    "season": "2026/27",
    "player_id": "P015140",
    "player": "Olivier Nkamhoua",
    "team": "BAR",
-   "games": 15,
+   "games": 16,
    "minutes_per_game": 14.6,
-   "ftm_per_game": 0.73,
-   "fta_per_game": 1.27,
-   "ft_pct": 57.9,
-   "fouls_committed_per_game": 1.6,
-   "fouls_drawn_per_game": 1.2
+   "ftm_per_game": 0.75,
+   "fta_per_game": 1.25,
+   "ft_pct": 60.0,
+   "fouls_committed_per_game": 1.62,
+   "fouls_drawn_per_game": 1.19
   },
   {
    "season": "2026/27",
    "player_id": "P015141",
    "player": "Tosan Evbuomwan",
    "team": "BAR",
-   "games": 7,
-   "minutes_per_game": 16.0,
-   "ftm_per_game": 0.71,
-   "fta_per_game": 1.86,
-   "ft_pct": 38.5,
-   "fouls_committed_per_game": 1.29,
-   "fouls_drawn_per_game": 1.57
+   "games": 8,
+   "minutes_per_game": 16.2,
+   "ftm_per_game": 1.0,
+   "fta_per_game": 2.12,
+   "ft_pct": 47.1,
+   "fouls_committed_per_game": 1.38,
+   "fouls_drawn_per_game": 1.75
   },
   {
    "season": "2026/27",
    "player_id": "P015142",
    "player": "Justin Minaya",
    "team": "BAR",
-   "games": 12,
-   "minutes_per_game": 15.5,
-   "ftm_per_game": 0.17,
-   "fta_per_game": 0.67,
-   "ft_pct": 25.0,
-   "fouls_committed_per_game": 1.83,
-   "fouls_drawn_per_game": 0.67
+   "games": 13,
+   "minutes_per_game": 16.0,
+   "ftm_per_game": 0.31,
+   "fta_per_game": 0.85,
+   "ft_pct": 36.4,
+   "fouls_committed_per_game": 1.92,
+   "fouls_drawn_per_game": 0.85
   },
   {
    "season": "2026/27",
@@ -15807,13 +15807,13 @@
    "player_id": "P015400",
    "player": "Robert Franks",
    "team": "PAR",
-   "games": 8,
-   "minutes_per_game": 20.6,
-   "ftm_per_game": 1.12,
-   "fta_per_game": 1.5,
+   "games": 9,
+   "minutes_per_game": 21.2,
+   "ftm_per_game": 1.33,
+   "fta_per_game": 1.78,
    "ft_pct": 75.0,
-   "fouls_committed_per_game": 2.38,
-   "fouls_drawn_per_game": 1.25
+   "fouls_committed_per_game": 2.44,
+   "fouls_drawn_per_game": 1.44
   },
   {
    "season": "2026/27",
