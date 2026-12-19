@@ -240,11 +240,13 @@ BEL,2026-05-02,Westerlo,OH Leuven,Wesli De Cremer,/referee/bel/wesli-de-cremer
 BEL,2026-05-03,Anderlecht,Club Brugge,Nicolas Laforge,/referee/bel/nicolas-laforge
 BEL,2026-05-03,Antwerp,Standard Liège,Jasper Vergoote,/referee/bel/jasper-vergoote
 BEL,2026-05-03,Dender,La Louvière,Nathan Verboomen,/referee/bel/nathan-verboomen
+BEL,2026-05-03,Mechelen,Gent,Simon Bourdeaud'hui,/referee/bel/simon-bourdeaud-hui
 BEL,2026-05-08,Standard Liège,OH Leuven,Bram Van Driessche,/referee/bel/bram-van-driessche
 BEL,2026-05-09,Club Brugge,Sint-Truiden,Jasper Vergoote,/referee/bel/jasper-vergoote
 BEL,2026-05-09,La Louvière,Cercle Brugge,Kevin Van Damme,/referee/bel/kevin-van-damme
 BEL,2026-05-09,Zulte Waregem,Dender,Bert Put,/referee/bel/bert-put
 BEL,2026-05-10,Antwerp,Charleroi,Bert Verbeke,/referee/bel/bert-verbeke
+BEL,2026-05-10,Genk,Westerlo,Simon Bourdeaud'hui,/referee/bel/simon-bourdeaud-hui
 BEL,2026-05-10,Gent,Anderlecht,Nathan Verboomen,/referee/bel/nathan-verboomen
 BEL,2026-05-10,Union Saint-Gilloise,Mechelen,Erik Lambrechts,/referee/bel/erik-lambrechts
 BEL,2026-05-15,OH Leuven,Antwerp,Anthony Letellier,/referee/unk/anthony-letellier
@@ -258,12 +260,16 @@ BEL,2026-05-19,Genk,Antwerp,Bram Van Driessche,/referee/bel/bram-van-driessche
 BEL,2026-05-19,Westerlo,Standard Liège,Erik Lambrechts,/referee/bel/erik-lambrechts
 BEL,2026-05-21,Anderlecht,Sint-Truiden,Nicolas Laforge,/referee/bel/nicolas-laforge
 BEL,2026-05-21,Gent,Union Saint-Gilloise,Jasper Vergoote,/referee/bel/jasper-vergoote
+BEL,2026-05-21,Mechelen,Club Brugge,Simon Bourdeaud'hui,/referee/bel/simon-bourdeaud-hui
 BEL,2026-05-23,Antwerp,Westerlo,Massimiliano Ledda,/referee/unk/massimiliano-ledda
+BEL,2026-05-23,Dender,Lommel,Lothar D’Hondt,/referee/bel/lothar-d-hondt
 BEL,2026-05-23,OH Leuven,Genk,Bert Verbeke,/referee/bel/bert-verbeke
 BEL,2026-05-23,Standard Liège,Charleroi,Jan Boterberg,/referee/bel/jan-boterberg
 BEL,2026-05-24,Club Brugge,Gent,Erik Lambrechts,/referee/bel/erik-lambrechts
 BEL,2026-05-24,Sint-Truiden,Mechelen,Jasper Vergoote,/referee/bel/jasper-vergoote
 BEL,2026-05-24,Union Saint-Gilloise,Anderlecht,Lawrence Visser,/referee/bel/lawrence-visser
+BEL,2026-05-31,Gent,Genk,Lothar D’Hondt,/referee/bel/lothar-d-hondt
+BEL,2026-08-07,Club Brugge,Kortrijk,Lothar D’Hondt,/referee/bel/lothar-d-hondt
 BEL,2026-08-08,Standard Liège,Cercle Brugge,Jasper Vergoote,/referee/bel/jasper-vergoote
 BEL,2026-08-09,Anderlecht,La Louvière,Lawrence Visser,/referee/bel/lawrence-visser
 BEL,2026-08-09,Antwerp,Beveren,Wesli De Cremer,/referee/bel/wesli-de-cremer
@@ -272,6 +278,7 @@ BEL,2026-08-14,Cercle Brugge,Sint-Truiden,Jan Boterberg,/referee/bel/jan-boterbe
 BEL,2026-08-15,Genk,Westerlo,Lawrence Visser,/referee/bel/lawrence-visser
 BEL,2026-08-15,Kortrijk,Antwerp,Nicolas Laforge,/referee/bel/nicolas-laforge
 BEL,2026-08-15,OH Leuven,Club Brugge,Jasper Vergoote,/referee/bel/jasper-vergoote
+BEL,2026-08-15,Union Saint-Gilloise,Zulte Waregem,Lothar D’Hondt,/referee/bel/lothar-d-hondt
 BEL,2026-08-16,Beveren,Anderlecht,Nathan Verboomen,/referee/bel/nathan-verboomen
 BEL,2026-08-16,La Louvière,Gent,Bert Put,/referee/bel/bert-put
 BEL,2026-08-16,Lommel,Charleroi,Kevin Van Damme,/referee/bel/kevin-van-damme
@@ -284,6 +291,7 @@ BEL,2026-08-28,Genk,Beveren,Bert Verbeke,/referee/bel/bert-verbeke
 BEL,2026-08-29,Kortrijk,Charleroi,Wesli De Cremer,/referee/bel/wesli-de-cremer
 BEL,2026-08-29,La Louvière,Mechelen,Anthony Letellier,/referee/unk/anthony-letellier
 BEL,2026-08-29,OH Leuven,Standard Liège,Kevin Van Damme,/referee/bel/kevin-van-damme
+BEL,2026-08-30,Westerlo,Zulte Waregem,Simon Bourdeaud'hui,/referee/bel/simon-bourdeaud-hui
 BEL,2026-09-05,Charleroi,Union Saint-Gilloise,Nicolas Laforge,/referee/bel/nicolas-laforge
 BEL,2026-09-05,Sint-Truiden,La Louvière,Bert Verbeke,/referee/bel/bert-verbeke
 BEL,2026-09-05,Standard Liège,Antwerp,Lawrence Visser,/referee/bel/lawrence-visser
@@ -292,6 +300,8 @@ BEL,2026-09-12,Beveren,Sint-Truiden,Kevin Van Damme,/referee/bel/kevin-van-damme
 BEL,2026-09-12,Union Saint-Gilloise,Lommel,Yusuke Araki,/referee/jpn/yusuke-araki
 BEL,2026-09-13,Club Brugge,Antwerp,Nicolas Laforge,/referee/bel/nicolas-laforge
 BEL,2026-09-13,Zulte Waregem,Charleroi,Bert Verbeke,/referee/bel/bert-verbeke
+BEL,2026-09-18,Gent,Standard Liège,Lothar D’Hondt,/referee/bel/lothar-d-hondt
+BEL,2026-09-19,Anderlecht,Zulte Waregem,Simon Bourdeaud'hui,/referee/bel/simon-bourdeaud-hui
 BEL,2026-09-19,Charleroi,Cercle Brugge,Anthony Letellier,/referee/unk/anthony-letellier
 BEL,2026-09-19,Lommel,Mechelen,Wesli De Cremer,/referee/bel/wesli-de-cremer
 BEL,2026-09-19,OH Leuven,La Louvière,Jasper Vergoote,/referee/bel/jasper-vergoote
@@ -301,6 +311,8 @@ BEL,2026-09-20,Kortrijk,Beveren,Yusuke Araki,/referee/jpn/yusuke-araki
 BEL,2026-09-20,Sint-Truiden,Westerlo,Massimiliano Ledda,/referee/unk/massimiliano-ledda
 BEL,2026-10-09,Beveren,Lommel,Michiel Allaerts,/referee/bel/michiel-allaerts
 BEL,2026-10-10,Cercle Brugge,Anderlecht,Kevin Van Damme,/referee/bel/kevin-van-damme
+BEL,2026-10-10,La Louvière,Club Brugge,Lothar D’Hondt,/referee/bel/lothar-d-hondt
+BEL,2026-10-11,Standard Liège,Charleroi,Simon Bourdeaud'hui,/referee/bel/simon-bourdeaud-hui
 BEL,2026-10-24,Antwerp,Charleroi,Wim Smet,/referee/bel/wim-smet
 BEL,2026-10-24,La Louvière,Zulte Waregem,Massimiliano Ledda,/referee/unk/massimiliano-ledda
 BEL,2026-10-24,OH Leuven,Lommel,Jan Boterberg,/referee/bel/jan-boterberg
@@ -312,7 +324,9 @@ BEL,2026-10-25,Union Saint-Gilloise,Cercle Brugge,Wesli De Cremer,/referee/bel/w
 BEL,2026-10-30,Zulte Waregem,Club Brugge,Lawrence Visser,/referee/bel/lawrence-visser
 BEL,2026-10-31,Anderlecht,Westerlo,Nicolas Laforge,/referee/bel/nicolas-laforge
 BEL,2026-10-31,Beveren,Union Saint-Gilloise,Bert Put,/referee/bel/bert-put
+BEL,2026-10-31,Mechelen,Genk,Lothar D’Hondt,/referee/bel/lothar-d-hondt
 BEL,2026-10-31,Standard Liège,Kortrijk,Bram Van Driessche,/referee/bel/bram-van-driessche
+BEL,2026-11-01,Cercle Brugge,Antwerp,Simon Bourdeaud'hui,/referee/bel/simon-bourdeaud-hui
 BEL,2026-11-01,Charleroi,La Louvière,Erik Lambrechts,/referee/bel/erik-lambrechts
 BEL,2026-11-01,Lommel,Gent,Kevin Van Damme,/referee/bel/kevin-van-damme
 BEL,2026-11-01,Sint-Truiden,OH Leuven,Michiel Allaerts,/referee/bel/michiel-allaerts
@@ -331,8 +345,10 @@ BEL,2026-11-21,Charleroi,Sint-Truiden,Bert Put,/referee/bel/bert-put
 BEL,2026-11-21,Genk,La Louvière,Michiel Allaerts,/referee/bel/michiel-allaerts
 BEL,2026-11-21,Mechelen,Club Brugge,Erik Lambrechts,/referee/bel/erik-lambrechts
 BEL,2026-11-21,Zulte Waregem,Antwerp,Nicolas Laforge,/referee/bel/nicolas-laforge
+BEL,2026-11-22,Anderlecht,OH Leuven,Simon Bourdeaud'hui,/referee/bel/simon-bourdeaud-hui
 BEL,2026-11-22,Beveren,Gent,Lawrence Visser,/referee/bel/lawrence-visser
 BEL,2026-11-22,Kortrijk,Union Saint-Gilloise,Kevin Van Damme,/referee/bel/kevin-van-damme
+BEL,2026-11-22,Lommel,Standard Liège,Lothar D’Hondt,/referee/bel/lothar-d-hondt
 BEL,2026-11-27,OH Leuven,Kortrijk,Anthony Letellier,/referee/unk/anthony-letellier
 BEL,2026-11-28,Cercle Brugge,Mechelen,Massimiliano Ledda,/referee/unk/massimiliano-ledda
 BEL,2026-11-28,Charleroi,Beveren,Jasper Vergoote,/referee/bel/jasper-vergoote
@@ -346,6 +362,16 @@ BEL,2026-12-11,Genk,OH Leuven,Massimiliano Ledda,/referee/unk/massimiliano-ledda
 BEL,2026-12-12,Beveren,Cercle Brugge,Anthony Letellier,/referee/unk/anthony-letellier
 BEL,2026-12-12,Kortrijk,Lommel,Michiel Allaerts,/referee/bel/michiel-allaerts
 BEL,2026-12-12,La Louvière,Antwerp,Kevin Van Damme,/referee/bel/kevin-van-damme
+BEL,2026-12-12,Zulte Waregem,Standard Liège,Simon Bourdeaud'hui,/referee/bel/simon-bourdeaud-hui
+BEL,2026-12-13,Anderlecht,Charleroi,Nathan Verboomen,/referee/bel/nathan-verboomen
+BEL,2026-12-13,Club Brugge,Westerlo,Jan Boterberg,/referee/bel/jan-boterberg
+BEL,2026-12-13,Gent,Sint-Truiden,Lothar D’Hondt,/referee/bel/lothar-d-hondt
+BEL,2026-12-13,Mechelen,Union Saint-Gilloise,Wesli De Cremer,/referee/bel/wesli-de-cremer
+BEL,2026-12-18,Antwerp,OH Leuven,Lothar D’Hondt,/referee/bel/lothar-d-hondt
+BEL,2026-12-19,Beveren,Mechelen,Bert Put,/referee/bel/bert-put
+BEL,2026-12-19,Cercle Brugge,Zulte Waregem,Bert Verbeke,/referee/bel/bert-verbeke
+BEL,2026-12-19,Charleroi,Genk,Erik Lambrechts,/referee/bel/erik-lambrechts
+BEL,2026-12-19,Lommel,La Louvière,Nicolas Laforge,/referee/bel/nicolas-laforge
 GR,2025-08-23,Aris,Volos N.F.C.,Aléxandros Tsakalídis,/referee/gre/alexandros-tsakalidis
 GR,2025-08-23,Olympiacos,Asteras Tripoli,Tasos Sidiropoulos,/referee/gre/tasos-sidiropoulos
 GR,2025-08-23,Panetolikos,Atromitos,Melétios Gioumatzídis,/referee/gre/meletios-gioumatzidis
@@ -674,6 +700,14 @@ GR,2026-12-07,Panetolikos,Atromitos,Spyridon Zampalas,/referee/gre/spyridon-zamp
 GR,2026-12-12,Iraklis,Aris,Fótios Polychrónis,/referee/gre/fotios-polychronis
 GR,2026-12-12,Kalamata,Panetolikos,Panagiotis Koukoulas,/referee/unk/panagiotis-koukoulas
 GR,2026-12-12,Levadiakos,Asteras Tripoli,Ángelos Evangélou,/referee/gre/angelos-evangelou
+GR,2026-12-13,AEK Athens,Volos N.F.C.,Konstantinos Tsetsilas,/referee/gre/konstantinos-tsetsilas
+GR,2026-12-13,Atromitos,Olympiacos,Michaíl Matsoúkas,/referee/gre/michail-matsoukas
+GR,2026-12-13,PAOK,Panathinaikos,Rade Obrenovic,/referee/svn/rade-obrenovic
+GR,2026-12-14,AE Kifisia,OFI Crete,Vasílios Fotiás,/referee/gre/vasilios-fotias
+GR,2026-12-16,Atromitos,AEK Athens,Alexandros Katsikogiannis,/referee/gre/alexandros-katsikogiannis
+GR,2026-12-19,AE Kifisia,Atromitos,Geórgios Kókkinos,/referee/gre/georgios-kokkinos
+GR,2026-12-19,Asteras Tripoli,PAOK,Fótios Polychrónis,/referee/gre/fotios-polychronis
+GR,2026-12-19,Volos N.F.C.,Levadiakos,Vasílios Fotiás,/referee/gre/vasilios-fotias
 PPL,2025-08-08,Casa Pia AC,Sporting CP,Gustavo Fernandes Correia,/referee/por/gustavo-fernandes-correia
 PPL,2025-08-09,CD Nacional,Gil Vicente FC,David Silva,/referee/unk/david-silva
 PPL,2025-08-09,FC Arouca,AFS,Sérgio Guelho,/referee/unk/sergio-guelho
@@ -1090,3 +1124,13 @@ PPL,2026-12-06,FC Famalicão,Académico de Viseu,Sérgio Guelho,/referee/unk/ser
 PPL,2026-12-06,Rio Ave FC,Casa Pia AC,Vitor Ferreira,/referee/por/vitor-ferreira
 PPL,2026-12-07,FC Alverca,Moreirense FC,Anzhony Rodrigues,/referee/unk/anzhony-rodrigues
 PPL,2026-12-11,Académico de Viseu,FC Arouca,Carlos Macedo,/referee/unk/carlos-macedo
+PPL,2026-12-12,Estoril Praia,Santa Clara,Iancu Vasilica,/referee/unk/iancu-vasilica
+PPL,2026-12-12,Gil Vicente FC,Sporting CP,Miguel Nogueira,/referee/por/miguel-nogueira
+PPL,2026-12-12,Marítimo,Rio Ave FC,José Bessa,/referee/unk/jose-bessa
+PPL,2026-12-13,Casa Pia AC,CD Nacional,Gustavo Fernandes Correia,/referee/por/gustavo-fernandes-correia
+PPL,2026-12-13,FC Porto,Estrela Amadora,João António Ferreira Gonçalves,/referee/por/joao-antonio-ferreira-goncalves
+PPL,2026-12-13,Moreirense FC,FC Famalicão,Cláudio Pereira,/referee/por/claudio-pereira
+PPL,2026-12-13,Vitória SC,FC Alverca,António Emanuel de Carvalho Nobre,/referee/por/antonio-emanuel-de-carvalho-nobre
+PPL,2026-12-14,Benfica,Braga,David Rafael Oliveira da Silva,/referee/por/david-rafael-oliveira-da-silva
+PPL,2026-12-19,FC Alverca,Gil Vicente FC,Luís Filipe,/referee/unk/luis-filipe
+PPL,2026-12-19,FC Arouca,Casa Pia AC,Pedro Ramalho,/referee/unk/pedro-ramalho
