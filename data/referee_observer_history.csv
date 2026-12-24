@@ -372,6 +372,10 @@ BEL,2026-12-19,Beveren,Mechelen,Bert Put,/referee/bel/bert-put
 BEL,2026-12-19,Cercle Brugge,Zulte Waregem,Bert Verbeke,/referee/bel/bert-verbeke
 BEL,2026-12-19,Charleroi,Genk,Erik Lambrechts,/referee/bel/erik-lambrechts
 BEL,2026-12-19,Lommel,La Louvière,Nicolas Laforge,/referee/bel/nicolas-laforge
+BEL,2026-12-20,Sint-Truiden,Kortrijk,Wim Smet,/referee/bel/wim-smet
+BEL,2026-12-20,Standard Liège,Anderlecht,Jasper Vergoote,/referee/bel/jasper-vergoote
+BEL,2026-12-20,Union Saint-Gilloise,Club Brugge,Bram Van Driessche,/referee/bel/bram-van-driessche
+BEL,2026-12-20,Westerlo,Gent,Lawrence Visser,/referee/bel/lawrence-visser
 GR,2025-08-23,Aris,Volos N.F.C.,Aléxandros Tsakalídis,/referee/gre/alexandros-tsakalidis
 GR,2025-08-23,Olympiacos,Asteras Tripoli,Tasos Sidiropoulos,/referee/gre/tasos-sidiropoulos
 GR,2025-08-23,Panetolikos,Atromitos,Melétios Gioumatzídis,/referee/gre/meletios-gioumatzidis
@@ -708,6 +712,11 @@ GR,2026-12-16,Atromitos,AEK Athens,Alexandros Katsikogiannis,/referee/gre/alexan
 GR,2026-12-19,AE Kifisia,Atromitos,Geórgios Kókkinos,/referee/gre/georgios-kokkinos
 GR,2026-12-19,Asteras Tripoli,PAOK,Fótios Polychrónis,/referee/gre/fotios-polychronis
 GR,2026-12-19,Volos N.F.C.,Levadiakos,Vasílios Fotiás,/referee/gre/vasilios-fotias
+GR,2026-12-20,Aris,AEK Athens,Aléxandros Tsakalídis,/referee/gre/alexandros-tsakalidis
+GR,2026-12-20,OFI Crete,Kalamata,Spyridon Zampalas,/referee/gre/spyridon-zampalas
+GR,2026-12-20,Olympiacos,Panetolikos,Dimítrios Móschou,/referee/gre/dimitrios-moschou
+GR,2026-12-20,Panathinaikos,Iraklis,Konstantinos Katoikos,/referee/unk/konstantinos-katoikos
+GR,2026-12-23,Olympiacos,AEK Athens,Jens Tobias Stieler,/referee/gre/jens-tobias-stieler
 PPL,2025-08-08,Casa Pia AC,Sporting CP,Gustavo Fernandes Correia,/referee/por/gustavo-fernandes-correia
 PPL,2025-08-09,CD Nacional,Gil Vicente FC,David Silva,/referee/unk/david-silva
 PPL,2025-08-09,FC Arouca,AFS,Sérgio Guelho,/referee/unk/sergio-guelho
@@ -1134,3 +1143,10 @@ PPL,2026-12-13,Vitória SC,FC Alverca,António Emanuel de Carvalho Nobre,/refere
 PPL,2026-12-14,Benfica,Braga,David Rafael Oliveira da Silva,/referee/por/david-rafael-oliveira-da-silva
 PPL,2026-12-19,FC Alverca,Gil Vicente FC,Luís Filipe,/referee/unk/luis-filipe
 PPL,2026-12-19,FC Arouca,Casa Pia AC,Pedro Ramalho,/referee/unk/pedro-ramalho
+PPL,2026-12-20,CD Nacional,Moreirense FC,António Emanuel de Carvalho Nobre,/referee/por/antonio-emanuel-de-carvalho-nobre
+PPL,2026-12-20,Estrela Amadora,Marítimo,Vitor Ferreira,/referee/por/vitor-ferreira
+PPL,2026-12-20,Santa Clara,Vitória SC,Bruno José Ribeiro Pires da Costa,/referee/por/bruno-jose-ribeiro-pires-da-costa
+PPL,2026-12-21,FC Famalicão,FC Porto,Miguel Nogueira,/referee/por/miguel-nogueira
+PPL,2026-12-21,Rio Ave FC,Benfica,Luis Godinho,/referee/por/luis-godinho
+PPL,2026-12-22,Braga,Académico de Viseu,João António Ferreira Gonçalves,/referee/por/joao-antonio-ferreira-goncalves
+PPL,2026-12-22,Sporting CP,Estoril Praia,David Rafael Oliveira da Silva,/referee/por/david-rafael-oliveira-da-silva
