@@ -147,4 +147,4 @@ uv run ruff check .
 ```
 
 ## Project structure
-See `CLAUDE.md` for the full layout, design decisions and known data quirks.
+See `CLAUDE.md` for the full layout, `DECISIONS.md` for design decisions and `docs/HOW-IT-WORKS.md` for known data quirks.
